@@ -18,7 +18,7 @@ draw_fg_setup:
 	ret 
 
 
-draw_fg_setup_2:
+draw_fg_setup_2: ;to be called after cam heights have been set 
 	ld bc,239
 	add hl,bc ;y-value of uppermost visible line of fg layer
 	ld a,l ;lsb cam pos, = line number in middle frame

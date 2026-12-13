@@ -1,5 +1,5 @@
-MG_Data_frame_table .equ 13894339
-MG_Data_frame_table_end .equ 13894555
+MG_Data_frame_table .equ 13894349
+MG_Data_frame_table_end .equ 13894565
 MG_Data_topmost_frame .equ MG_Data_72
 MG_Data_num_frames .equ 73
 
@@ -18,34 +18,22 @@ MG_Data_70:
 
 MG_Data_69:
 	.db 1
-	.db 28
+	.db 16
 	.db 196, 255, 22, 63  ;SG_Spiral2
-	.db 60, 9, 96, 76  ;ZigsAndZags_12_Slow
-	.db 60, 255, 96, 69  ;SG_Zig3
-	.db 223, 38, 84, 85  ;ZigsAndZags_42_Slow_O_F
-	.db 223, 255, 84, 72  ;SG_Spiral7
-	.db 73, 33, 12, 82  ;ZigsAndZags_34_Slow_F
-	.db 73, 255, 12, 71  ;SG_Spiral3
-	.db 146, 38, 43, 80  ;ZigsAndZags_38_Slow
-	.db 146, 255, 43, 70  ;SG_Spiral5
-	.db 121, 9, 125, 76  ;ZigsAndZags_12_Slow
-	.db 121, 255, 125, 69  ;SG_Zig3
-	.db 142, 255, 10, 65  ;SG_Zig4
-	.db 142, 26, 10, 62  ;ZigsAndZags_4_Slow_O_F
-	.db 228, 255, 121, 68  ;SG_Star1
-	.db 83, 42, 54, 68  ;ZigsAndZags_46_Slow_O
-	.db 83, 255, 54, 67  ;SG_Star2
-	.db 159, 26, 90, 64  ;ZigsAndZags_5_Slow_O
-	.db 159, 255, 90, 66  ;SG_Zig2
-	.db 250, 26, 59, 62  ;ZigsAndZags_4_Slow_O_F
-	.db 250, 255, 59, 65  ;SG_Zig4
-	.db 99, 37, 128, 60  ;ZigsAndZags_40_Slow_F
 	.db 99, 255, 128, 64  ;SG_Spiral6
-	.db 196, 33, 22, 55  ;ZigsAndZags_32_Slow_O
-	.db 228, 42, 121, 72  ;ZigsAndZags_54_Slow_O
-	.db 89, 255, 13, 74  ;SG_AntigravZoneFG_2
+	.db 250, 255, 59, 65  ;SG_Zig4
+	.db 159, 255, 90, 66  ;SG_Zig2
+	.db 83, 255, 54, 67  ;SG_Star2
+	.db 228, 255, 121, 68  ;SG_Star1
+	.db 142, 255, 10, 65  ;SG_Zig4
+	.db 121, 255, 125, 69  ;SG_Zig3
+	.db 146, 255, 43, 70  ;SG_Spiral5
+	.db 73, 255, 12, 71  ;SG_Spiral3
+	.db 223, 255, 84, 72  ;SG_Spiral7
+	.db 60, 255, 96, 69  ;SG_Zig3
 	.db 153, 255, 13, 73  ;SG_AntigravZoneFG_1
 	.db 217, 255, 13, 73  ;SG_AntigravZoneFG_1
+	.db 89, 255, 13, 74  ;SG_AntigravZoneFG_2
 	.db 233, 255, 13, 75  ;SG_AntigravZoneFG_3
 
 MG_Data_68:

@@ -518,7 +518,7 @@ decompress_frame_up_pre1:
 	.db 0
 
 decompress_frame_up_0:
-	.db 407
+	.db 428
 	.dl Branches_10
 	.db 2
 	.db %10000000
@@ -1568,13 +1568,13 @@ decompress_frame_up_0:
 	.db %01001000, %01101000
 
 	.dl SpikesPurple_1
-	.db 139
+	.db 138
 	.db %10001001
 
 	.db %10010111, %01100000
 
 	.dl SpikesPurple_1
-	.db 138
+	.db 139
 	.db %10101001
 
 	.db %10010111, %01100000
@@ -1706,20 +1706,20 @@ decompress_frame_up_0:
 	.db %10100001
 
 	.dl CloudSemisolid_0
-	.db 56
-	.db %10001010
+	.db 165
+	.db %10001001
 
 	.db %10010110, %01100000
 
 	.dl CloudSemisolid_0
-	.db 57
-	.db %10101010
+	.db 166
+	.db %10101001
 
 	.db %10010110, %01100000
 
 	.dl FrogDefault
-	.db 154
-	.db %01000010
+	.db 86
+	.db %00000010
 
 	.dl GroundNew_0
 	.db 58
@@ -1860,8 +1860,8 @@ decompress_frame_up_0:
 	.db %00010000
 
 	.dl FrogDefault
-	.db 86
-	.db %00000010
+	.db 154
+	.db %01000010
 
 	.dl FrogDefault
 	.db 153
@@ -1956,7 +1956,7 @@ decompress_frame_up_0:
 	.db %00100010
 
 	.dl FrogDefaultInv
-	.db 0
+	.db 10
 	.db %01100011
 
 	.dl FrogChargeInv
@@ -1978,7 +1978,7 @@ decompress_frame_up_0:
 	.db %10011000, %01001000, %01100000, %00000000
 
 	.dl FrogChargeInv
-	.db 1
+	.db 20
 	.db %01110011
 
 	.db %10011000, %01001000, %01100000, %00000000
@@ -1996,7 +1996,7 @@ decompress_frame_up_0:
 	.db %00100010
 
 	.dl FrogChargeInv
-	.db 2
+	.db 19
 	.db %01100011
 
 	.dl FrogJumpInv
@@ -2262,6 +2262,90 @@ decompress_frame_up_0:
 	.dl Font_58
 	.db 180
 	.db %00000010
+
+	.dl logo_0
+	.db 18
+	.db %10000011
+
+	.dl logo_1
+	.db 17
+	.db %00000011
+
+	.dl logo_2
+	.db 16
+	.db %10000011
+
+	.dl logo_3
+	.db 15
+	.db %10000011
+
+	.dl logo_4
+	.db 13
+	.db %00000011
+
+	.dl logo_6
+	.db 14
+	.db %10000011
+
+	.dl logo_7
+	.db 12
+	.db %10000011
+
+	.dl logo_8
+	.db 11
+	.db %10000011
+
+	.dl logo_9
+	.db 21
+	.db %10000011
+
+	.dl logo_10
+	.db 0
+	.db %10000011
+
+	.dl logo_11
+	.db 4
+	.db %10000011
+
+	.dl logo_12
+	.db 3
+	.db %10000011
+
+	.dl logo_13
+	.db 23
+	.db %10000011
+
+	.dl logo_14
+	.db 2
+	.db %10000011
+
+	.dl logo_15
+	.db 1
+	.db %10000011
+
+	.dl logo_16
+	.db 8
+	.db %10000011
+
+	.dl logo_17
+	.db 7
+	.db %10000011
+
+	.dl logo_19
+	.db 6
+	.db %10000011
+
+	.dl logo_18
+	.db 5
+	.db %10000011
+
+	.dl logo_20
+	.db 9
+	.db %10000011
+
+	.dl logo_5
+	.db 22
+	.db %00000011
 
 
 decompress_frame_up_1:
@@ -2625,7 +2709,7 @@ decompress_frame_up_120:
 	.db 0
 
 decompress_frame_up_121:
-	.db 107
+	.db 109
 	.dl ZigsAndZags_35
 	.db 54
 	.db %01000101
@@ -3149,6 +3233,14 @@ decompress_frame_up_121:
 	.db %10100110
 
 	.db %11100000
+
+	.dl SpaceSpikes_5
+	.db 56
+	.db %00000010
+
+	.dl SpaceSpikes_6
+	.db 57
+	.db %00000010
 
 	.dl StarsNew_8
 	.db 69

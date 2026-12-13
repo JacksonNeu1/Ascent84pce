@@ -1,5 +1,5 @@
-MG2_Data_frame_table .equ 13894558
-MG2_Data_frame_table_end .equ 13894774
+MG2_Data_frame_table .equ 13894568
+MG2_Data_frame_table_end .equ 13894784
 MG2_Data_topmost_frame .equ MG2_Data_72
 MG2_Data_num_frames .equ 73
 
@@ -18,22 +18,19 @@ MG2_Data_70:
 
 MG2_Data_69:
 	.db 1
-	.db 4
+	.db 5
 	.db 214, 255, 36, 93  ;SG_SolidPlatform5
 	.db 147, 255, 103, 93  ;SG_SolidPlatform5
 	.db 158, 255, 16, 93  ;SG_SolidPlatform5
+	.db 19, 255, 97, 96  ;SG_SpikeBall
 	.db 202, 9, 36, 158  ;SpikesPurple_2_Fast
 
 MG2_Data_68:
-	.db 2
-	.db 7
-	.db 109, 11, 58, 56  ;CloudTransitory_0_Fast
-	.db 109, 11, 68, 57  ;CloudTransitory_0_Fast_F
+	.db 1
+	.db 3
+	.db 109, 11, 58, 165  ;CloudTransitory_0_Fast
+	.db 109, 11, 68, 166  ;CloudTransitory_0_Fast_F
 	.db 233, 255, 61, 95  ;SG_SpacePlatform1
-	.db 225, 3, 62, 31  ;WaveySpaceLines_0_Fast
-	.db 225, 3, 62, 39  ;WaveySpaceLines_8_Fast
-	.db 225, 3, 62, 47  ;WaveySpaceLines_16_Fast
-	.db 225, 3, 62, 55  ;WaveySpaceLines_8_Fast_F
 
 MG2_Data_67:
 	.db 1
@@ -536,25 +533,19 @@ MG2_Data_27:
 
 MG2_Data_26:
 	.db 1
-	.db 19
+	.db 13
 	.db 41, 255, 52, 81  ;SG_Platform6
 	.db 150, 255, 124, 79  ;SG_Platform2
 	.db 57, 255, 90, 82  ;SG_SolidPlatform1
-	.db 57, 14, 90, 126  ;SolidPlatform_4_Slow
-	.db 57, 14, 98, 127  ;SolidPlatform_1_Slow_O
-	.db 57, 14, 106, 128  ;SolidPlatform_1_Slow
-	.db 57, 14, 113, 129  ;SolidPlatform_5_Slow_O
 	.db 139, 255, 103, 85  ;SG_TongueRing
-	.db 142, 14, 51, 129  ;SolidPlatform_5_Slow_O
-	.db 142, 14, 43, 126  ;SolidPlatform_4_Slow
-	.db 142, 255, 43, 84  ;SG_SolidPlatform3
 	.db 186, 255, 5, 77  ;SG_Platform4
+	.db 142, 255, 43, 84  ;SG_SolidPlatform3
 	.db 41, 255, 56, 83  ;SG_SolidPlatform2
-	.db 255, 255, 5, 77  ;SG_Platform4
 	.db 66, 9, 90, 119  ;Spikes_0_Fast
-	.db 66, 9, 110, 119  ;Spikes_0_Fast
 	.db 66, 9, 102, 119  ;Spikes_0_Fast
+	.db 66, 9, 110, 119  ;Spikes_0_Fast
 	.db 195, 9, 42, 119  ;Spikes_0_Fast
+	.db 255, 255, 5, 77  ;SG_Platform4
 	.db 195, 9, 34, 119  ;Spikes_0_Fast
 
 MG2_Data_25:
@@ -578,46 +569,38 @@ MG2_Data_24:
 
 MG2_Data_23:
 	.db 1
-	.db 18
+	.db 16
 	.db 127, 255, 58, 83  ;SG_SolidPlatform2
-	.db 190, 255, 141, 81  ;SG_Platform6
-	.db 221, 255, 116, 83  ;SG_SolidPlatform2
-	.db 153, 255, 9, 77  ;SG_Platform4
-	.db 128, 255, 140, 83  ;SG_SolidPlatform2
-	.db 78, 14, 131, 129  ;SolidPlatform_5_Slow_O
-	.db 9, 17, 83, 134  ;FrogNPCs1_0_Slow
-	.db 78, 14, 123, 126  ;SolidPlatform_4_Slow
-	.db 135, 255, 64, 81  ;SG_Platform6
-	.db 175, 255, 58, 83  ;SG_SolidPlatform2
 	.db 107, 255, 35, 85  ;SG_TongueRing
+	.db 175, 255, 58, 83  ;SG_SolidPlatform2
+	.db 135, 255, 64, 81  ;SG_Platform6
 	.db 78, 255, 123, 84  ;SG_SolidPlatform3
+	.db 128, 255, 140, 83  ;SG_SolidPlatform2
+	.db 153, 255, 9, 77  ;SG_Platform4
+	.db 221, 255, 116, 83  ;SG_SolidPlatform2
+	.db 190, 255, 141, 81  ;SG_Platform6
+	.db 9, 17, 83, 134  ;FrogNPCs1_0_Slow
 	.db 170, 17, 9, 118  ;FrogNPCs1_6_Slow_O
+	.db 124, 24, 53, 138  ;Spikes_1_Fast
+	.db 148, 24, 53, 138  ;Spikes_1_Fast
 	.db 184, 9, 59, 122  ;Spikes_3_Fast
-	.db 148, 24, 53, 139  ;Spikes_1_Fast
-	.db 102, 24, 135, 139  ;Spikes_1_Fast
-	.db 124, 24, 53, 139  ;Spikes_1_Fast
+	.db 102, 24, 135, 138  ;Spikes_1_Fast
 	.db 230, 9, 117, 122  ;Spikes_3_Fast
 
 MG2_Data_22:
 	.db 1
-	.db 17
+	.db 11
 	.db 34, 255, 8, 80  ;SG_Platform5
-	.db 248, 255, 64, 78  ;SG_Platform1
-	.db 198, 14, 108, 129  ;SolidPlatform_5_Slow_O
-	.db 198, 14, 100, 126  ;SolidPlatform_4_Slow
-	.db 198, 255, 100, 84  ;SG_SolidPlatform3
-	.db 248, 255, 93, 83  ;SG_SolidPlatform2
-	.db 102, 255, 85, 76  ;SG_Platform3
-	.db 80, 14, 70, 128  ;SolidPlatform_1_Slow
-	.db 80, 14, 62, 127  ;SolidPlatform_1_Slow_O
-	.db 80, 14, 54, 126  ;SolidPlatform_4_Slow
-	.db 80, 255, 54, 82  ;SG_SolidPlatform1
 	.db 130, 255, 79, 83  ;SG_SolidPlatform2
-	.db 80, 14, 77, 129  ;SolidPlatform_5_Slow_O
+	.db 80, 255, 54, 82  ;SG_SolidPlatform1
+	.db 102, 255, 85, 76  ;SG_Platform3
+	.db 248, 255, 93, 83  ;SG_SolidPlatform2
+	.db 198, 255, 100, 84  ;SG_SolidPlatform3
+	.db 248, 255, 64, 78  ;SG_Platform1
 	.db 171, 255, 125, 79  ;SG_Platform2
-	.db 129, 24, 74, 139  ;Spikes_1_Fast
+	.db 129, 24, 74, 138  ;Spikes_1_Fast
+	.db 222, 24, 100, 139  ;Spikes_1_Fast_F
 	.db 111, 9, 109, 119  ;Spikes_0_Fast
-	.db 222, 24, 100, 138  ;Spikes_1_Fast_F
 
 MG2_Data_21:
 	.db 1
@@ -661,13 +644,11 @@ MG2_Data_18:
 
 MG2_Data_17:
 	.db 1
-	.db 10
+	.db 8
 	.db 117, 255, 101, 80  ;SG_Platform5
 	.db 34, 255, 62, 80  ;SG_Platform5
 	.db 117, 255, 111, 83  ;SG_SolidPlatform2
 	.db 74, 255, 106, 84  ;SG_SolidPlatform3
-	.db 74, 14, 106, 126  ;SolidPlatform_4_Slow
-	.db 74, 14, 114, 129  ;SolidPlatform_5_Slow_O
 	.db 179, 255, 60, 77  ;SG_Platform4
 	.db 191, 255, 17, 78  ;SG_Platform1
 	.db 117, 255, 117, 81  ;SG_Platform6
@@ -691,7 +672,7 @@ MG2_Data_16:
 
 MG2_Data_15:
 	.db 1
-	.db 41
+	.db 31
 	.db 23, 255, 14, 83  ;SG_SolidPlatform2
 	.db 225, 10, 50, 140  ;FrogNPCs1_8_Slow_O
 	.db 215, 255, 79, 81  ;SG_Platform6
@@ -699,64 +680,48 @@ MG2_Data_15:
 	.db 107, 255, 108, 79  ;SG_Platform2
 	.db 215, 255, 26, 77  ;SG_Platform4
 	.db 183, 255, 84, 83  ;SG_SolidPlatform2
-	.db 133, 14, 72, 129  ;SolidPlatform_5_Slow_O
-	.db 133, 14, 64, 126  ;SolidPlatform_4_Slow
 	.db 133, 255, 64, 84  ;SG_SolidPlatform3
-	.db 151, 255, 14, 83  ;SG_SolidPlatform2
-	.db 101, 14, 32, 129  ;SolidPlatform_5_Slow_O
-	.db 101, 14, 24, 126  ;SolidPlatform_4_Slow
 	.db 225, 10, 63, 141  ;FrogNPCs1_9_Slow_F
-	.db 119, 255, 84, 83  ;SG_SolidPlatform2
-	.db 69, 14, 72, 129  ;SolidPlatform_5_Slow_O
 	.db 101, 255, 24, 84  ;SG_SolidPlatform3
-	.db 37, 255, 24, 84  ;SG_SolidPlatform3
+	.db 119, 255, 84, 83  ;SG_SolidPlatform2
+	.db 151, 255, 14, 83  ;SG_SolidPlatform2
+	.db 87, 255, 14, 83  ;SG_SolidPlatform2
 	.db 55, 255, 84, 83  ;SG_SolidPlatform2
 	.db 5, 255, 64, 84  ;SG_SolidPlatform3
-	.db 5, 14, 64, 126  ;SolidPlatform_4_Slow
-	.db 5, 14, 72, 129  ;SolidPlatform_5_Slow_O
-	.db 69, 14, 64, 126  ;SolidPlatform_4_Slow
-	.db 37, 14, 24, 126  ;SolidPlatform_4_Slow
-	.db 37, 14, 32, 129  ;SolidPlatform_5_Slow_O
+	.db 37, 255, 24, 84  ;SG_SolidPlatform3
 	.db 232, 17, 34, 142  ;FrogNPCs1_4_Slow
-	.db 87, 255, 14, 83  ;SG_SolidPlatform2
 	.db 69, 255, 64, 84  ;SG_SolidPlatform3
-	.db 125, 24, 21, 138  ;Spikes_1_Fast_F
-	.db 61, 24, 21, 138  ;Spikes_1_Fast_F
-	.db 157, 24, 79, 139  ;Spikes_1_Fast
-	.db 181, 24, 79, 139  ;Spikes_1_Fast
-	.db 29, 24, 79, 139  ;Spikes_1_Fast
-	.db 85, 24, 21, 138  ;Spikes_1_Fast_F
+	.db 149, 24, 21, 139  ;Spikes_1_Fast_F
+	.db 61, 24, 21, 139  ;Spikes_1_Fast_F
+	.db 157, 24, 79, 138  ;Spikes_1_Fast
+	.db 181, 24, 79, 138  ;Spikes_1_Fast
+	.db 93, 24, 79, 138  ;Spikes_1_Fast
+	.db 85, 24, 21, 139  ;Spikes_1_Fast_F
 	.db 192, 9, 85, 122  ;Spikes_3_Fast
 	.db 160, 9, 15, 122  ;Spikes_3_Fast
-	.db 53, 24, 79, 139  ;Spikes_1_Fast
-	.db 117, 24, 79, 139  ;Spikes_1_Fast
-	.db 21, 24, 21, 138  ;Spikes_1_Fast_F
-	.db 149, 24, 21, 138  ;Spikes_1_Fast_F
-	.db 93, 24, 79, 139  ;Spikes_1_Fast
+	.db 29, 24, 79, 138  ;Spikes_1_Fast
+	.db 53, 24, 79, 138  ;Spikes_1_Fast
+	.db 21, 24, 21, 139  ;Spikes_1_Fast_F
+	.db 125, 24, 21, 139  ;Spikes_1_Fast_F
+	.db 117, 24, 79, 138  ;Spikes_1_Fast
 
 MG2_Data_14:
 	.db 1
-	.db 20
+	.db 14
 	.db 63, 255, 52, 83  ;SG_SolidPlatform2
-	.db 63, 255, 49, 80  ;SG_Platform5
-	.db 229, 14, 32, 129  ;SolidPlatform_5_Slow_O
-	.db 229, 14, 24, 126  ;SolidPlatform_4_Slow
-	.db 229, 255, 24, 84  ;SG_SolidPlatform3
-	.db 190, 255, 56, 83  ;SG_SolidPlatform2
-	.db 164, 255, 93, 83  ;SG_SolidPlatform2
-	.db 29, 255, 93, 76  ;SG_Platform3
-	.db 114, 14, 116, 129  ;SolidPlatform_5_Slow_O
-	.db 114, 14, 101, 127  ;SolidPlatform_1_Slow_O
-	.db 114, 14, 93, 126  ;SolidPlatform_4_Slow
-	.db 114, 255, 93, 82  ;SG_SolidPlatform1
 	.db 86, 255, 124, 81  ;SG_Platform6
-	.db 114, 14, 109, 128  ;SolidPlatform_1_Slow
+	.db 114, 255, 93, 82  ;SG_SolidPlatform1
+	.db 164, 255, 93, 83  ;SG_SolidPlatform2
+	.db 190, 255, 56, 83  ;SG_SolidPlatform2
+	.db 229, 255, 24, 84  ;SG_SolidPlatform3
+	.db 63, 255, 49, 80  ;SG_Platform5
+	.db 29, 255, 93, 76  ;SG_Platform3
 	.db 46, 17, 106, 137  ;FrogNPCs1_6_Slow
+	.db 23, 24, 48, 138  ;Spikes_1_Fast
+	.db 47, 24, 48, 138  ;Spikes_1_Fast
+	.db 55, 24, 48, 138  ;Spikes_1_Fast
 	.db 123, 9, 120, 122  ;Spikes_3_Fast
-	.db 253, 24, 21, 138  ;Spikes_1_Fast_F
-	.db 55, 24, 48, 139  ;Spikes_1_Fast
-	.db 47, 24, 48, 139  ;Spikes_1_Fast
-	.db 23, 24, 48, 139  ;Spikes_1_Fast
+	.db 253, 24, 21, 139  ;Spikes_1_Fast_F
 
 MG2_Data_13:
 	.db 1
@@ -783,7 +748,7 @@ MG2_Data_12:
 
 MG2_Data_11:
 	.db 1
-	.db 16
+	.db 14
 	.db 30, 255, 136, 81  ;SG_Platform6
 	.db 90, 255, 115, 79  ;SG_Platform2
 	.db 145, 255, 109, 83  ;SG_SolidPlatform2
@@ -795,32 +760,22 @@ MG2_Data_11:
 	.db 234, 255, 22, 80  ;SG_Platform5
 	.db 234, 255, 38, 83  ;SG_SolidPlatform2
 	.db 255, 255, 74, 80  ;SG_Platform5
-	.db 255, 14, 84, 126  ;SolidPlatform_4_Slow
-	.db 255, 14, 92, 129  ;SolidPlatform_5_Slow_O
 	.db 255, 255, 95, 81  ;SG_Platform6
 	.db 68, 17, 1, 115  ;FrogNPCs1_4_Slow_O
 	.db 255, 255, 84, 84  ;SG_SolidPlatform3
 
 MG2_Data_10:
 	.db 1
-	.db 18
+	.db 10
 	.db 43, 255, 55, 80  ;SG_Platform5
-	.db 202, 255, 91, 76  ;SG_Platform3
-	.db 202, 14, 78, 129  ;SolidPlatform_5_Slow_O
-	.db 202, 14, 71, 128  ;SolidPlatform_1_Slow
-	.db 202, 14, 63, 127  ;SolidPlatform_1_Slow_O
-	.db 202, 14, 55, 126  ;SolidPlatform_4_Slow
-	.db 202, 255, 55, 82  ;SG_SolidPlatform1
-	.db 202, 255, 1, 77  ;SG_Platform4
-	.db 122, 14, 60, 129  ;SolidPlatform_5_Slow_O
-	.db 122, 14, 53, 128  ;SolidPlatform_1_Slow
-	.db 122, 14, 45, 127  ;SolidPlatform_1_Slow_O
-	.db 122, 14, 37, 126  ;SolidPlatform_4_Slow
-	.db 122, 255, 37, 82  ;SG_SolidPlatform1
 	.db 100, 255, 90, 81  ;SG_Platform6
+	.db 122, 255, 37, 82  ;SG_SolidPlatform1
 	.db 155, 255, 14, 80  ;SG_Platform5
-	.db 211, 9, 39, 119  ;Spikes_0_Fast
+	.db 202, 255, 1, 77  ;SG_Platform4
+	.db 202, 255, 55, 82  ;SG_SolidPlatform1
+	.db 202, 255, 91, 76  ;SG_Platform3
 	.db 131, 9, 62, 122  ;Spikes_3_Fast
+	.db 211, 9, 39, 119  ;Spikes_0_Fast
 	.db 211, 9, 91, 119  ;Spikes_0_Fast
 
 MG2_Data_9:
@@ -866,12 +821,8 @@ MG2_Data_7:
 
 MG2_Data_6:
 	.db 1
-	.db 12
+	.db 8
 	.db 53, 255, 52, 82  ;SG_SolidPlatform1
-	.db 53, 14, 52, 126  ;SolidPlatform_4_Slow
-	.db 53, 14, 60, 127  ;SolidPlatform_1_Slow_O
-	.db 53, 14, 68, 128  ;SolidPlatform_1_Slow
-	.db 53, 14, 75, 129  ;SolidPlatform_5_Slow_O
 	.db 8, 255, 90, 81  ;SG_Platform6
 	.db 147, 255, 27, 83  ;SG_SolidPlatform2
 	.db 107, 255, 33, 81  ;SG_Platform6
@@ -955,5 +906,5 @@ MG2_Data_0:
 
 
 player_start_pos_testing:
-	.dl 32512
-	.dl 4489984
+	.dl 29952
+	.dl 4521472

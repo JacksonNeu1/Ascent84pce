@@ -1,5 +1,474 @@
-position_animation_data:
-	.db 243
+position_animation_data_0:
+	.db 120
+	.dl FG_Data_22 + 2
+	.db 10
+	.db 128
+	.dl FG_Data_22 + 6
+	.db 3
+	.db 133
+	.dl FG_Data_21 + 2
+	.db 16
+	.db 138
+	.dl FG_Data_20 + 2
+	.db 38
+	.db 128
+	.dl FG_Data_18 + 2
+	.db 31
+	.db 193
+	.dl FG_Data_16 + 2
+	.db 10
+	.db 183
+	.dl FG_Data_16 + 6
+	.db 3
+	.db 169
+	.dl FG_Data_15 + 6
+	.db 74
+	.db 86
+	.dl FG_Data_15 + 10
+	.db 82
+	.db 131
+	.dl FG_Data_14 + 2
+	.db 59
+	.db 171
+	.dl FG_Data_12 + 2
+	.db 51
+	.db 222
+	.dl FG_Data_10 + 2
+	.db 9
+	.db 120
+	.dl FG_Data_10 + 6
+	.db 38
+	.db 171
+	.dl FG_Data_8 + 10
+	.db 31
+	.db 127
+	.dl FG_Data_7 + 2
+	.db 25
+	.db 86
+	.dl FG_Data_6 + 2
+	.db 31
+	.db 108
+	.dl FG_Data_5 + 2
+	.db 38
+	.db 182
+	.dl FG_Data_4 + 2
+	.db 16
+	.db 223
+	.dl FG_Data_3 + 2
+	.db 10
+	.db 174
+	.dl FG_Data_3 + 6
+	.db 3
+	.db 138
+	.dl FG_Data_2 + 2
+	.db 2
+	.db 58
+	.dl FG_Data_2 + 6
+	.db 16
+	.db 56
+	.dl FG_Data_2 + 50
+	.db 90
+	.db 77
+	.dl FG_Data_2 + 54
+	.db 90
+	.db 73
+	.dl FG_Data_2 + 58
+	.db 90
+	.db 69
+	.dl FG_Data_2 + 62
+	.db 111
+	.db 65
+	.dl FG_Data_2 + 66
+	.db 104
+	.db 64
+	.dl FG_Data_2 + 70
+	.db 97
+	.db 63
+	.dl FG_Data_2 + 74
+	.db 90
+	.db 62
+	.dl FG_Data_2 + 78
+	.db 111
+	.db 62
+	.dl FG_Data_2 + 82
+	.db 104
+	.db 63
+	.dl FG_Data_2 + 86
+	.db 97
+	.db 71
+	.dl FG_Data_2 + 90
+	.db 90
+	.db 75
+	.dl FG_Data_2 + 94
+	.db 97
+	.db 67
+	.dl FG_Data_2 + 98
+	.db 90
+	.db 79
+	.dl FG_Data_2 + 110
+	.db 38
+	.db 62
+	.dl FG_Data_1 + 2
+	.db 31
+	.db 57
+	.dl FG_Data_1 + 6
+	.db 38
+	.db 65
+	.dl MG_Data_16 + 68
+	.db 5
+	.db 9
+	.dl MG_Data_16 + 66
+	.db 31
+	.db 188
+	.dl MG_Data_16 + 70
+	.db 118
+	.db 138
+	.dl MG_Data_14 + 70
+	.db 3
+	.db 122
+	.dl MG_Data_13 + 6
+	.db 82
+	.db 40
+	.dl MG_Data_13 + 10
+	.db 2
+	.db 122
+	.dl MG_Data_13 + 30
+	.db 82
+	.db 40
+	.dl MG_Data_12 + 66
+	.db 66
+	.db 87
+	.dl MG_Data_12 + 70
+	.db 82
+	.db 112
+	.dl MG_Data_12 + 82
+	.db 82
+	.db 109
+	.dl MG_Data_10 + 70
+	.db 2
+	.db 91
+	.dl MG_Data_9 + 10
+	.db 82
+	.db 40
+	.dl MG_Data_9 + 14
+	.db 82
+	.db 40
+	.dl MG_Data_9 + 78
+	.db 3
+	.db 106
+	.dl MG_Data_8 + 66
+	.db 3
+	.db 87
+	.dl MG_Data_8 + 78
+	.db 118
+	.db 138
+	.dl MG_Data_7 + 26
+	.db 3
+	.db 95
+	.dl MG_Data_7 + 70
+	.db 17
+	.db 105
+	.dl MG_Data_6 + 70
+	.db 10
+	.db 207
+	.dl MG_Data_5 + 70
+	.db 2
+	.db 165
+	.dl MG_Data_4 + 14
+	.db 45
+	.db 118
+	.dl MG_Data_4 + 54
+	.db 31
+	.db 118
+	.dl MG_Data_4 + 82
+	.db 82
+	.db 98
+	.dl MG_Data_4 + 86
+	.db 82
+	.db 101
+	.dl MG_Data_3 + 68
+	.db 5
+	.db 18
+	.dl MG_Data_3 + 66
+	.db 31
+	.db 188
+	.dl MG_Data_3 + 70
+	.db 118
+	.db 138
+	.dl MG_Data_2 + 10
+	.db 82
+	.db 40
+	.dl MG_Data_2 + 14
+	.db 82
+	.db 40
+	.dl MG_Data_2 + 30
+	.db 3
+	.db 240
+	.dl MG_Data_2 + 82
+	.db 2
+	.db 210
+	.dl MG_Data_1 + 66
+	.db 32
+	.db 198
+	.dl MG_Data_0 + 82
+	.db 17
+	.db 204
+	.dl MG_Data_0 + 86
+	.db 3
+	.db 157
+	.dl TI_Data_0 + 58
+	.db 140
+	.db 215
+	.dl TI_Data_0 + 62
+	.db 141
+	.db 215
+	.dl TI_Data_0 + 66
+	.db 142
+	.db 215
+	.dl TI_Data_0 + 70
+	.db 143
+	.db 221
+	.dl TI_Data_0 + 74
+	.db 144
+	.db 221
+	.dl TI_Data_0 + 78
+	.db 145
+	.db 221
+	.dl TI_Data_0 + 82
+	.db 146
+	.db 221
+	.dl TI_Data_0 + 86
+	.db 147
+	.db 215
+	.dl TI_Data_0 + 90
+	.db 148
+	.db 215
+	.dl TI_Data_0 + 94
+	.db 149
+	.db 220
+	.dl TI_Data_0 + 98
+	.db 143
+	.db 219
+	.dl SG_Vines6 + 6
+	.db 68
+	.db 15
+	.dl SG_Vines6 + 10
+	.db 68
+	.db 31
+	.dl SG_Vines6 + 14
+	.db 68
+	.db 38
+	.dl SG_Vines6 + 18
+	.db 68
+	.db 40
+	.dl SG_Branch1 + 26
+	.db 104
+	.db 0
+	.dl SG_Branch1 + 50
+	.db 97
+	.db 19
+	.dl SG_Branch1 + 60
+	.db 34
+	.db 9
+	.dl SG_Branch2 + 2
+	.db 90
+	.db 0
+	.dl SG_Branch2 + 6
+	.db 69
+	.db 1
+	.dl SG_Branch2 + 72
+	.db 76
+	.db 12
+	.dl SG_Vines5 + 2
+	.db 118
+	.db 0
+	.dl SG_Vines5 + 6
+	.db 125
+	.db 17
+	.dl SG_Vines5 + 10
+	.db 132
+	.db 33
+	.dl SG_Vines5 + 14
+	.db 139
+	.db 40
+	.dl SG_Vines5 + 18
+	.db 118
+	.db 42
+	.dl SG_Vines5 + 22
+	.db 125
+	.db 34
+	.dl SG_Vines5 + 26
+	.db 132
+	.db 33
+	.dl SG_Vines5 + 30
+	.db 139
+	.db 26
+	.dl SG_Vines5 + 34
+	.db 118
+	.db 12
+	.dl SG_Vines7 + 2
+	.db 68
+	.db 33
+	.dl SG_Vines7 + 6
+	.db 68
+	.db 31
+	.dl SG_Vines7 + 10
+	.db 68
+	.db 24
+	.dl SG_Vines7 + 14
+	.db 69
+	.db 15
+	.dl SG_Branch6 + 6
+	.db 76
+	.db 0
+	.dl SG_Branch6 + 30
+	.db 90
+	.db 11
+	.dl SG_Branch6 + 46
+	.db 97
+	.db 12
+	.dl SG_Branch6 + 52
+	.db 62
+	.db 28
+	.dl SG_Branch5 + 14
+	.db 62
+	.db 9
+	.dl SG_Branch5 + 56
+	.db 76
+	.db 4
+	.dl SG_Branch4 + 2
+	.db 75
+	.db 63
+	.dl SG_Branch4 + 8
+	.db 90
+	.db 15
+	.dl SG_Branch4 + 20
+	.db 90
+	.db 6
+	.dl SG_Branch7 + 60
+	.db 83
+	.db 17
+	.dl SG_Branch7 + 66
+	.db 97
+	.db 16
+	.dl SG_Branch7 + 70
+	.db 48
+	.db 16
+	.dl SG_Branch7 + 74
+	.db 90
+	.db 8
+	.dl SG_Branch3 + 18
+	.db 62
+	.db 5
+
+
+
+disable_animation_data_0:
+	.db 0
+
+
+
+sprite_animation_data_0:
+ 
+	.db 0
+
+	.db 0
+
+	.db 0
+
+	.db 0
+
+	.db 13
+	.db 103
+	.db 6 ; DualLeaf2_Fast
+	.db 6 ; DualLeaf2_Fast
+	.db 8 ; DualLeaf1_Fast_O
+	.db 5 ; DualLeaf1_Fast
+	.dl SG_Vines8 + 17
+	.db 96
+	.db 7 ; DualLeaf2_Fast_O
+	.db 6 ; DualLeaf2_Fast
+	.db 5 ; DualLeaf1_Fast
+	.db 8 ; DualLeaf1_Fast_O
+	.dl SG_Vines2 + 17
+	.db 117
+	.db 21 ; Lantern_0_Fast
+	.db 22 ; Lantern_1_Fast
+	.db 23 ; Lantern_2_Fast
+	.db 22 ; Lantern_1_Fast
+	.dl SG_Lantern3 + 5
+	.db 117
+	.db 24 ; Lantern_0_Fast_F
+	.db 25 ; Lantern_1_Fast_F
+	.db 26 ; Lantern_2_Fast_F
+	.db 25 ; Lantern_1_Fast_F
+	.dl SG_Lantern3 + 9
+	.db 131
+	.db 21 ; Lantern_0_Fast
+	.db 22 ; Lantern_1_Fast
+	.db 23 ; Lantern_2_Fast
+	.db 22 ; Lantern_1_Fast
+	.dl SG_Lantern5 + 5
+	.db 131
+	.db 24 ; Lantern_0_Fast_F
+	.db 25 ; Lantern_1_Fast_F
+	.db 26 ; Lantern_2_Fast_F
+	.db 25 ; Lantern_1_Fast_F
+	.dl SG_Lantern5 + 9
+	.db 117
+	.db 21 ; Lantern_0_Fast
+	.db 22 ; Lantern_1_Fast
+	.db 23 ; Lantern_2_Fast
+	.db 22 ; Lantern_1_Fast
+	.dl SG_Lantern4 + 5
+	.db 117
+	.db 24 ; Lantern_0_Fast_F
+	.db 25 ; Lantern_1_Fast_F
+	.db 26 ; Lantern_2_Fast_F
+	.db 25 ; Lantern_1_Fast_F
+	.dl SG_Lantern4 + 9
+	.db 124
+	.db 21 ; Lantern_0_Fast
+	.db 22 ; Lantern_1_Fast
+	.db 23 ; Lantern_2_Fast
+	.db 22 ; Lantern_1_Fast
+	.dl SG_Lantern2 + 5
+	.db 124
+	.db 24 ; Lantern_0_Fast_F
+	.db 25 ; Lantern_1_Fast_F
+	.db 26 ; Lantern_2_Fast_F
+	.db 25 ; Lantern_1_Fast_F
+	.dl SG_Lantern2 + 9
+	.db 131
+	.db 21 ; Lantern_0_Fast
+	.db 22 ; Lantern_1_Fast
+	.db 23 ; Lantern_2_Fast
+	.db 22 ; Lantern_1_Fast
+	.dl SG_Lantern1 + 5
+	.db 131
+	.db 24 ; Lantern_0_Fast_F
+	.db 25 ; Lantern_1_Fast_F
+	.db 26 ; Lantern_2_Fast_F
+	.db 25 ; Lantern_1_Fast_F
+	.dl SG_Lantern1 + 9
+	.db 138
+	.db 5 ; DualLeaf1_Fast
+	.db 6 ; DualLeaf2_Fast
+	.db 7 ; DualLeaf2_Fast_O
+	.db 8 ; DualLeaf1_Fast_O
+	.dl SG_Branch3 + 25
+
+	.db 2
+	.db 97
+	.db 73 ; VineVertical_Slow
+	.db 72 ; VineVertical_Slow_O
+	.dl SG_Vines8 + 13
+	.db 97
+	.db 73 ; VineVertical_Slow
+	.db 72 ; VineVertical_Slow_O
+	.dl SG_Vines2 + 13
+position_animation_data_1:
+	.db 134
 	.dl FG_Data_128 + 6
 	.db 60
 	.db 48
@@ -162,120 +631,6 @@ position_animation_data:
 	.dl FG_Data_74 + 10
 	.db 102
 	.db 107
-	.dl FG_Data_22 + 2
-	.db 10
-	.db 128
-	.dl FG_Data_22 + 6
-	.db 3
-	.db 133
-	.dl FG_Data_21 + 2
-	.db 16
-	.db 138
-	.dl FG_Data_20 + 2
-	.db 38
-	.db 128
-	.dl FG_Data_18 + 2
-	.db 31
-	.db 193
-	.dl FG_Data_16 + 2
-	.db 10
-	.db 183
-	.dl FG_Data_16 + 6
-	.db 3
-	.db 169
-	.dl FG_Data_15 + 6
-	.db 74
-	.db 86
-	.dl FG_Data_15 + 10
-	.db 82
-	.db 131
-	.dl FG_Data_14 + 2
-	.db 59
-	.db 171
-	.dl FG_Data_12 + 2
-	.db 51
-	.db 222
-	.dl FG_Data_10 + 2
-	.db 9
-	.db 120
-	.dl FG_Data_10 + 6
-	.db 38
-	.db 171
-	.dl FG_Data_8 + 10
-	.db 31
-	.db 127
-	.dl FG_Data_7 + 2
-	.db 25
-	.db 86
-	.dl FG_Data_6 + 2
-	.db 31
-	.db 108
-	.dl FG_Data_5 + 2
-	.db 38
-	.db 182
-	.dl FG_Data_4 + 2
-	.db 16
-	.db 223
-	.dl FG_Data_3 + 2
-	.db 10
-	.db 174
-	.dl FG_Data_3 + 6
-	.db 3
-	.db 138
-	.dl FG_Data_2 + 2
-	.db 2
-	.db 58
-	.dl FG_Data_2 + 6
-	.db 16
-	.db 56
-	.dl FG_Data_2 + 50
-	.db 90
-	.db 77
-	.dl FG_Data_2 + 54
-	.db 90
-	.db 73
-	.dl FG_Data_2 + 58
-	.db 90
-	.db 69
-	.dl FG_Data_2 + 62
-	.db 111
-	.db 65
-	.dl FG_Data_2 + 66
-	.db 104
-	.db 64
-	.dl FG_Data_2 + 70
-	.db 97
-	.db 63
-	.dl FG_Data_2 + 74
-	.db 90
-	.db 62
-	.dl FG_Data_2 + 78
-	.db 111
-	.db 62
-	.dl FG_Data_2 + 82
-	.db 104
-	.db 63
-	.dl FG_Data_2 + 86
-	.db 97
-	.db 71
-	.dl FG_Data_2 + 90
-	.db 90
-	.db 75
-	.dl FG_Data_2 + 94
-	.db 97
-	.db 67
-	.dl FG_Data_2 + 98
-	.db 90
-	.db 79
-	.dl FG_Data_2 + 110
-	.db 38
-	.db 62
-	.dl FG_Data_1 + 2
-	.db 31
-	.db 57
-	.dl FG_Data_1 + 6
-	.db 38
-	.db 65
 	.dl MG_Data_60 + 38
 	.db 88
 	.db 102
@@ -414,108 +769,6 @@ position_animation_data:
 	.dl MG_Data_36 + 130
 	.db 102
 	.db 199
-	.dl MG_Data_16 + 68
-	.db 5
-	.db 9
-	.dl MG_Data_16 + 66
-	.db 31
-	.db 188
-	.dl MG_Data_16 + 70
-	.db 118
-	.db 138
-	.dl MG_Data_14 + 70
-	.db 3
-	.db 122
-	.dl MG_Data_13 + 6
-	.db 82
-	.db 40
-	.dl MG_Data_13 + 10
-	.db 2
-	.db 122
-	.dl MG_Data_13 + 30
-	.db 82
-	.db 40
-	.dl MG_Data_12 + 66
-	.db 66
-	.db 87
-	.dl MG_Data_12 + 70
-	.db 82
-	.db 112
-	.dl MG_Data_12 + 82
-	.db 82
-	.db 109
-	.dl MG_Data_10 + 70
-	.db 2
-	.db 91
-	.dl MG_Data_9 + 10
-	.db 82
-	.db 40
-	.dl MG_Data_9 + 14
-	.db 82
-	.db 40
-	.dl MG_Data_9 + 78
-	.db 3
-	.db 106
-	.dl MG_Data_8 + 66
-	.db 3
-	.db 87
-	.dl MG_Data_8 + 78
-	.db 118
-	.db 138
-	.dl MG_Data_7 + 26
-	.db 3
-	.db 95
-	.dl MG_Data_7 + 70
-	.db 17
-	.db 105
-	.dl MG_Data_6 + 70
-	.db 10
-	.db 207
-	.dl MG_Data_5 + 70
-	.db 2
-	.db 165
-	.dl MG_Data_4 + 14
-	.db 45
-	.db 118
-	.dl MG_Data_4 + 54
-	.db 31
-	.db 118
-	.dl MG_Data_4 + 82
-	.db 82
-	.db 98
-	.dl MG_Data_4 + 86
-	.db 82
-	.db 101
-	.dl MG_Data_3 + 68
-	.db 5
-	.db 18
-	.dl MG_Data_3 + 66
-	.db 31
-	.db 188
-	.dl MG_Data_3 + 70
-	.db 118
-	.db 138
-	.dl MG_Data_2 + 10
-	.db 82
-	.db 40
-	.dl MG_Data_2 + 14
-	.db 82
-	.db 40
-	.dl MG_Data_2 + 30
-	.db 3
-	.db 240
-	.dl MG_Data_2 + 82
-	.db 2
-	.db 210
-	.dl MG_Data_1 + 66
-	.db 32
-	.db 198
-	.dl MG_Data_0 + 82
-	.db 17
-	.db 204
-	.dl MG_Data_0 + 86
-	.db 3
-	.db 157
 	.dl MG2_Data_61 + 6
 	.db 40
 	.db 23
@@ -546,27 +799,6 @@ position_animation_data:
 	.dl MG2_Data_38 + 22
 	.db 40
 	.db 213
-	.dl SG_Vines6 + 6
-	.db 68
-	.db 15
-	.dl SG_Vines6 + 10
-	.db 68
-	.db 31
-	.dl SG_Vines6 + 14
-	.db 68
-	.db 38
-	.dl SG_Vines6 + 18
-	.db 68
-	.db 40
-	.dl SG_Branch1 + 26
-	.db 104
-	.db 0
-	.dl SG_Branch1 + 50
-	.db 97
-	.db 19
-	.dl SG_Branch1 + 60
-	.db 34
-	.db 9
 	.dl SG_TurtleP3 + 4
 	.db 7
 	.db 1
@@ -639,100 +871,79 @@ position_animation_data:
 	.dl SG_TurtleY1 + 12
 	.db 29
 	.db 3
-	.dl SG_Branch2 + 2
-	.db 90
+
+
+
+disable_animation_data_1:
+	.db 16
+	.dl SG_TurtleP3 + 7
 	.db 0
-	.dl SG_Branch2 + 6
-	.db 69
-	.db 1
-	.dl SG_Branch2 + 72
-	.db 76
-	.db 12
-	.dl SG_Vines5 + 2
-	.db 118
-	.db 0
-	.dl SG_Vines5 + 6
-	.db 125
-	.db 17
-	.dl SG_Vines5 + 10
-	.db 132
-	.db 33
-	.dl SG_Vines5 + 14
-	.db 139
-	.db 40
-	.dl SG_Vines5 + 18
-	.db 118
+	.db %01000000
+	.db 5
+	.dl SG_TurtleP3 + 11
+	.db 14
+	.db %01000000
+	.db 5
+	.dl SG_TurtleY3 + 7
 	.db 42
-	.dl SG_Vines5 + 22
-	.db 125
-	.db 34
-	.dl SG_Vines5 + 26
-	.db 132
-	.db 33
-	.dl SG_Vines5 + 30
-	.db 139
-	.db 26
-	.dl SG_Vines5 + 34
-	.db 118
-	.db 12
-	.dl SG_Vines7 + 2
-	.db 68
-	.db 33
-	.dl SG_Vines7 + 6
-	.db 68
-	.db 31
-	.dl SG_Vines7 + 10
-	.db 68
-	.db 24
-	.dl SG_Vines7 + 14
-	.db 69
-	.db 15
-	.dl SG_Branch6 + 6
-	.db 76
-	.db 0
-	.dl SG_Branch6 + 30
-	.db 90
-	.db 11
-	.dl SG_Branch6 + 46
-	.db 97
-	.db 12
-	.dl SG_Branch6 + 52
-	.db 62
+	.db %01000000
+	.db 5
+	.dl SG_TurtleY3 + 11
 	.db 28
-	.dl SG_Branch5 + 14
-	.db 62
-	.db 9
-	.dl SG_Branch5 + 56
-	.db 76
-	.db 4
-	.dl SG_Branch4 + 2
-	.db 75
-	.db 63
-	.dl SG_Branch4 + 8
-	.db 90
-	.db 15
-	.dl SG_Branch4 + 20
-	.db 90
-	.db 6
-	.dl SG_Branch7 + 60
-	.db 83
-	.db 17
-	.dl SG_Branch7 + 66
-	.db 97
-	.db 16
-	.dl SG_Branch7 + 70
-	.db 48
-	.db 16
-	.dl SG_Branch7 + 74
-	.db 90
-	.db 8
-	.dl SG_Branch3 + 18
-	.db 62
+	.db %01000000
+	.db 5
+	.dl SG_TurtleB2 + 7
+	.db 0
+	.db %01000000
+	.db 5
+	.dl SG_TurtleB2 + 11
+	.db 14
+	.db %01000000
+	.db 5
+	.dl SG_TurtleP2 + 7
+	.db 35
+	.db %01000000
+	.db 5
+	.dl SG_TurtleP2 + 11
+	.db 49
+	.db %01000000
+	.db 5
+	.dl SG_TurtleY2 + 7
+	.db 0
+	.db %01000000
+	.db 5
+	.dl SG_TurtleY2 + 11
+	.db 14
+	.db %01000000
+	.db 5
+	.dl SG_TurtleP + 7
+	.db 42
+	.db %01000000
+	.db 5
+	.dl SG_TurtleP + 11
+	.db 28
+	.db %01000000
+	.db 5
+	.dl SG_TurtleB + 7
+	.db 49
+	.db %01000000
+	.db 5
+	.dl SG_TurtleB + 11
+	.db 35
+	.db %01000000
+	.db 5
+	.dl SG_TurtleY1 + 7
+	.db 49
+	.db %01000000
+	.db 5
+	.dl SG_TurtleY1 + 11
+	.db 35
+	.db %01000000
 	.db 5
 
 
 
-sprite_animation_data:
+sprite_animation_data_1:
  
 	.db 16
 	.db 102
@@ -896,37 +1107,7 @@ sprite_animation_data:
 	.db 106, 5 ; Truetle_11_Slow_F
 	.dl SG_TurtleY1 + 13
 
-	.db 13
-	.db 117
-	.db 84, 37 ; ZigsAndZags_42_Slow_O_F
-	.db 85, 38 ; ZigsAndZags_43_Slow_F
-	.db 86, 37 ; ZigsAndZags_42_Slow_F
-	.db 85, 38 ; ZigsAndZags_43_Slow_F
-	.dl MG_Data_69 + 17
-	.db 117
-	.db 77, 37 ; ZigsAndZags_38_Slow
-	.db 78, 38 ; ZigsAndZags_39_Slow_O
-	.db 79, 37 ; ZigsAndZags_38_Slow_O
-	.db 80, 38 ; ZigsAndZags_39_Slow
-	.dl MG_Data_69 + 33
-	.db 117
-	.db 65, 38 ; ZigsAndZags_46_Slow_O
-	.db 66, 42 ; ZigsAndZags_47_Slow_O
-	.db 67, 43 ; ZigsAndZags_48_Slow_O
-	.db 68, 42 ; ZigsAndZags_49_Slow
-	.dl MG_Data_69 + 61
-	.db 117
-	.db 57, 38 ; ZigsAndZags_40_Slow_F
-	.db 58, 37 ; ZigsAndZags_41_Slow_F
-	.db 59, 38 ; ZigsAndZags_40_Slow_O_F
-	.db 60, 37 ; ZigsAndZags_41_Slow_O_F
-	.dl MG_Data_69 + 85
-	.db 117
-	.db 69, 38 ; ZigsAndZags_54_Slow_O
-	.db 70, 42 ; ZigsAndZags_55_Slow
-	.db 71, 43 ; ZigsAndZags_56_Slow_O
-	.db 72, 42 ; ZigsAndZags_57_Slow_O
-	.dl MG_Data_69 + 97
+	.db 3
 	.db 89
 	.db 105, 7 ; Truetle_6_Slow_F
 	.db 106, 5 ; Truetle_11_Slow_F
@@ -945,6 +1126,237 @@ sprite_animation_data:
 	.db 112, 3 ; Truetle_5_Slow
 	.db 111, 5 ; Truetle_7_Slow
 	.dl SG_TurtleB4 + 9
+
+	.db 0
+
+	.db 0
+
+	.db 12
+	.db 124
+	.db 30 ; CityBanners_3_Fast
+	.db 31 ; CityBanners_3_Fast_O
+	.db 31 ; CityBanners_3_Fast_O
+	.db 30 ; CityBanners_3_Fast
+	.dl SG_Banner3 + 9
+	.db 131
+	.db 50 ; CityBanners_7_Fast
+	.db 51 ; CityBanners_7_Fast_O
+	.db 51 ; CityBanners_7_Fast_O
+	.db 50 ; CityBanners_7_Fast
+	.dl SG_Banner3 + 13
+	.db 138
+	.db 52 ; CityBanners_8_Fast
+	.db 53 ; CityBanners_8_Fast_O
+	.db 52 ; CityBanners_8_Fast
+	.db 53 ; CityBanners_8_Fast_O
+	.dl SG_Banner3 + 17
+	.db 117
+	.db 36 ; CityBanners_4_Slow
+	.db 36 ; CityBanners_4_Slow
+	.db 37 ; CityBanners_4_Slow_O
+	.db 37 ; CityBanners_4_Slow_O
+	.dl SG_Banner3 + 21
+	.db 124
+	.db 30 ; CityBanners_3_Fast
+	.db 30 ; CityBanners_3_Fast
+	.db 31 ; CityBanners_3_Fast_O
+	.db 31 ; CityBanners_3_Fast_O
+	.dl SG_Banner2 + 9
+	.db 131
+	.db 38 ; CityBanners_9_Fast
+	.db 39 ; CityBanners_9_Fast_O
+	.db 39 ; CityBanners_9_Fast_O
+	.db 38 ; CityBanners_9_Fast
+	.dl SG_Banner2 + 13
+	.db 138
+	.db 40 ; CityBanners_10_Fast
+	.db 41 ; CityBanners_10_Fast_O
+	.db 40 ; CityBanners_10_Fast
+	.db 41 ; CityBanners_10_Fast_O
+	.dl SG_Banner2 + 17
+	.db 117
+	.db 36 ; CityBanners_4_Slow
+	.db 36 ; CityBanners_4_Slow
+	.db 37 ; CityBanners_4_Slow_O
+	.db 37 ; CityBanners_4_Slow_O
+	.dl SG_Banner2 + 21
+	.db 117
+	.db 30 ; CityBanners_3_Fast
+	.db 30 ; CityBanners_3_Fast
+	.db 31 ; CityBanners_3_Fast_O
+	.db 31 ; CityBanners_3_Fast_O
+	.dl SG_Banner1 + 9
+	.db 124
+	.db 32 ; CityBanners_5_Fast
+	.db 32 ; CityBanners_5_Fast
+	.db 33 ; CityBanners_5_Fast_O
+	.db 33 ; CityBanners_5_Fast_O
+	.dl SG_Banner1 + 13
+	.db 131
+	.db 34 ; CityBanners_6_Fast
+	.db 34 ; CityBanners_6_Fast
+	.db 35 ; CityBanners_6_Fast_O
+	.db 35 ; CityBanners_6_Fast_O
+	.dl SG_Banner1 + 17
+	.db 138
+	.db 36 ; CityBanners_4_Slow
+	.db 37 ; CityBanners_4_Slow_O
+	.db 37 ; CityBanners_4_Slow_O
+	.db 37 ; CityBanners_4_Slow_O
+	.dl SG_Banner1 + 21
+
+	.db 8
+	.db 20
+	.db 116 ; Truetle_1_Fast
+	.db 117 ; Truetle_1_Fast_F
+	.dl SG_TurtleP3 + 5
+	.db 34
+	.db 100 ; Truetle_4_Fast
+	.db 101 ; Truetle_4_Fast_F
+	.dl SG_TurtleY3 + 5
+	.db 20
+	.db 108 ; Truetle_0_Fast
+	.db 109 ; Truetle_0_Fast_F
+	.dl SG_TurtleB2 + 5
+	.db 55
+	.db 116 ; Truetle_1_Fast
+	.db 117 ; Truetle_1_Fast_F
+	.dl SG_TurtleP2 + 5
+	.db 20
+	.db 100 ; Truetle_4_Fast
+	.db 101 ; Truetle_4_Fast_F
+	.dl SG_TurtleY2 + 5
+	.db 34
+	.db 116 ; Truetle_1_Fast
+	.db 117 ; Truetle_1_Fast_F
+	.dl SG_TurtleP + 5
+	.db 41
+	.db 108 ; Truetle_0_Fast
+	.db 109 ; Truetle_0_Fast_F
+	.dl SG_TurtleB + 5
+	.db 41
+	.db 100 ; Truetle_4_Fast
+	.db 101 ; Truetle_4_Fast_F
+	.dl SG_TurtleY1 + 5
+position_animation_data_2:
+	.db 8
+	.dl MG_Data_69 + 52
+	.db 1
+	.db 13
+	.dl MG_Data_69 + 56
+	.db 1
+	.db 13
+	.dl MG_Data_69 + 60
+	.db 1
+	.db 13
+	.dl MG_Data_69 + 64
+	.db 1
+	.db 13
+	.dl MG2_Data_69 + 14
+	.db 1
+	.db 19
+	.dl collision_data_69 + 3
+	.db 1
+	.db 79
+	.dl collision_data_69 + 4
+	.db 1
+	.db 14
+	.dl collision_data_69 + 26
+	.db 1
+	.db 8
+
+
+
+disable_animation_data_2:
+	.db 20
+	.dl SG_SpacePlatform1 + 11
+	.db 112
+	.db %11100000
+	.db 3
+	.dl SG_SpacePlatform1 + 15
+	.db 119
+	.db %11100000
+	.db 3
+	.dl SG_SpacePlatform1 + 19
+	.db 126
+	.db %11100000
+	.db 3
+	.dl SG_SpacePlatform1 + 23
+	.db 133
+	.db %11100000
+	.db 3
+	.dl SG_AntigravZoneFG_3 + 3
+	.db 140
+	.db %00000001
+	.db 12
+	.dl SG_AntigravZoneFG_3 + 7
+	.db 140
+	.db %10000001
+	.db 12
+	.dl SG_AntigravZoneFG_3 + 11
+	.db 140
+	.db %00000001
+	.db 12
+	.dl SG_AntigravZoneFG_3 + 15
+	.db 140
+	.db %10000001
+	.db 12
+	.dl SG_AntigravZoneFG_3 + 19
+	.db 140
+	.db %00000001
+	.db 12
+	.dl SG_AntigravZoneFG_3 + 23
+	.db 140
+	.db %10000001
+	.db 12
+	.dl SG_AntigravZoneFG_3 + 27
+	.db 140
+	.db %00000001
+	.db 12
+	.dl SG_AntigravZoneFG_3 + 31
+	.db 140
+	.db %10000001
+	.db 12
+	.dl SG_AntigravZoneFG_2 + 3
+	.db 140
+	.db %10000001
+	.db 12
+	.dl SG_AntigravZoneFG_2 + 7
+	.db 140
+	.db %00000001
+	.db 12
+	.dl SG_AntigravZoneFG_2 + 11
+	.db 140
+	.db %10000001
+	.db 12
+	.dl SG_AntigravZoneFG_2 + 15
+	.db 140
+	.db %00000001
+	.db 12
+	.dl SG_AntigravZoneFG_2 + 19
+	.db 140
+	.db %10000001
+	.db 12
+	.dl SG_AntigravZoneFG_2 + 23
+	.db 140
+	.db %00000001
+	.db 12
+	.dl SG_AntigravZoneFG_2 + 27
+	.db 140
+	.db %10000001
+	.db 12
+	.dl SG_AntigravZoneFG_2 + 31
+	.db 140
+	.db %00000001
+	.db 12
+
+
+
+sprite_animation_data_2:
+ 
+	.db 0
+
+	.db 5
 	.db 117
 	.db 84, 37 ; ZigsAndZags_42_Slow_O_F
 	.db 85, 38 ; ZigsAndZags_43_Slow_F
@@ -976,19 +1388,7 @@ sprite_animation_data:
 	.db 60, 37 ; ZigsAndZags_41_Slow_O_F
 	.dl SG_Spiral6 + 5
 
-	.db 5
-	.db 118
-	.db 61, 24 ; ZigsAndZags_4_Slow_O_F
-	.db 62, 26 ; ZigsAndZags_6_Slow_F
-	.dl MG_Data_69 + 53
-	.db 118
-	.db 63, 25 ; ZigsAndZags_5_Slow_O
-	.db 64, 26 ; ZigsAndZags_7_Slow
-	.dl MG_Data_69 + 69
-	.db 118
-	.db 61, 24 ; ZigsAndZags_4_Slow_O_F
-	.db 62, 26 ; ZigsAndZags_6_Slow_F
-	.dl MG_Data_69 + 77
+	.db 2
 	.db 118
 	.db 63, 25 ; ZigsAndZags_5_Slow_O
 	.db 64, 26 ; ZigsAndZags_7_Slow
@@ -998,47 +1398,7 @@ sprite_animation_data:
 	.db 62, 26 ; ZigsAndZags_6_Slow_F
 	.dl SG_Zig4 + 5
 
-	.db 10
-	.db 4
-	.db 24 ; WaveySpaceLines_0_Fast
-	.db 25 ; WaveySpaceLines_1_Fast
-	.db 26 ; WaveySpaceLines_2_Fast
-	.db 27 ; WaveySpaceLines_3_Fast
-	.db 28 ; WaveySpaceLines_4_Fast
-	.db 29 ; WaveySpaceLines_5_Fast
-	.db 30 ; WaveySpaceLines_6_Fast
-	.db 31 ; WaveySpaceLines_7_Fast
-	.dl MG2_Data_68 + 17
-	.db 4
-	.db 32 ; WaveySpaceLines_8_Fast
-	.db 33 ; WaveySpaceLines_9_Fast
-	.db 34 ; WaveySpaceLines_10_Fast
-	.db 35 ; WaveySpaceLines_11_Fast
-	.db 36 ; WaveySpaceLines_12_Fast
-	.db 37 ; WaveySpaceLines_13_Fast
-	.db 38 ; WaveySpaceLines_14_Fast
-	.db 39 ; WaveySpaceLines_15_Fast
-	.dl MG2_Data_68 + 21
-	.db 4
-	.db 40 ; WaveySpaceLines_16_Fast
-	.db 41 ; WaveySpaceLines_17_Fast
-	.db 42 ; WaveySpaceLines_18_Fast
-	.db 43 ; WaveySpaceLines_19_Fast
-	.db 44 ; WaveySpaceLines_20_Fast
-	.db 45 ; WaveySpaceLines_21_Fast
-	.db 46 ; WaveySpaceLines_22_Fast
-	.db 47 ; WaveySpaceLines_23_Fast
-	.dl MG2_Data_68 + 25
-	.db 4
-	.db 48 ; WaveySpaceLines_8_Fast_F
-	.db 49 ; WaveySpaceLines_9_Fast_F
-	.db 50 ; WaveySpaceLines_10_Fast_F
-	.db 51 ; WaveySpaceLines_11_Fast_F
-	.db 52 ; WaveySpaceLines_12_Fast_F
-	.db 53 ; WaveySpaceLines_13_Fast_F
-	.db 54 ; WaveySpaceLines_14_Fast_F
-	.db 55 ; WaveySpaceLines_15_Fast_F
-	.dl MG2_Data_68 + 29
+	.db 6
 	.db 4
 	.db 8 ; SpacePlatformsNew_0_Fast
 	.db 9 ; SpacePlatformsNew_4_Fast
@@ -1100,31 +1460,7 @@ sprite_animation_data:
 	.db 55 ; WaveySpaceLines_15_Fast_F
 	.dl SG_SpacePlatform1 + 25
 
-	.db 60
-	.db 117
-	.db 73 ; ZigsAndZags_12_Slow
-	.db 74 ; ZigsAndZags_13_Slow
-	.db 75 ; ZigsAndZags_12_Slow_O_F
-	.db 76 ; ZigsAndZags_13_Slow_O
-	.dl MG_Data_69 + 9
-	.db 117
-	.db 81 ; ZigsAndZags_34_Slow_F
-	.db 82 ; ZigsAndZags_35_Slow_O_F
-	.db 83 ; ZigsAndZags_34_Slow_O_F
-	.db 82 ; ZigsAndZags_35_Slow_O_F
-	.dl MG_Data_69 + 25
-	.db 117
-	.db 73 ; ZigsAndZags_12_Slow
-	.db 74 ; ZigsAndZags_13_Slow
-	.db 75 ; ZigsAndZags_12_Slow_O_F
-	.db 76 ; ZigsAndZags_13_Slow_O
-	.dl MG_Data_69 + 41
-	.db 117
-	.db 54 ; ZigsAndZags_32_Slow_O
-	.db 55 ; ZigsAndZags_33_Slow_O
-	.db 56 ; ZigsAndZags_32_Slow
-	.db 55 ; ZigsAndZags_33_Slow_O
-	.dl MG_Data_69 + 93
+	.db 31
 	.db 117
 	.db 101 ; AntigravZone_2_Fast
 	.db 102 ; AntigravZone_7_Fast
@@ -1311,158 +1647,12 @@ sprite_animation_data:
 	.db 56 ; ZigsAndZags_32_Slow
 	.db 55 ; ZigsAndZags_33_Slow_O
 	.dl SG_Spiral2 + 5
-	.db 124
-	.db 30 ; CityBanners_3_Fast
-	.db 31 ; CityBanners_3_Fast_O
-	.db 31 ; CityBanners_3_Fast_O
-	.db 30 ; CityBanners_3_Fast
-	.dl SG_Banner3 + 9
-	.db 131
-	.db 50 ; CityBanners_7_Fast
-	.db 51 ; CityBanners_7_Fast_O
-	.db 51 ; CityBanners_7_Fast_O
-	.db 50 ; CityBanners_7_Fast
-	.dl SG_Banner3 + 13
-	.db 138
-	.db 52 ; CityBanners_8_Fast
-	.db 53 ; CityBanners_8_Fast_O
-	.db 52 ; CityBanners_8_Fast
-	.db 53 ; CityBanners_8_Fast_O
-	.dl SG_Banner3 + 17
-	.db 117
-	.db 36 ; CityBanners_4_Slow
-	.db 36 ; CityBanners_4_Slow
-	.db 37 ; CityBanners_4_Slow_O
-	.db 37 ; CityBanners_4_Slow_O
-	.dl SG_Banner3 + 21
-	.db 124
-	.db 30 ; CityBanners_3_Fast
-	.db 30 ; CityBanners_3_Fast
-	.db 31 ; CityBanners_3_Fast_O
-	.db 31 ; CityBanners_3_Fast_O
-	.dl SG_Banner2 + 9
-	.db 131
-	.db 38 ; CityBanners_9_Fast
-	.db 39 ; CityBanners_9_Fast_O
-	.db 39 ; CityBanners_9_Fast_O
-	.db 38 ; CityBanners_9_Fast
-	.dl SG_Banner2 + 13
-	.db 138
-	.db 40 ; CityBanners_10_Fast
-	.db 41 ; CityBanners_10_Fast_O
-	.db 40 ; CityBanners_10_Fast
-	.db 41 ; CityBanners_10_Fast_O
-	.dl SG_Banner2 + 17
-	.db 117
-	.db 36 ; CityBanners_4_Slow
-	.db 36 ; CityBanners_4_Slow
-	.db 37 ; CityBanners_4_Slow_O
-	.db 37 ; CityBanners_4_Slow_O
-	.dl SG_Banner2 + 21
-	.db 117
-	.db 30 ; CityBanners_3_Fast
-	.db 30 ; CityBanners_3_Fast
-	.db 31 ; CityBanners_3_Fast_O
-	.db 31 ; CityBanners_3_Fast_O
-	.dl SG_Banner1 + 9
-	.db 124
-	.db 32 ; CityBanners_5_Fast
-	.db 32 ; CityBanners_5_Fast
-	.db 33 ; CityBanners_5_Fast_O
-	.db 33 ; CityBanners_5_Fast_O
-	.dl SG_Banner1 + 13
-	.db 131
-	.db 34 ; CityBanners_6_Fast
-	.db 34 ; CityBanners_6_Fast
-	.db 35 ; CityBanners_6_Fast_O
-	.db 35 ; CityBanners_6_Fast_O
-	.dl SG_Banner1 + 17
-	.db 138
-	.db 36 ; CityBanners_4_Slow
-	.db 37 ; CityBanners_4_Slow_O
-	.db 37 ; CityBanners_4_Slow_O
-	.db 37 ; CityBanners_4_Slow_O
-	.dl SG_Banner1 + 21
-	.db 103
-	.db 6 ; DualLeaf2_Fast
-	.db 6 ; DualLeaf2_Fast
-	.db 8 ; DualLeaf1_Fast_O
-	.db 5 ; DualLeaf1_Fast
-	.dl SG_Vines8 + 17
-	.db 96
-	.db 7 ; DualLeaf2_Fast_O
-	.db 6 ; DualLeaf2_Fast
-	.db 5 ; DualLeaf1_Fast
-	.db 8 ; DualLeaf1_Fast_O
-	.dl SG_Vines2 + 17
-	.db 117
-	.db 21 ; Lantern_0_Fast
-	.db 22 ; Lantern_1_Fast
-	.db 23 ; Lantern_2_Fast
-	.db 22 ; Lantern_1_Fast
-	.dl SG_Lantern3 + 5
-	.db 117
-	.db 24 ; Lantern_0_Fast_F
-	.db 25 ; Lantern_1_Fast_F
-	.db 26 ; Lantern_2_Fast_F
-	.db 25 ; Lantern_1_Fast_F
-	.dl SG_Lantern3 + 9
-	.db 131
-	.db 21 ; Lantern_0_Fast
-	.db 22 ; Lantern_1_Fast
-	.db 23 ; Lantern_2_Fast
-	.db 22 ; Lantern_1_Fast
-	.dl SG_Lantern5 + 5
-	.db 131
-	.db 24 ; Lantern_0_Fast_F
-	.db 25 ; Lantern_1_Fast_F
-	.db 26 ; Lantern_2_Fast_F
-	.db 25 ; Lantern_1_Fast_F
-	.dl SG_Lantern5 + 9
-	.db 117
-	.db 21 ; Lantern_0_Fast
-	.db 22 ; Lantern_1_Fast
-	.db 23 ; Lantern_2_Fast
-	.db 22 ; Lantern_1_Fast
-	.dl SG_Lantern4 + 5
-	.db 117
-	.db 24 ; Lantern_0_Fast_F
-	.db 25 ; Lantern_1_Fast_F
-	.db 26 ; Lantern_2_Fast_F
-	.db 25 ; Lantern_1_Fast_F
-	.dl SG_Lantern4 + 9
-	.db 124
-	.db 21 ; Lantern_0_Fast
-	.db 22 ; Lantern_1_Fast
-	.db 23 ; Lantern_2_Fast
-	.db 22 ; Lantern_1_Fast
-	.dl SG_Lantern2 + 5
-	.db 124
-	.db 24 ; Lantern_0_Fast_F
-	.db 25 ; Lantern_1_Fast_F
-	.db 26 ; Lantern_2_Fast_F
-	.db 25 ; Lantern_1_Fast_F
-	.dl SG_Lantern2 + 9
-	.db 131
-	.db 21 ; Lantern_0_Fast
-	.db 22 ; Lantern_1_Fast
-	.db 23 ; Lantern_2_Fast
-	.db 22 ; Lantern_1_Fast
-	.dl SG_Lantern1 + 5
-	.db 131
-	.db 24 ; Lantern_0_Fast_F
-	.db 25 ; Lantern_1_Fast_F
-	.db 26 ; Lantern_2_Fast_F
-	.db 25 ; Lantern_1_Fast_F
-	.dl SG_Lantern1 + 9
-	.db 138
-	.db 5 ; DualLeaf1_Fast
-	.db 6 ; DualLeaf2_Fast
-	.db 7 ; DualLeaf2_Fast_O
-	.db 8 ; DualLeaf1_Fast_O
-	.dl SG_Branch3 + 25
 
-	.db 26
+	.db 17
+	.db 118
+	.db 56 ; SpaceSpikes_5_Slow
+	.db 57 ; SpaceSpikes_6_Slow
+	.dl SG_SpikeBall + 5
 	.db 143
 	.db 87 ; AntigravZone_0_Fast
 	.db 88 ; AntigravZone_0_Fast_F
@@ -1527,212 +1717,6 @@ sprite_animation_data:
 	.db 87 ; AntigravZone_0_Fast
 	.db 88 ; AntigravZone_0_Fast_F
 	.dl SG_AntigravZoneFG_1 + 89
-	.db 20
-	.db 116 ; Truetle_1_Fast
-	.db 117 ; Truetle_1_Fast_F
-	.dl SG_TurtleP3 + 5
-	.db 34
-	.db 100 ; Truetle_4_Fast
-	.db 101 ; Truetle_4_Fast_F
-	.dl SG_TurtleY3 + 5
-	.db 20
-	.db 108 ; Truetle_0_Fast
-	.db 109 ; Truetle_0_Fast_F
-	.dl SG_TurtleB2 + 5
-	.db 55
-	.db 116 ; Truetle_1_Fast
-	.db 117 ; Truetle_1_Fast_F
-	.dl SG_TurtleP2 + 5
-	.db 20
-	.db 100 ; Truetle_4_Fast
-	.db 101 ; Truetle_4_Fast_F
-	.dl SG_TurtleY2 + 5
-	.db 34
-	.db 116 ; Truetle_1_Fast
-	.db 117 ; Truetle_1_Fast_F
-	.dl SG_TurtleP + 5
-	.db 41
-	.db 108 ; Truetle_0_Fast
-	.db 109 ; Truetle_0_Fast_F
-	.dl SG_TurtleB + 5
-	.db 41
-	.db 100 ; Truetle_4_Fast
-	.db 101 ; Truetle_4_Fast_F
-	.dl SG_TurtleY1 + 5
-	.db 97
-	.db 73 ; VineVertical_Slow
-	.db 72 ; VineVertical_Slow_O
-	.dl SG_Vines8 + 13
-	.db 97
-	.db 73 ; VineVertical_Slow
-	.db 72 ; VineVertical_Slow_O
-	.dl SG_Vines2 + 13
-
-
-
-disable_animation_data:
-	.db 40
-	.dl MG2_Data_68 + 15
-	.db 112
-	.db %11100000
-	.db 3
-	.dl MG2_Data_68 + 19
-	.db 119
-	.db %11100000
-	.db 3
-	.dl MG2_Data_68 + 23
-	.db 126
-	.db %11100000
-	.db 3
-	.dl MG2_Data_68 + 27
-	.db 133
-	.db %11100000
-	.db 3
-	.dl SG_SpacePlatform1 + 11
-	.db 112
-	.db %11100000
-	.db 3
-	.dl SG_SpacePlatform1 + 15
-	.db 119
-	.db %11100000
-	.db 3
-	.dl SG_SpacePlatform1 + 19
-	.db 126
-	.db %11100000
-	.db 3
-	.dl SG_SpacePlatform1 + 23
-	.db 133
-	.db %11100000
-	.db 3
-	.dl SG_AntigravZoneFG_3 + 3
-	.db 140
-	.db %10000001
-	.db 12
-	.dl SG_AntigravZoneFG_3 + 7
-	.db 140
-	.db %00000001
-	.db 12
-	.dl SG_AntigravZoneFG_3 + 11
-	.db 140
-	.db %10000001
-	.db 12
-	.dl SG_AntigravZoneFG_3 + 15
-	.db 140
-	.db %00000001
-	.db 12
-	.dl SG_AntigravZoneFG_3 + 19
-	.db 140
-	.db %10000001
-	.db 12
-	.dl SG_AntigravZoneFG_3 + 23
-	.db 140
-	.db %00000001
-	.db 12
-	.dl SG_AntigravZoneFG_3 + 27
-	.db 140
-	.db %10000001
-	.db 12
-	.dl SG_AntigravZoneFG_3 + 31
-	.db 140
-	.db %00000001
-	.db 12
-	.dl SG_AntigravZoneFG_2 + 3
-	.db 140
-	.db %10000001
-	.db 12
-	.dl SG_AntigravZoneFG_2 + 7
-	.db 140
-	.db %00000001
-	.db 12
-	.dl SG_AntigravZoneFG_2 + 11
-	.db 140
-	.db %10000001
-	.db 12
-	.dl SG_AntigravZoneFG_2 + 15
-	.db 140
-	.db %00000001
-	.db 12
-	.dl SG_AntigravZoneFG_2 + 19
-	.db 140
-	.db %10000001
-	.db 12
-	.dl SG_AntigravZoneFG_2 + 23
-	.db 140
-	.db %00000001
-	.db 12
-	.dl SG_AntigravZoneFG_2 + 27
-	.db 140
-	.db %10000001
-	.db 12
-	.dl SG_AntigravZoneFG_2 + 31
-	.db 140
-	.db %00000001
-	.db 12
-	.dl SG_TurtleP3 + 7
-	.db 0
-	.db %01000000
-	.db 5
-	.dl SG_TurtleP3 + 11
-	.db 14
-	.db %01000000
-	.db 5
-	.dl SG_TurtleY3 + 7
-	.db 42
-	.db %01000000
-	.db 5
-	.dl SG_TurtleY3 + 11
-	.db 28
-	.db %01000000
-	.db 5
-	.dl SG_TurtleB2 + 7
-	.db 0
-	.db %01000000
-	.db 5
-	.dl SG_TurtleB2 + 11
-	.db 14
-	.db %01000000
-	.db 5
-	.dl SG_TurtleP2 + 7
-	.db 35
-	.db %01000000
-	.db 5
-	.dl SG_TurtleP2 + 11
-	.db 49
-	.db %01000000
-	.db 5
-	.dl SG_TurtleY2 + 7
-	.db 0
-	.db %01000000
-	.db 5
-	.dl SG_TurtleY2 + 11
-	.db 14
-	.db %01000000
-	.db 5
-	.dl SG_TurtleP + 7
-	.db 42
-	.db %01000000
-	.db 5
-	.dl SG_TurtleP + 11
-	.db 28
-	.db %01000000
-	.db 5
-	.dl SG_TurtleB + 7
-	.db 49
-	.db %01000000
-	.db 5
-	.dl SG_TurtleB + 11
-	.db 35
-	.db %01000000
-	.db 5
-	.dl SG_TurtleY1 + 7
-	.db 49
-	.db %01000000
-	.db 5
-	.dl SG_TurtleY1 + 11
-	.db 35
-	.db %01000000
-	.db 5
-
 
 
 breakaway_platform_data_0

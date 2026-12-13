@@ -2,7 +2,10 @@
 load_zone_2_trigger .equ 120
 load_zone_0_trigger .equ 75
 
-
+load_title_sprites:
+	ld de, compressed_sprite_data_zone_3
+	ld hl, new_decomp_calls_3
+	jp sprite_decompression_full
 
 load_zone_2_sprites:
 	ld a,255

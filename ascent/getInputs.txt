@@ -12,6 +12,9 @@ scan_wait:
 	
 	; https://wikiti.brandonw.net/index.php?title=84PCE:Ports:A000
 	
+	ld a,(player_flags)
+	res 7,a ;Reset jump hold flag
+	ld (player_flags),a 
 	ld a,(player_flags+1)
 	res 7,a 
 	res 6,a 

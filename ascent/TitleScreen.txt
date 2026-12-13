@@ -1,0 +1,112 @@
+
+
+;Animated logo on title screen?
+
+;Decomp sprites for normal gameplay and render screen 
+;then copy this to BG buffer and both draw buffers
+;Then load logo sprites (overwrites Zone 2/Decomp Call 1 Sprites)
+;Can have extra single level data frame for title and can animate with regular animation system
+;Then every frame would copy BG buffer to draw buffer and then draw the title screen frame
+;Then to start game, would need to re-decompress zone 2 sprites and setup BG again (~1s of lag)
+;Maybe can do fade out of logo by drawing BG buffer lines over top in dither pattern while running decompressions in bacgorund
+
+
+title_screen:
+	;at this point sprite data has been loaded for current position and BG buffer has been set up 
+		
+
+	;move palette buffer to lcdpalette
+	ld hl, temp_palette_buffer
+	ld de,mpLcdPalette
+	ld bc,32
+	ldir 
+
+	call draw_bg
+	call meta_draw_mg
+	call draw_fg
+
+	
+	ld hl, (draw_buffer)
+	ld de, BG_buffer
+	ld bc, 320*120
+	ldir ;copy drawn screen to BG buffer 
+	
+	
+	;now load in logo sprites 
+	call load_title_sprites
+	
+	
+	;ENABLE TIMERS
+		;gen purp timers
+		; 76543210	
+	ld a,%00000011;enable, 32768hz
+	ld ($F20030),a
+	;	  fedcba98
+	ld a,%00000010;count up
+	ld ($F20031),a
+	
+	;logo uses anim zone 0
+	ld hl, position_animation_data_0 
+	ld (active_animation_data),hl
+	
+title_screen_loop:
+	
+		;clear timer
+	ld a,0
+	ld ($F20000),a;32768hz
+	ld ($F20001),a;128hz
+	ld ($F20002),a;0.5hz
+	ld ($F20003),a
+	
+	;draw bg buffer to draw buffer 
+	ld hl, BG_buffer
+	ld de, (draw_buffer)
+	ld bc, 320*120
+	ldir 
+
+	;draw logo 
+	call draw_fg_setup
+	ld hl,0 ;uses 0 cam pos 
+	call draw_fg_setup_2
+	ld hl,TI_Data_1	
+	call draw_fg_sprites
+
+	call update_sine_vals
+	call update_animations
+	
+	
+		;swap draw buffers
+	ld hl,(mpLcdBase)
+	ld de,(draw_buffer)
+	ld (mpLcdBase),de
+	ld (draw_buffer),hl
+	
+;title_clock_check_loop:
+;	ld a,($F20001);128hz clock
+;	cp %00000011 ;check if reached 4 
+;	jp c,title_clock_check_loop ;msb <= 2, can continue  
+;	ld a,($F20000);32768hz clock
+;	cp %11100000;check if reached value 
+;	jp c,title_clock_check_loop ;msb = 3 and lsb < value, can continue
+	
+	;Title can just run at 60hz?
+
+     
+    ld hl, mpLcdIcr
+    set 2, (hl)            ; clear interrupt
+    ld hl, mpLcdRis
+wait_int_title:
+    bit 2, (hl)
+    jr z, wait_int_title  
+	
+	
+	;Add to frame counter
+	ld hl,(frameCount)
+	inc hl
+	ld (frameCount),hl
+	
+	
+	jp title_screen_loop
+	
+
+	;set framecount back to 0? for clean start to animations

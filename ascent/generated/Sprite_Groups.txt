@@ -1,7 +1,7 @@
-Sprite_Groups .equ 13894846
-Sprite_Groups_table_end .equ 13895167
+Sprite_Groups .equ 13894856
+Sprite_Groups_table_end .equ 13895180
 Sprite_Groups_first .equ SG_Stars3
-Sprite_Groups_num_groups .equ 108
+Sprite_Groups_num_groups .equ 109
 
 
 SG_Stars3:
@@ -191,6 +191,11 @@ SG_DarkGroundChunk:
 	.db 0, 12, 16, 61  ;GroundNew_3_Fast
 	.db 0, 12, 24, 61  ;GroundNew_3_Fast
 	.db 5, 19, 13, 62  ;DualLeaf4_Slow
+
+SG_SpikeBall:
+	.db 2
+	.db 1
+	.db 0, 16, 0, 57  ;SpaceSpikes_5_Slow
 
 SG_SpacePlatform1:
 	.db 2

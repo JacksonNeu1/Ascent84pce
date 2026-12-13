@@ -1,5 +1,5 @@
-FG_Data_frame_table .equ 13893916
-FG_Data_frame_table_end .equ 13894336
+FG_Data_frame_table .equ 13893926
+FG_Data_frame_table_end .equ 13894346
 FG_Data_topmost_frame .equ FG_Data_140
 FG_Data_num_frames .equ 141
 

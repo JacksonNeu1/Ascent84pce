@@ -1,5 +1,5 @@
-Collision_Data_Frame_Table .equ 13895170
-Collision_Data_table_end .equ 13895395
+Collision_Data_Frame_Table .equ 13895183
+Collision_Data_table_end .equ 13895408
 Collision_Data_first .equ collision_data_75
 Collision_Data_num_frames .equ 76
 
@@ -31,12 +31,13 @@ collision_data_70:
 
 
 collision_data_69:
-	.db 5
+	.db 6
 	.db 83,139,79,14,%00100000 ;
 	.db 203,11,67,36,%00000000 ;
 	.db 200,2,47,36,%01000000 ;
 	.db 136,11,134,103,%00000000 ;
 	.db 147,11,47,16,%00000000 ;
+	.db 8,7,101,99,%01000000 ;
 
 
 collision_data_68:

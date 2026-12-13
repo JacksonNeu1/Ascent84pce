@@ -1,11 +1,12 @@
 
 
-anim_curve_sin_values_start .equ vram ;140 bytes
+anim_curve_sin_values_start .equ vram ;150 bytes (last 10 are special sine for logo)
 ;sine phase 0 speed half, amp 127-1, then increments phases, then speeds
 
-anim_curve_lin_values_start .equ anim_curve_sin_values_start + 140; 141bytes (extra for single frame timer)
+anim_curve_lin_values_start .equ anim_curve_sin_values_start + 150; 140bytes 
 
 anim_curve_single_frame_timer .equ anim_curve_lin_values_start + 140 ;4 bytes
+
 
 update_sine_vals:
 	ld bc,0
@@ -44,11 +45,11 @@ update_sine_loop:
 	exx 
 	ld a,c 
 	
-	ld c,64 ;add quarter phase offset 
-	add a,c 
+	;add quarter phase offset 
+	add a,64 
 	ex af,af' ;' ;in
 	dec a 
-	ret z 
+	jp z, special_sine
 	ld c,a
 	and %00000011 ;check last 2 bits
 	ld a,c
@@ -59,7 +60,33 @@ update_sine_loop:
 	ex af, af' ;' ;in
 	jp update_sine_loop
 	
+special_sine:
+	ld de,anim_curve_sin_values_start+140
+	ld a, (frameCount)
+	sla a ;mult by 2 
+	ld c,a 
+	ld a,10 
 	
+special_sine_loop:	
+	ex af, af' ;'
+	ld hl, sine
+	add hl,bc 
+	ld a,(hl); a holds sine value 
+	srl a ;div 2 
+	srl a ;div 2 
+	srl a ;div 2 
+	srl a ;div 2 
+	srl a ;div 2 
+	srl a ;div 2 
+	ld (de),a 
+	inc de
+	ld a,c 
+	add a,32
+	ld c,a
+	ex af, af' ;'
+	dec a 
+	ret z
+	jp special_sine_loop
 	
 sine_apply_amplitudes: ;a and c holds scaled frame count,de holds ptr to anim curve value destination
 	ld hl, sine

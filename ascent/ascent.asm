@@ -52,7 +52,7 @@
 	;call prgmpause
 
 
-
+	;TODO can remove
 	ld hl,(player_start_pos_testing)
 	ld (player_x_pos),hl 
 	ld hl,(player_start_pos_testing+3)
@@ -114,52 +114,9 @@ player_load_pos_skip:
 	ld ($F20002),a;0.5hz
 	ld ($F20003),a
 	
-;1color fast flip, 1color fast offset flip	 hl 1 before next sprite 
-;1color fast, 1color fast offset  - hl on next sprite
 
-	
-;2color fast - hl 1 before next sprite 
-;2color fast flip - hl 1 before next sprite 
-;2color fast offset - 1 before 
-;2color fast offset flip - 1 before 
-
-;4 color fast - hl 1 before
-;4 color fast flip - 1 before 
-;4 color fast offet - 1 before 
-;4 color fast offset flip - 1 before 
-
-;1 color no alpha , fast - on next sprite 
-;1 color no alpha, fast flip - 1 before 
-;1 color no alpha, fast offset - on next sprite 
-;1 color no alpha, fast offset flip - 1 before
-
-;4 color no alpha, fast - on next sprite 
-;4 color no alpha, fast flip - 1 before 
-;4 color no alpha, fast offset - on next sprite 
-;4 color no alpha, fast offet flip - 1 before 
-
-;8 color slow - 1 before 
-;8 color slow flip - 1 before 
-;8 color slow offset - 1 before 
-;8 color slow offset flip - 1 before 
-
-
-
-;on next sprite when 1 color no flip or no alpha no flip 
-
-
-
-;Branches 10 fast - 1 before 
-;Branches 10 fast flip - 1 before 
-
-;Branches 9 fast, 1 before next 
-;Branches 9 fast flip - 1 before 
-;Branches 9 fast offset - 1 before
-;Branches 9 fast offset flip - 1 before
-
-;clouds8 - 1 before 
-
-
+	;TODO write 'loading' to screen?
+	;would need to decompress text sprites or start with them decompressed in prgm data
 
 	;call sdcomp_reset_fast
 	;call sdcomp_set_fast_offset
@@ -200,24 +157,6 @@ player_load_pos_skip:
 	
 	;ld hl,purpleVinesifitwasPurple_4_Slow
 	;call draw_slow_sprite_full
-	
-	;call prgmpause
-	
-	;Decompress sprites in preframes for setup
-	;ld hl,decompress_frame_up_pre4 
-	;call cfdc_direct_add_decompress_frame
-	;call continue_decompressions ;Run decompression (Will finish as timer has not started)
-	;ld hl,decompress_frame_up_pre3 
-	;call cfdc_direct_add_decompress_frame
-	;call continue_decompressions ;Run decompression (Will finish as timer has not started)
-	;ld hl,decompress_frame_up_pre2 
-	;call cfdc_direct_add_decompress_frame
-	;call continue_decompressions ;Run decompression (Will finish as timer has not started)
-	;ld hl,decompress_frame_up_pre1
-	;call cfdc_direct_add_decompress_frame
-	;call continue_decompressions ;Run decompression (Will finish as timer has not started)
-	
-	;call draw_fg
 
 	call Generate_FG_Level_Table
 	call Generate_MG_Level_Table
@@ -233,8 +172,6 @@ player_load_pos_skip:
 	
 	call Generate_Collider_Table	
 	
-;when loading game need to gradually move cam up to player pos and run sprite decompressions 
-
 
 	call player_to_cam_coords
 	ld de,80
@@ -272,23 +209,6 @@ set_cam_0_pos_skip_start:
 	
 	call load_zone_1_sprites
 	
-	
-	;ld a,0
-;loading_cam_move_loop:
-	;call cfdc_cam_move_up ;need to skip here for frame 0
-	;call continue_decompressions
-	
-;	ld a, (cam_pos + 1) ;frame# of cam pos 
-;	ld b,a 
-;loading_cam_frame_num .equ $+1
-;	ld a,0
-;	cp b
-;	jp nc,loading_cam_move_complete
-;	inc a 
-;	ld (loading_cam_frame_num),a 
-;	jp loading_cam_move_loop
-;loading_cam_move_complete:
-
 
 	;call prgmpause
 	;the nop of blessing and good fortune
@@ -297,43 +217,24 @@ set_cam_0_pos_skip_start:
 	
 
 	
-	;gen purp timers
-		; 76543210	
-	ld a,%00000011;enable, 32768hz
-	ld ($F20030),a
-	;	  fedcba98
-	ld a,%00000010;count up
-	ld ($F20031),a
+
 	
 	ld hl,vRam + (160*240*2)
 	ld (draw_buffer),hl
 	ld hl,vRam + (160*240*3)
 	ld (mpLcdBase),hl
 	
-	
-	
-	
-	;ld hl,BG_buffer+(160*5)
-	;ld (dbgl_vram_line_start),hl
 
-	;ld hl,BG_Data_1
-	;ld a,10
-	;call draw_bg_line
-	
-	
 	;call prgmpause
 
 	;call draw_mg
 
-	ld a, (cam_pos+1) ;cam frame #
-	cp 134
-	jp nc, no_scroll_bg_setup
-	cp 66
-	call nc, set_bg_scroll_mode
+	call check_palette_zone_setup ;sets correct palette and BG scroll mode if zone 2
 
 no_scroll_bg_setup:
 	call setup_bg ;after initial decompressions and cam setup
 
+	jp title_screen
 	
 	
 main_loop:
@@ -363,7 +264,7 @@ get_inputs_return:
 	;call write_a_to_ram
 
 
-	call update_animations
+
 
 
 	call breakaway_timer_update
@@ -372,35 +273,10 @@ get_inputs_return:
 	call player_move_cam
 	
 	;Check palette setup 
+	call check_palette_zone_setup
 
 	
-	ld a, (cam_pos+1) ;cam frame #
-	cp 134
-	jp c, zone_2_check ;if cam < 134 check zone 2 setup 
-	
-zone_3_entered .equ $ + 1 ;set to 1111111 when zone 3 is entered	
-	and a, %00000000 ;if zone 3 not setup, setup zone
-	jp z, setup_zone_3
-	jp post_zone_setup
-	
-zone_2_check:
-
-	ld a, (cam_pos+1) ;cam frame #
-	cp 66
-	jp c, zone_1_check ;if cam < 66 check zone 1 setup 
-zone_2_entered .equ $ + 1 ;set %11111111 when zone 2 is entered	
-	and a, %00000000 ;if zone 2 not setup, setup zone
-	jp z, setup_zone_2
-	jp post_zone_setup
-	
-zone_1_check:
-
-zone_1_entered .equ $ + 1 ;set to 1111111 when zone 1 is entered	
-	ld a, %00000000 ;if zone 1 not setup, setup zone
-	or a
-	jp z, setup_zone_1
-	
-post_zone_setup:
+	call update_animations
 
 	
 	call lerp_bg_color_1
@@ -437,22 +313,7 @@ post_zone_setup:
 	;ld bc, 160*240
 	;ldir
 	
-	scf 
-draw_mg_order .equ $
-	call c, draw_mg ;set nc when in zone 3
-	
-	call draw_mg2
-	
-	
-	
-	call player_draw 
-	ld a,(player_flags)
-	res 7,a ;Reset jump hold flag
-	ld (player_flags),a 
-	
-	scf 
-draw_mg_order_2 .equ $
-	call nc, draw_mg ;set c when in zone 3
+    call meta_draw_mg
 	
 	;ld hl,121
 	;ld (tongue_ring_y_pos),hl 
@@ -706,7 +567,7 @@ sprite_load_zone_0_flag .equ $ + 1 ;set to 0 when zone 0 loaded
 	
 
 
-clear_int:      
+      
     ld hl, mpLcdIcr
     set 2, (hl)            ; clear interrupt
     ld hl, mpLcdRis
@@ -807,6 +668,50 @@ exit_prgm:
 	;graphDraw		equ 0		;0=graph is valid, 1=redraw graph(dirty)
 	;May need to mark as dirty due to writing to plotSSCren buffer to prevent crash
 
+meta_draw_mg:
+	scf 
+draw_mg_order .equ $
+	call c, draw_mg ;set nc when in zone 3
+	
+	call draw_mg2
+	
+	call player_draw 
+
+	scf 
+draw_mg_order_2 .equ $
+	call nc, draw_mg ;set c when in zone 3
+	ret
+
+
+check_palette_zone_setup:
+	
+	ld a, (cam_pos+1) ;cam frame #
+	cp 134
+	jp c, zone_2_check ;if cam < 134 check zone 2 setup 
+	
+zone_3_entered .equ $ + 1 ;set to 1111111 when zone 3 is entered	
+	and a, %00000000 ;if zone 3 not setup, setup zone
+	jp z, setup_zone_3
+	ret
+	
+zone_2_check:
+
+	ld a, (cam_pos+1) ;cam frame #
+	cp 66
+	jp c, zone_1_check ;if cam < 66 check zone 1 setup 
+zone_2_entered .equ $ + 1 ;set %11111111 when zone 2 is entered	
+	and a, %00000000 ;if zone 2 not setup, setup zone
+	jp z, setup_zone_2
+	ret
+	
+zone_1_check:
+
+zone_1_entered .equ $ + 1 ;set to 1111111 when zone 1 is entered	
+	ld a, %00000000 ;if zone 1 not setup, setup zone
+	or a
+	jp z, setup_zone_1
+	
+	ret
 
 
 setup_zone_2:
@@ -821,7 +726,9 @@ setup_zone_2:
 	ld (draw_mg_order), a
 	ld a, %11010100 ;call nc 
 	ld (draw_mg_order_2), a
-	jp post_zone_setup	
+	ld hl, position_animation_data_1 
+	ld (active_animation_data),hl
+	ret	
 	
 setup_zone_1:
 	call setup_palette_1
@@ -835,7 +742,9 @@ setup_zone_1:
 	ld (draw_mg_order), a
 	ld a, %11010100 ;call nc 
 	ld (draw_mg_order_2), a
-	jp post_zone_setup	
+	ld hl, position_animation_data_0 
+	ld (active_animation_data),hl
+	ret	
 	
 setup_zone_3:
 	call setup_palette_3
@@ -849,7 +758,9 @@ setup_zone_3:
 	ld (draw_mg_order), a
 	ld a, %11011100 ;call c 
 	ld (draw_mg_order_2), a
-	jp post_zone_setup	
+	ld hl, position_animation_data_2 
+	ld (active_animation_data),hl
+	ret
 	
 
 printHL:;=================REMOVE
@@ -981,6 +892,7 @@ sd_test_a:
 #include "animations.txt"
 #include "TextTyper.txt"
 #include "GenerateLevelTables.txt"
+#include "TitleScreen.txt"
 ;#include "levelData.txt"
 ;#include "FGLevelData.txt"
 ;#include "testing/TestingCollisionData.txt"
@@ -989,6 +901,7 @@ sd_test_a:
 #include "generated/MG_Data.txt"
 #include "generated/MG2_Data.txt"
 #include "generated/FG_Data.txt"
+#include "generated/Title_Data.txt"
 ;#include "generated/DecompressCalls.txt"
 #include "generated/New_Decomp_Calls_All.txt"
 #include "generated/Palette_Setup.txt"
@@ -1026,3 +939,6 @@ sd_test_a:
 ;Each row will be copied individaully, and doubled 
 
 ;When drawing lines to BG buffers, X pos of sprites should be doubled so full width (640px) can be achived with 1 byte pos data 
+
+
+

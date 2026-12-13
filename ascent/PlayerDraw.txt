@@ -624,7 +624,7 @@ player_sprite_index .equ $ + 1
 
 
 
-player_to_cam_coords:
+player_to_cam_coords: ;gives cam pos that would place player at bottom of screen
 	ld hl,0
 	ld a,(player_y_pos + 2) ;frame number
 	ld h,a 

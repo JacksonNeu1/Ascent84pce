@@ -1,514 +1,537 @@
-Branches_10_Fast .equ 13895406 ; vRam + 0 - 119
-Branches_9_Fast .equ 13895526 ; vRam + 120 - 250
-Branches_16_Slow .equ 13895657 ; vRam + 251 - 359
-Branches_13_Fast .equ 13895766 ; vRam + 360 - 409
-Leaves1_Fast .equ 13895816 ; vRam + 410 - 690
-DualLeaf1_Fast .equ 13896096 ; vRam + 690 - 801
-DualLeaf2_Fast .equ 13896208 ; vRam + 802 - 914
-DualLeaf2_Fast_O .equ 13896321 ; vRam + 915 - 1084
-DualLeaf1_Fast_O .equ 13896491 ; vRam + 1085 - 1253
-DualLeaf3_Fast .equ 13896660 ; vRam + 1254 - 1374
-AscentBanner_6_Slow_O .equ 13896781 ; vRam + 1375 - 1552
-AscentBanner_9_Fast .equ 13896958 ; vRam + 1552 - 1625
-AscentBanner_10_Fast .equ 13897032 ; vRam + 1626 - 1724
-AscentBanner_1_Fast .equ 13897130 ; vRam + 1724 - 1845
-AscentBanner_2_Fast .equ 13897252 ; vRam + 1846 - 1967
-AscentBanner_3_Fast .equ 13897374 ; vRam + 1968 - 2137
-AscentBanner_0_Fast .equ 13897544 ; vRam + 2138 - 2227
-AscentBanner_4_Fast .equ 13897634 ; vRam + 2228 - 2349
-AscentBanner_5_Fast .equ 13897756 ; vRam + 2350 - 2471
-AscentBanner_10_Fast_F .equ 13897878 ; vRam + 2472 - 2570
-AscentBanner_9_Fast_F .equ 13897976 ; vRam + 2570 - 2643
-AscentBanner_6_Slow_F .equ 13898049 ; vRam + 2643 - 2820
-AscentBanner_7_Fast .equ 13898226 ; vRam + 2820 - 2891
-AscentBanner_8_Slow .equ 13898297 ; vRam + 2891 - 2994
-Branches_6_Slow .equ 13898401 ; vRam + 2995 - 3152
-Branches_10_Fast_F .equ 13898558 ; vRam + 3152 - 3271
-Branches_7_Fast .equ 13898678 ; vRam + 3272 - 3393
-Branches_15_Slow .equ 13898799 ; vRam + 3393 - 3505
-Branches_8_Fast_F .equ 13898912 ; vRam + 3506 - 3600
-Branches_12_Fast .equ 13899006 ; vRam + 3600 - 3691
-Branches_15_Slow_O_F .equ 13899097 ; vRam + 3691 - 3803
-LeavesDark_Fast .equ 13899210 ; vRam + 3804 - 4084
-LeavesDark_Fast_F .equ 13899490 ; vRam + 4084 - 4364
-Leaves2_Fast .equ 13899770 ; vRam + 4364 - 4599
-Leaves2_Fast_F .equ 13900006 ; vRam + 4600 - 4835
-LeavesLight_Fast .equ 13900242 ; vRam + 4836 - 5116
-Branches_8_Fast .equ 13900522 ; vRam + 5116 - 5210
-Branches_11_Fast_F .equ 13900616 ; vRam + 5210 - 5313
-Branches_16_Slow_O_F .equ 13900719 ; vRam + 5313 - 5421
-Branches_13_Fast_F .equ 13900828 ; vRam + 5422 - 5471
-Branches_14_Slow .equ 13900877 ; vRam + 5471 - 5579
-DualLeaf4_Slow .equ 13900985 ; vRam + 5579 - 5755
-Lantern_0_Fast .equ 13901162 ; vRam + 5756 - 5923
-Lantern_1_Fast .equ 13901330 ; vRam + 5924 - 6091
-Lantern_2_Fast .equ 13901498 ; vRam + 6092 - 6259
-Lantern_0_Fast_F .equ 13901666 ; vRam + 6260 - 6427
-Lantern_1_Fast_F .equ 13901834 ; vRam + 6428 - 6595
-Lantern_2_Fast_F .equ 13902002 ; vRam + 6596 - 6763
-Lantern_6_Slow .equ 13902169 ; vRam + 6763 - 6952
-Lantern_6_Slow_O_F .equ 13902359 ; vRam + 6953 - 7142
-Lantern_5_Slow .equ 13902549 ; vRam + 7143 - 7332
-Lantern_5_Slow_O_F .equ 13902739 ; vRam + 7333 - 7522
-Branches_4_Fast_F .equ 13902928 ; vRam + 7522 - 7680
-Branches_7_Fast_F .equ 13903086 ; vRam + 7680 - 7801
-Branches_12_Fast_F .equ 13903208 ; vRam + 7802 - 7893
-Leaves1_Fast_F .equ 13903300 ; vRam + 7894 - 8174
-Vine5_Slow .equ 13903581 ; vRam + 8175 - 8364
-Vine6_Slow .equ 13903771 ; vRam + 8365 - 8529
-Vine4_Slow .equ 13903935 ; vRam + 8529 - 8721
-Vine4_Slow_F .equ 13904127 ; vRam + 8721 - 8912
-Vine4_Slow_O_F .equ 13904319 ; vRam + 8913 - 9105
-Vine5_Slow_O_F .equ 13904511 ; vRam + 9105 - 9296
-Vine7_Slow_O .equ 13904703 ; vRam + 9297 - 9425
-Vine5_Slow_O .equ 13904831 ; vRam + 9425 - 9614
-Vine6_Slow_O .equ 13905021 ; vRam + 9615 - 9781
-Vine4_Slow_O .equ 13905187 ; vRam + 9781 - 9971
-Vine2_Slow .equ 13905377 ; vRam + 9971 - 10130
-VineVertical_Slow_O .equ 13905537 ; vRam + 10131 - 10302
-VineVertical_Slow .equ 13905709 ; vRam + 10303 - 10476
-Branches_5_Fast .equ 13905882 ; vRam + 10476 - 10636
-Branches_4_Fast .equ 13906042 ; vRam + 10636 - 10794
-Branches_3_Fast .equ 13906200 ; vRam + 10794 - 10961
-Branches_2_Fast .equ 13906368 ; vRam + 10962 - 11131
-Lantern_3_Slow .equ 13906537 ; vRam + 11131 - 11320
-Lantern_3_Slow_O_F .equ 13906727 ; vRam + 11321 - 11510
-Lantern_7_Slow .equ 13906917 ; vRam + 11511 - 11700
-Lantern_7_Slow_O_F .equ 13907107 ; vRam + 11701 - 11890
-Lantern_4_Slow_O .equ 13907297 ; vRam + 11891 - 12171
-Vine2_Slow_F .equ 13907577 ; vRam + 12171 - 12331
-VineVertical_Slow_F .equ 13907737 ; vRam + 12331 - 12505
-CloudsNewer_0_Fast .equ 13907912 ; vRam + 12506 - 12689
-CloudsNewer_2_Fast .equ 13908096 ; vRam + 12690 - 13014
-CloudsNewer_7_Fast .equ 13908420 ; vRam + 13014 - 13281
-CloudsNewer_8_Fast .equ 13908688 ; vRam + 13282 - 13450
-CloudsNewer_1_Fast .equ 13908856 ; vRam + 13450 - 13662
-CloudsNewer_4_Fast .equ 13909068 ; vRam + 13662 - 13964
-CloudsNewer_4_Fast_F .equ 13909370 ; vRam + 13964 - 14266
-CloudsNewer_6_Slow .equ 13909673 ; vRam + 14267 - 14553
-CloudsNewer_5_Fast .equ 13909960 ; vRam + 14554 - 14788
-CloudsNewer_3_Fast .equ 13910194 ; vRam + 14788 - 15084
-CloudsNewer_3_Fast_F .equ 13910490 ; vRam + 15084 - 15380
-CloudsNewer_1_Fast_F .equ 13910786 ; vRam + 15380 - 15592
-CloudsNewer_5_Fast_F .equ 13910998 ; vRam + 15592 - 15826
-CloudsNewer_0_Fast_F .equ 13911232 ; vRam + 15826 - 16009
-CloudsNewer_8_Fast_F .equ 13911416 ; vRam + 16010 - 16178
-CloudsNewer_7_Fast_F .equ 13911584 ; vRam + 16178 - 16445
-CloudsNewer_9_Fast_F .equ 13911852 ; vRam + 16446 - 16708
-CloudsNewer_10_Fast .equ 13912114 ; vRam + 16708 - 16943
-CloudsNewer_9_Fast .equ 13912350 ; vRam + 16944 - 17206
-CloudsNewer_10_Fast_F .equ 13912612 ; vRam + 17206 - 17441
-Truetle_4_Fast .equ 13912848 ; vRam + 17442 - 17634
-Truetle_4_Fast_F .equ 13913040 ; vRam + 17634 - 17826
-Truetle_6_Slow .equ 13913233 ; vRam + 17827 - 17961
-Truetle_11_Slow .equ 13913367 ; vRam + 17961 - 18063
-Truetle_9_Slow .equ 13913469 ; vRam + 18063 - 18128
-Truetle_6_Slow_F .equ 13913535 ; vRam + 18129 - 18263
-Truetle_11_Slow_F .equ 13913669 ; vRam + 18263 - 18365
-Truetle_9_Slow_F .equ 13913771 ; vRam + 18365 - 18430
-Truetle_0_Fast .equ 13913836 ; vRam + 18430 - 18622
-Truetle_0_Fast_F .equ 13914028 ; vRam + 18622 - 18814
-Truetle_2_Slow .equ 13914221 ; vRam + 18815 - 18949
-Truetle_7_Slow .equ 13914355 ; vRam + 18949 - 19051
-Truetle_5_Slow .equ 13914457 ; vRam + 19051 - 19116
-Truetle_2_Slow_F .equ 13914523 ; vRam + 19117 - 19251
-Truetle_7_Slow_F .equ 13914657 ; vRam + 19251 - 19353
-Truetle_5_Slow_F .equ 13914759 ; vRam + 19353 - 19418
-Truetle_1_Fast .equ 13914824 ; vRam + 19418 - 19610
-Truetle_1_Fast_F .equ 13915016 ; vRam + 19610 - 19802
-Truetle_3_Slow .equ 13915209 ; vRam + 19803 - 19937
-Truetle_10_Slow .equ 13915343 ; vRam + 19937 - 20039
-Truetle_8_Slow .equ 13915445 ; vRam + 20039 - 20104
-Truetle_3_Slow_F .equ 13915511 ; vRam + 20105 - 20239
-Truetle_10_Slow_F .equ 13915645 ; vRam + 20239 - 20341
-Truetle_8_Slow_F .equ 13915747 ; vRam + 20341 - 20406
-GroundNew_2_Fast .equ 13915812 ; vRam + 20406 - 20526
-GroundNew_0_Fast .equ 13915932 ; vRam + 20526 - 20703
-GroundNew_0_Fast_F .equ 13916110 ; vRam + 20704 - 20881
-GroundNew_2_Fast_F .equ 13916288 ; vRam + 20882 - 21002
-FrogNPCs1_2_Slow_O_F .equ 13916409 ; vRam + 21003 - 21339
-FrogNPCs1_5_Slow_O .equ 13916745 ; vRam + 21339 - 21594
-FrogNPCs1_9_Slow .equ 13917001 ; vRam + 21595 - 21719
-FrogNPCs1_7_Slow_F .equ 13917125 ; vRam + 21719 - 21843
-FrogNPCs1_0_Slow .equ 13917249 ; vRam + 21843 - 22098
-Tree_2_Fast .equ 13917504 ; vRam + 22098 - 22349
-Tree_4_Fast .equ 13917756 ; vRam + 22350 - 22607
-Tree_7_Fast .equ 13918014 ; vRam + 22608 - 22865
-Tree_9_Fast .equ 13918272 ; vRam + 22866 - 23123
-Tree_6_Fast_F .equ 13918530 ; vRam + 23124 - 23381
-Tree_3_Fast_F .equ 13918788 ; vRam + 23382 - 23639
-Tree_0_Fast_F .equ 13919046 ; vRam + 23640 - 23891
-Tree_3_Fast .equ 13919298 ; vRam + 23892 - 24149
-Tree_8_Fast .equ 13919556 ; vRam + 24150 - 24407
-Tree_9_Fast_F .equ 13919814 ; vRam + 24408 - 24665
-Tree_8_Fast_F .equ 13920072 ; vRam + 24666 - 24923
-Tree_4_Fast_F .equ 13920330 ; vRam + 24924 - 25181
-Tree_0_Fast .equ 13920588 ; vRam + 25182 - 25433
-Tree_6_Fast .equ 13920840 ; vRam + 25434 - 25691
-Tree_10_Fast .equ 13921098 ; vRam + 25692 - 25949
-Tree_7_Fast_F .equ 13921356 ; vRam + 25950 - 26207
-Tree_1_Fast_F .equ 13921614 ; vRam + 26208 - 26462
-Tree_1_Fast .equ 13921868 ; vRam + 26462 - 26716
-Tree_5_Fast .equ 13922122 ; vRam + 26716 - 26973
-Tree_11_Fast .equ 13922380 ; vRam + 26974 - 27231
-Tree_5_Fast_F .equ 13922638 ; vRam + 27232 - 27489
-Tree_2_Fast_F .equ 13922896 ; vRam + 27490 - 27741
-Tree_11_Fast_F .equ 13923148 ; vRam + 27742 - 27999
-Branches_1_Fast .equ 13923406 ; vRam + 28000 - 28152
-Vine7_Slow .equ 13923559 ; vRam + 28153 - 28286
-Branches_1_Fast_F .equ 13923692 ; vRam + 28286 - 28438
-Branches_2_Fast_F .equ 13923844 ; vRam + 28438 - 28607
-Branches_5_Fast_F .equ 13924014 ; vRam + 28608 - 28768
-Vine2_Slow_O .equ 13924175 ; vRam + 28769 - 28929
-Branches_0_Fast_F .equ 13924336 ; vRam + 28930 - 29081
-Branches_9_Fast_F .equ 13924488 ; vRam + 29082 - 29212
-Branches_0_Fast .equ 13924618 ; vRam + 29212 - 29363
-CastleWindow_0_Fast .equ 13924770 ; vRam + 29364 - 29453
-CastleWindow_1_Fast .equ 13924860 ; vRam + 29454 - 29563
-CastleWindow_2_Fast .equ 13924970 ; vRam + 29564 - 29673
-Bricks_2_2_Fast .equ 13925080 ; vRam + 29674 - 29855
-Bricks_2_1_Fast .equ 13925262 ; vRam + 29856 - 30037
-Bricks_2_11_Fast .equ 13925444 ; vRam + 30038 - 30291
-Bricks_2_3_Fast .equ 13925698 ; vRam + 30292 - 30369
-Bricks_2_3_Fast_F .equ 13925776 ; vRam + 30370 - 30447
-Bricks_2_5_Fast_F .equ 13925854 ; vRam + 30448 - 30557
-Bricks_2_5_Fast .equ 13925964 ; vRam + 30558 - 30667
-Bricks_2_7_Fast .equ 13926074 ; vRam + 30668 - 30788
-Bricks_2_7_Fast_F .equ 13926194 ; vRam + 30788 - 30908
-Bricks_2_8_Fast .equ 13926314 ; vRam + 30908 - 30981
-Bricks_2_0_Fast .equ 13926388 ; vRam + 30982 - 31091
-CastleVines_9_Slow_O .equ 13926497 ; vRam + 31091 - 31145
-CastleVines_10_Slow .equ 13926551 ; vRam + 31145 - 31174
-CastleVines_9_Slow .equ 13926581 ; vRam + 31175 - 31229
-CastleVines_11_Slow_O .equ 13926635 ; vRam + 31229 - 31274
-CastleVines_10_Slow_O .equ 13926681 ; vRam + 31275 - 31306
-purpleVinesifitwasPurple_5_Slow .equ 13926713 ; vRam + 31307 - 31471
-purpleVinesifitwasPurple_3_Slow .equ 13926877 ; vRam + 31471 - 31663
-purpleVinesifitwasPurple_6_Slow_O .equ 13927069 ; vRam + 31663 - 31791
-CastleVines_11_Slow .equ 13927197 ; vRam + 31791 - 31838
-purpleVinesifitwasPurple_4_Slow_F .equ 13927245 ; vRam + 31839 - 32029
-purpleVinesifitwasPurple_4_Slow_O_F .equ 13927435 ; vRam + 32029 - 32220
-purpleVinesifitwasPurple_4_Slow .equ 13927627 ; vRam + 32221 - 32410
-CloudCityWelcomeComitte2_4_Slow .equ 13927817 ; vRam + 32411 - 33055
-CloudCityWelcomeComitte2_1_Slow .equ 13928461 ; vRam + 33055 - 33289
-CloudCityWelcomeComitte2_3_Slow_O .equ 13928695 ; vRam + 33289 - 33421
-CloudCityWelcomeComitte2_2_Slow_O .equ 13928827 ; vRam + 33421 - 33494
-CityBanners_1_Fast .equ 13928900 ; vRam + 33494 - 33575
-CityBanners_2_Fast .equ 13928982 ; vRam + 33576 - 33661
-CityBanners_3_Fast .equ 13929068 ; vRam + 33662 - 33735
-CityBanners_3_Fast_O .equ 13929141 ; vRam + 33735 - 33826
-CityBanners_5_Fast .equ 13929232 ; vRam + 33826 - 33899
-CityBanners_5_Fast_O .equ 13929305 ; vRam + 33899 - 33990
-CityBanners_6_Fast .equ 13929396 ; vRam + 33990 - 34063
-CityBanners_6_Fast_O .equ 13929469 ; vRam + 34063 - 34154
-CityBanners_4_Slow .equ 13929561 ; vRam + 34155 - 34314
-CityBanners_4_Slow_O .equ 13929721 ; vRam + 34315 - 34483
-CityBanners_9_Fast .equ 13929890 ; vRam + 34484 - 34557
-CityBanners_9_Fast_O .equ 13929963 ; vRam + 34557 - 34648
-CityBanners_10_Fast .equ 13930054 ; vRam + 34648 - 34721
-CityBanners_10_Fast_O .equ 13930127 ; vRam + 34721 - 34812
-CityBanners_1_Fast_F .equ 13930218 ; vRam + 34812 - 34893
-CastleVines_6_Slow .equ 13930299 ; vRam + 34893 - 34966
-CastleVines_7_Slow .equ 13930373 ; vRam + 34967 - 34996
-CastleVines_8_Slow .equ 13930403 ; vRam + 34997 - 35051
-purpleVinesifitwasPurple_3_Slow_F .equ 13930457 ; vRam + 35051 - 35242
-purpleVinesifitwasPurple_5_Slow_O .equ 13930649 ; vRam + 35243 - 35409
-purpleVinesifitwasPurple_3_Slow_O_F .equ 13930815 ; vRam + 35409 - 35601
-purpleVinesifitwasPurple_4_Slow_O .equ 13931007 ; vRam + 35601 - 35790
-CityBanners_7_Fast .equ 13931196 ; vRam + 35790 - 35863
-CityBanners_7_Fast_O .equ 13931269 ; vRam + 35863 - 35954
-CityBanners_8_Fast .equ 13931360 ; vRam + 35954 - 36027
-CityBanners_8_Fast_O .equ 13931433 ; vRam + 36027 - 36118
-Platforms_0_Fast .equ 13931524 ; vRam + 36118 - 36236
-Platforms_1_Fast .equ 13931642 ; vRam + 36236 - 36354
-Platforms_0_Fast_F .equ 13931760 ; vRam + 36354 - 36472
-Platforms_2_Slow_O_F .equ 13931879 ; vRam + 36473 - 36596
-Platforms_2_Slow_O .equ 13652705 ; pixShadow+ 1 - 124
-Spikes_0_Fast .equ 13652828 ; pixShadow+ 124 - 252
-FrogNPCs1_10_Slow .equ 13652957 ; pixShadow+ 253 - 377
-FrogNPCs1_4_Slow_O .equ 13653081 ; pixShadow+ 377 - 632
-FrogNPCs1_8_Slow_F .equ 13653337 ; pixShadow+ 633 - 757
-FrogNPCs1_1_Slow .equ 13653461 ; pixShadow+ 757 - 1093
-FrogNPCs1_6_Slow_O .equ 13653797 ; pixShadow+ 1093 - 1348
-Spikes_3_Fast .equ 13654052 ; pixShadow+ 1348 - 1413
-FrogNPCs1_9_Slow_O .equ 13654117 ; pixShadow+ 1413 - 1541
-FrogNPCs1_3_Slow_F .equ 13654245 ; pixShadow+ 1541 - 1882
-SolidPlatform_4_Slow .equ 13654587 ; pixShadow+ 1883 - 2080
-SolidPlatform_1_Slow_O .equ 13654785 ; pixShadow+ 2081 - 2264
-SolidPlatform_1_Slow .equ 13654969 ; pixShadow+ 2265 - 2448
-SolidPlatform_5_Slow_O .equ 13655153 ; pixShadow+ 2449 - 2646
-SolidPlatform_0_Fast .equ 13655350 ; pixShadow+ 2646 - 2797
-SolidPlatform_2_Fast .equ 13655502 ; pixShadow+ 2798 - 2969
-SolidPlatform_3_Fast .equ 13655674 ; pixShadow+ 2970 - 3141
-FrogNPCs1_5_Slow .equ 13655845 ; pixShadow+ 3141 - 3396
-FrogNPCs1_7_Slow .equ 13656101 ; pixShadow+ 3397 - 3521
-FrogNPCs1_11_Slow .equ 13656225 ; pixShadow+ 3521 - 3645
-Spikes_1_Fast .equ 13656350 ; pixShadow+ 3646 - 3815
-Spikes_1_Fast_F .equ 13656520 ; pixShadow+ 3816 - 3985
-FrogNPCs1_3_Slow .equ 13656689 ; pixShadow+ 3985 - 4321
-FrogNPCs1_6_Slow .equ 13657025 ; pixShadow+ 4321 - 4576
-FrogNPCs1_8_Slow_O .equ 13657281 ; pixShadow+ 4577 - 4705
-FrogNPCs1_9_Slow_F .equ 13657409 ; pixShadow+ 4705 - 4829
-FrogNPCs1_4_Slow .equ 13657533 ; pixShadow+ 4829 - 5084
-TongueRing1_Slow .equ 13657789 ; pixShadow+ 5085 - 5216
-TongueRing1_Slow_F .equ 13657921 ; pixShadow+ 5217 - 5348
-FrogNPCs1_1_Slow_O .equ 13658053 ; pixShadow+ 5349 - 5690
-CloudSemisolid_0_Fast .equ 13658394 ; pixShadow+ 5690 - 5829
-CloudSemisolid_1_Fast .equ 13658534 ; pixShadow+ 5830 - 5952
-CloudSemisolid_0_Fast_F .equ 13658656 ; pixShadow+ 5952 - 6091
-SpikesPurple_0_Fast .equ 13658796 ; pixShadow+ 6092 - 6220
-CastlePlatforms_9_Fast .equ 13658924 ; pixShadow+ 6220 - 6527
-CloudSemisolid_2_Fast .equ 13659232 ; pixShadow+ 6528 - 6717
-CloudSemisolid_3_Fast .equ 13659422 ; pixShadow+ 6718 - 6896
-CloudSemisolid_4_Fast .equ 13659600 ; pixShadow+ 6896 - 7052
-CloudSemisolid_5_Fast .equ 13659756 ; pixShadow+ 7052 - 7204
-SpikesPurple_3_Fast .equ 13659908 ; pixShadow+ 7204 - 7269
-CastlePlatforms_1_Fast .equ 13659974 ; pixShadow+ 7270 - 7411
-CastlePlatforms_5_Fast .equ 13660116 ; pixShadow+ 7412 - 7533
-CastlePlatforms_4_Fast .equ 13660238 ; pixShadow+ 7534 - 7675
-SpikesPurple_1_Fast_F .equ 13660380 ; pixShadow+ 7676 - 7845
-SpikesPurple_1_Fast .equ 13660550 ; pixShadow+ 7846 - 8015
-CastlePlatforms_7_Fast .equ 13660720 ; pixShadow+ 8016 - 8137
-CastlePlatforms_7_Fast_F .equ 13660842 ; pixShadow+ 8138 - 8259
-SpikesPurple_2_Fast .equ 13660964 ; pixShadow+ 8260 - 8388
-FrogNPCs1_4_Slow_O_F .equ 13661093 ; pixShadow+ 8389 - 8644
-CastlePlatforms_6_Fast .equ 13661348 ; pixShadow+ 8644 - 8753
-SpikesPurple_4_Fast .equ 13661458 ; pixShadow+ 8754 - 8819
-CityBanners_0_Fast .equ 13661524 ; pixShadow+ 8820 - 8915
-CityBanners_0_Fast_F .equ 13661620 ; pixShadow+ 8916 - 9011
-CloudTransitory_0_Fast .equ 13661716 ; pixShadow+ 9012 - 9151
-CloudTransitory_0_Fast_F .equ 13661856 ; pixShadow+ 9152 - 9291
-FrogDefault_Slow_O .equ 13661995 ; pixShadow+ 9291 - 9594
-GroundNew_1_Fast .equ 13662298 ; pixShadow+ 9594 - 9771
-GroundNew_1_Fast_F .equ 13662476 ; pixShadow+ 9772 - 9949
-GroundNew_3_Fast_F .equ 13662654 ; pixShadow+ 9950 - 10070
-GroundNew_3_Fast .equ 13662774 ; pixShadow+ 10070 - 10190
-Tree_16_Fast .equ 13662894 ; pixShadow+ 10190 - 10275
-Tree_17_Slow .equ 13662979 ; pixShadow+ 10275 - 10376
-Tree_17_Slow_O_F .equ 13663081 ; pixShadow+ 10377 - 10478
-Tree_18_Slow .equ 13663183 ; pixShadow+ 10479 - 10579
-Tree_18_Slow_O_F .equ 13663283 ; pixShadow+ 10579 - 10679
-Tree_16_Fast_F .equ 13663384 ; pixShadow+ 10680 - 10765
-PurpleClouds_6_Slow .equ 13663469 ; pixShadow+ 10765 - 11325
-PurpleClouds_7_Fast .equ 13664030 ; pixShadow+ 11326 - 11696
-PurpleClouds_5_Fast .equ 13664400 ; pixShadow+ 11696 - 12137
-PurpleClouds_8_Fast .equ 13664842 ; pixShadow+ 12138 - 12431
-PurpleClouds_6_Slow_F .equ 13665135 ; pixShadow+ 12431 - 12991
-StarsNew_14_Slow .equ 13665695 ; pixShadow+ 12991 - 13128
-StarsNew_10_Slow .equ 13665833 ; pixShadow+ 13129 - 13378
-StarsNew_13_Slow .equ 13666083 ; pixShadow+ 13379 - 13516
-StarsNew_6_Slow .equ 13666221 ; pixShadow+ 13517 - 13569
-StarsNew_7_Slow .equ 13666273 ; pixShadow+ 13569 - 13621
-StarsNew_5_Slow .equ 13666325 ; pixShadow+ 13621 - 13673
-StarsNew_12_Slow .equ 13666377 ; pixShadow+ 13673 - 13758
-StarsNew_11_Slow .equ 13666463 ; pixShadow+ 13759 - 13844
-StarsNew_4_Slow .equ 13666549 ; pixShadow+ 13845 - 14058
-StarsNew_3_Slow .equ 13666763 ; pixShadow+ 14059 - 14156
-StarsNew_2_Slow .equ 13666861 ; pixShadow+ 14157 - 14254
-StarsNew_16_Slow .equ 13666959 ; pixShadow+ 14255 - 14329
-StarsNew_15_Slow .equ 13667033 ; pixShadow+ 14329 - 14403
-StarsNew_17_Slow .equ 13667107 ; pixShadow+ 14403 - 14477
-FrogDefault_Slow .equ 13667181 ; pixShadow+ 14477 - 14780
-FrogDefault_Slow_F .equ 13667485 ; pixShadow+ 14781 - 15084
-FrogDefault_Slow_O_F .equ 13667789 ; pixShadow+ 15085 - 15388
-FrogChargeLit_Slow .equ 13668093 ; pixShadow+ 15389 - 15677
-FrogChargeLit_Slow_O .equ 13668381 ; pixShadow+ 15677 - 15970
-FrogChargeLit_Slow_F .equ 13668675 ; pixShadow+ 15971 - 16264
-FrogChargeLit_Slow_O_F .equ 13668969 ; pixShadow+ 16265 - 16553
-FrogCharge_Slow .equ 13669257 ; pixShadow+ 16553 - 16841
-FrogCharge_Slow_O .equ 13669545 ; pixShadow+ 16841 - 17134
-FrogCharge_Slow_F .equ 13669839 ; pixShadow+ 17135 - 17428
-FrogCharge_Slow_O_F .equ 13670133 ; pixShadow+ 17429 - 17717
-FrogJump_Slow .equ 13670421 ; pixShadow+ 17717 - 18093
-FrogJump_Slow_O .equ 13670797 ; pixShadow+ 18093 - 18478
-FrogJump_Slow_F .equ 13671183 ; pixShadow+ 18479 - 18855
-FrogJump_Slow_O_F .equ 13671559 ; pixShadow+ 18855 - 19240
-FrogFall_Slow .equ 13671945 ; pixShadow+ 19241 - 19608
-FrogFall_Slow_O .equ 13672313 ; pixShadow+ 19609 - 19986
-FrogFall_Slow_F .equ 13672691 ; pixShadow+ 19987 - 20354
-FrogFall_Slow_O_F .equ 13673059 ; pixShadow+ 20355 - 20732
-FrogDefaultInv_Slow .equ 13673437 ; pixShadow+ 20733 - 21036
-FrogDefaultInv_Slow_O .equ 13673741 ; pixShadow+ 21037 - 21340
-FrogDefaultInv_Slow_F .equ 13674045 ; pixShadow+ 21341 - 21644
-FrogDefaultInv_Slow_O_F .equ 13674349 ; pixShadow+ 21645 - 21948
-FrogChargeLitInv_Slow .equ 13674653 ; pixShadow+ 21949 - 22237
-FrogChargeLitInv_Slow_O .equ 13674941 ; pixShadow+ 22237 - 22530
-FrogChargeLitInv_Slow_F .equ 13675235 ; pixShadow+ 22531 - 22824
-FrogChargeLitInv_Slow_O_F .equ 13675529 ; pixShadow+ 22825 - 23113
-FrogChargeInv_Slow .equ 13675817 ; pixShadow+ 23113 - 23401
-FrogChargeInv_Slow_O .equ 13676105 ; pixShadow+ 23401 - 23694
-FrogChargeInv_Slow_F .equ 13676399 ; pixShadow+ 23695 - 23988
-FrogChargeInv_Slow_O_F .equ 13676693 ; pixShadow+ 23989 - 24277
-FrogJumpInv_Slow .equ 13676981 ; pixShadow+ 24277 - 24653
-FrogJumpInv_Slow_O .equ 13677357 ; pixShadow+ 24653 - 25038
-FrogJumpInv_Slow_F .equ 13677743 ; pixShadow+ 25039 - 25415
-FrogJumpInv_Slow_O_F .equ 13678119 ; pixShadow+ 25415 - 25800
-FrogTongue_Slow .equ 13678505 ; pixShadow+ 25801 - 25870
-FrogTongue_Slow_O .equ 13678575 ; pixShadow+ 25871 - 25944
-Unlucky_0_Fast .equ 13678648 ; pixShadow+ 25944 - 26297
-Font_0_Fast .equ 13679002 ; pixShadow+ 26298 - 26404
-Font_1_Fast .equ 13679108 ; pixShadow+ 26404 - 26504
-Font_2_Fast .equ 13679208 ; pixShadow+ 26504 - 26584
-Font_3_Fast .equ 13679288 ; pixShadow+ 26584 - 26685
-Font_4_Fast .equ 13679390 ; pixShadow+ 26686 - 26776
-Font_5_Fast .equ 13679480 ; pixShadow+ 26776 - 26857
-Font_6_Fast .equ 13679562 ; pixShadow+ 26858 - 26953
-Font_7_Fast .equ 13679658 ; pixShadow+ 26954 - 27072
-Font_8_Fast .equ 13679776 ; pixShadow+ 27072 - 27162
-Font_9_Fast .equ 13679866 ; pixShadow+ 27162 - 27244
-Font_10_Fast .equ 13679948 ; pixShadow+ 27244 - 27356
-Font_11_Fast .equ 13680060 ; pixShadow+ 27356 - 27431
-Font_12_Fast .equ 13680136 ; pixShadow+ 27432 - 27563
-Font_13_Fast .equ 13680268 ; pixShadow+ 27564 - 27686
-Font_14_Fast .equ 13680390 ; pixShadow+ 27686 - 27796
-Font_15_Fast .equ 13680500 ; pixShadow+ 27796 - 27887
-Font_16_Fast .equ 13680592 ; pixShadow+ 27888 - 28005
-Font_17_Fast .equ 13680710 ; pixShadow+ 28006 - 28110
-Font_18_Fast .equ 13680814 ; pixShadow+ 28110 - 28201
-Font_19_Fast .equ 13680906 ; pixShadow+ 28202 - 28280
-Font_20_Fast .equ 13680984 ; pixShadow+ 28280 - 28394
-Font_21_Fast .equ 13681098 ; pixShadow+ 28394 - 28496
-Font_22_Fast .equ 13681200 ; pixShadow+ 28496 - 28627
-Font_23_Fast .equ 13681332 ; pixShadow+ 28628 - 28726
-Font_24_Fast .equ 13681430 ; pixShadow+ 28726 - 28816
-Font_25_Fast .equ 13681520 ; pixShadow+ 28816 - 28903
-Font_26_Fast .equ 13681608 ; pixShadow+ 28904 - 29031
-Font_27_Fast .equ 13681736 ; pixShadow+ 29032 - 29159
-Font_28_Fast .equ 13681864 ; pixShadow+ 29160 - 29287
-Font_29_Fast .equ 13681992 ; pixShadow+ 29288 - 29354
-Font_30_Slow .equ 13682059 ; pixShadow+ 29355 - 29430
-Font_31_Slow .equ 13682135 ; pixShadow+ 29431 - 29499
-Font_32_Slow .equ 13682203 ; pixShadow+ 29499 - 29562
-Font_33_Slow .equ 13682267 ; pixShadow+ 29563 - 29632
-Font_34_Slow .equ 13682337 ; pixShadow+ 29633 - 29700
-Font_35_Slow .equ 13682405 ; pixShadow+ 29701 - 29765
-Font_36_Slow .equ 13682469 ; pixShadow+ 29765 - 29832
-Font_37_Slow .equ 13682537 ; pixShadow+ 29833 - 29914
-Font_38_Slow .equ 13682619 ; pixShadow+ 29915 - 29984
-Font_39_Slow .equ 13682689 ; pixShadow+ 29985 - 30050
-Font_40_Slow .equ 13682755 ; pixShadow+ 30051 - 30130
-Font_41_Slow .equ 13682835 ; pixShadow+ 30131 - 30192
-Font_42_Slow .equ 13682897 ; pixShadow+ 30193 - 30288
-Font_43_Slow .equ 13682993 ; pixShadow+ 30289 - 30370
-Font_44_Slow .equ 13683075 ; pixShadow+ 30371 - 30440
-Font_45_Slow .equ 13683145 ; pixShadow+ 30441 - 30506
-Font_46_Slow .equ 13683211 ; pixShadow+ 30507 - 30582
-Font_47_Slow .equ 13683287 ; pixShadow+ 30583 - 30657
-Font_48_Slow .equ 13683361 ; pixShadow+ 30657 - 30724
-Font_49_Slow .equ 13683429 ; pixShadow+ 30725 - 30788
-Font_50_Slow .equ 13683493 ; pixShadow+ 30789 - 30864
-Font_51_Slow .equ 13683569 ; pixShadow+ 30865 - 30938
-Font_52_Slow .equ 13683643 ; pixShadow+ 30939 - 31034
-Font_53_Slow .equ 13683739 ; pixShadow+ 31035 - 31112
-Font_54_Slow .equ 13683817 ; pixShadow+ 31113 - 31182
-Font_55_Slow .equ 13683887 ; pixShadow+ 31183 - 31250
-Font_56_Slow .equ 13683955 ; pixShadow+ 31251 - 31308
-Font_57_Slow .equ 13684013 ; pixShadow+ 31309 - 31371
-Font_58_Slow .equ 13684075 ; pixShadow+ 31371 - 31407
-ZigsAndZags_32_Slow_O .equ 13895407 ; vRam + 1 - 663
-ZigsAndZags_33_Slow_O .equ 13896069 ; vRam + 663 - 1299
-ZigsAndZags_32_Slow .equ 13896705 ; vRam + 1299 - 1957
-ZigsAndZags_40_Slow_F .equ 13897363 ; vRam + 1957 - 2747
-ZigsAndZags_41_Slow_F .equ 13898153 ; vRam + 2747 - 3537
-ZigsAndZags_40_Slow_O_F .equ 13898943 ; vRam + 3537 - 4329
-ZigsAndZags_41_Slow_O_F .equ 13899735 ; vRam + 4329 - 5113
-ZigsAndZags_4_Slow_O_F .equ 13900519 ; vRam + 5113 - 5298
-ZigsAndZags_6_Slow_F .equ 13900705 ; vRam + 5299 - 5495
-ZigsAndZags_5_Slow_O .equ 13900901 ; vRam + 5495 - 5711
-ZigsAndZags_7_Slow .equ 13901117 ; vRam + 5711 - 5946
-ZigsAndZags_46_Slow_O .equ 13901353 ; vRam + 5947 - 6607
-ZigsAndZags_47_Slow_O .equ 13902013 ; vRam + 6607 - 7362
-ZigsAndZags_48_Slow_O .equ 13902769 ; vRam + 7363 - 8037
-ZigsAndZags_49_Slow .equ 13905377 ; vRam + 9971 - 10618
-ZigsAndZags_54_Slow_O .equ 13906025 ; vRam + 10619 - 11279
-ZigsAndZags_55_Slow .equ 13906685 ; vRam + 11279 - 12033
-ZigsAndZags_56_Slow_O .equ 13915813 ; vRam + 20407 - 21081
-ZigsAndZags_57_Slow_O .equ 13916487 ; vRam + 21081 - 21725
-ZigsAndZags_12_Slow .equ 13907439 ; vRam + 12033 - 12204
-ZigsAndZags_13_Slow .equ 13907611 ; vRam + 12205 - 12369
-ZigsAndZags_12_Slow_O_F .equ 13917131 ; vRam + 21725 - 21895
-ZigsAndZags_13_Slow_O .equ 13917301 ; vRam + 21895 - 22055
-ZigsAndZags_38_Slow .equ 13917461 ; vRam + 22055 - 22845
-ZigsAndZags_39_Slow_O .equ 13918251 ; vRam + 22845 - 23637
-ZigsAndZags_38_Slow_O .equ 13919043 ; vRam + 23637 - 24421
-ZigsAndZags_39_Slow .equ 13919827 ; vRam + 24421 - 25211
-ZigsAndZags_34_Slow_F .equ 13920617 ; vRam + 25211 - 25838
-ZigsAndZags_35_Slow_O_F .equ 13921245 ; vRam + 25839 - 26496
-ZigsAndZags_34_Slow_O_F .equ 13921903 ; vRam + 26497 - 27133
-ZigsAndZags_42_Slow_O_F .equ 13922539 ; vRam + 27133 - 27917
-ZigsAndZags_43_Slow_F .equ 13923693 ; vRam + 28287 - 29077
-ZigsAndZags_42_Slow_F .equ 13654117 ; pixShadow+ 1413 - 2203
-AntigravZone_0_Fast .equ 13923324 ; vRam + 27918 - 28127
-AntigravZone_0_Fast_F .equ 13924484 ; vRam + 29078 - 29287
-AntigravZone_15_Fast .equ 13903444 ; vRam + 8038 - 8119
-AntigravZone_16_Fast .equ 13907776 ; vRam + 12370 - 12451
-AntigravZone_17_Fast .equ 13931524 ; vRam + 36118 - 36199
-AntigravZone_18_Fast .equ 13931606 ; vRam + 36200 - 36281
-AntigravZone_1_Fast .equ 13931688 ; vRam + 36282 - 36418
-AntigravZone_4_Fast .equ 13931824 ; vRam + 36418 - 36554
-AntigravZone_5_Fast_F .equ 13653336 ; pixShadow+ 632 - 768
-AntigravZone_3_Fast_F .equ 13653472 ; pixShadow+ 768 - 904
-AntigravZone_1_Fast_F .equ 13653608 ; pixShadow+ 904 - 1040
-AntigravZone_3_Fast .equ 13653744 ; pixShadow+ 1040 - 1176
-AntigravZone_5_Fast .equ 13653880 ; pixShadow+ 1176 - 1312
-AntigravZone_4_Fast_F .equ 13654908 ; pixShadow+ 2204 - 2340
-AntigravZone_2_Fast .equ 13655044 ; pixShadow+ 2340 - 2476
-AntigravZone_7_Fast .equ 13655180 ; pixShadow+ 2476 - 2612
-AntigravZone_8_Fast_F .equ 13655316 ; pixShadow+ 2612 - 2748
-AntigravZone_6_Fast_F .equ 13655452 ; pixShadow+ 2748 - 2884
-AntigravZone_2_Fast_F .equ 13655588 ; pixShadow+ 2884 - 3020
-AntigravZone_6_Fast .equ 13655724 ; pixShadow+ 3020 - 3156
-AntigravZone_8_Fast .equ 13655860 ; pixShadow+ 3156 - 3292
-AntigravZone_7_Fast_F .equ 13655996 ; pixShadow+ 3292 - 3428
-SpacePlatformsNew_0_Fast .equ 13652704 ; pixShadow+ 0 - 78
-SpacePlatformsNew_4_Fast .equ 13652956 ; pixShadow+ 252 - 330
-SpacePlatformsNew_8_Fast .equ 13656132 ; pixShadow+ 3428 - 3506
-SpacePlatformsNew_12_Fast .equ 13656210 ; pixShadow+ 3506 - 3584
-SpacePlatformsNew_1_Fast .equ 13656690 ; pixShadow+ 3986 - 4064
-SpacePlatformsNew_5_Fast .equ 13656768 ; pixShadow+ 4064 - 4142
-SpacePlatformsNew_9_Fast .equ 13656846 ; pixShadow+ 4142 - 4220
-SpacePlatformsNew_13_Fast .equ 13656924 ; pixShadow+ 4220 - 4298
-SpacePlatformsNew_2_Fast .equ 13657002 ; pixShadow+ 4298 - 4376
-SpacePlatformsNew_6_Fast .equ 13657080 ; pixShadow+ 4376 - 4454
-SpacePlatformsNew_10_Fast .equ 13657158 ; pixShadow+ 4454 - 4532
-SpacePlatformsNew_14_Fast .equ 13657236 ; pixShadow+ 4532 - 4610
-SpacePlatformsNew_3_Fast .equ 13657314 ; pixShadow+ 4610 - 4688
-SpacePlatformsNew_7_Fast .equ 13657392 ; pixShadow+ 4688 - 4766
-SpacePlatformsNew_11_Fast .equ 13658052 ; pixShadow+ 5348 - 5426
-SpacePlatformsNew_15_Fast .equ 13658130 ; pixShadow+ 5426 - 5504
-WaveySpaceLines_0_Fast .equ 13903526 ; vRam + 8120 - 8168
-WaveySpaceLines_1_Fast .equ 13907858 ; vRam + 12452 - 12500
-WaveySpaceLines_2_Fast .equ 13924694 ; vRam + 29288 - 29336
-WaveySpaceLines_3_Fast .equ 13931960 ; vRam + 36554 - 36602
-WaveySpaceLines_4_Fast .equ 13656288 ; pixShadow+ 3584 - 3632
-WaveySpaceLines_5_Fast .equ 13657470 ; pixShadow+ 4766 - 4814
-WaveySpaceLines_6_Fast .equ 13658208 ; pixShadow+ 5504 - 5552
-WaveySpaceLines_7_Fast .equ 13658256 ; pixShadow+ 5552 - 5600
-WaveySpaceLines_8_Fast .equ 13658304 ; pixShadow+ 5600 - 5650
-WaveySpaceLines_9_Fast .equ 13662298 ; pixShadow+ 9594 - 9644
-WaveySpaceLines_10_Fast .equ 13662348 ; pixShadow+ 9644 - 9694
-WaveySpaceLines_11_Fast .equ 13662398 ; pixShadow+ 9694 - 9744
-WaveySpaceLines_12_Fast .equ 13662448 ; pixShadow+ 9744 - 9794
-WaveySpaceLines_13_Fast .equ 13662498 ; pixShadow+ 9794 - 9844
-WaveySpaceLines_14_Fast .equ 13662548 ; pixShadow+ 9844 - 9894
-WaveySpaceLines_15_Fast .equ 13662598 ; pixShadow+ 9894 - 9944
-WaveySpaceLines_16_Fast .equ 13662648 ; pixShadow+ 9944 - 9992
-WaveySpaceLines_17_Fast .equ 13662696 ; pixShadow+ 9992 - 10040
-WaveySpaceLines_18_Fast .equ 13662744 ; pixShadow+ 10040 - 10088
-WaveySpaceLines_19_Fast .equ 13662792 ; pixShadow+ 10088 - 10136
-WaveySpaceLines_20_Fast .equ 13662840 ; pixShadow+ 10136 - 10184
-WaveySpaceLines_21_Fast .equ 13662888 ; pixShadow+ 10184 - 10232
-WaveySpaceLines_22_Fast .equ 13662936 ; pixShadow+ 10232 - 10280
-WaveySpaceLines_23_Fast .equ 13662984 ; pixShadow+ 10280 - 10328
-WaveySpaceLines_8_Fast_F .equ 13663032 ; pixShadow+ 10328 - 10378
-WaveySpaceLines_9_Fast_F .equ 13663082 ; pixShadow+ 10378 - 10428
-WaveySpaceLines_10_Fast_F .equ 13663132 ; pixShadow+ 10428 - 10478
-WaveySpaceLines_11_Fast_F .equ 13663182 ; pixShadow+ 10478 - 10528
-WaveySpaceLines_12_Fast_F .equ 13663232 ; pixShadow+ 10528 - 10578
-WaveySpaceLines_13_Fast_F .equ 13663282 ; pixShadow+ 10578 - 10628
-WaveySpaceLines_14_Fast_F .equ 13663332 ; pixShadow+ 10628 - 10678
-WaveySpaceLines_15_Fast_F .equ 13663382 ; pixShadow+ 10678 - 10728
-StarsNew_8_Slow .equ 13684111 ; pixShadow+ 31407 - 31840
-StarsNew_0_Fast .equ 13684544 ; pixShadow+ 31840 - 32125
-StarsNew_9_Slow .equ 13684829 ; pixShadow+ 32125 - 32211
-StarsNew_1_Slow .equ 13684915 ; pixShadow+ 32211 - 32588
+Branches_10_Fast .equ 13895420 ; vRam + 1 - 120
+Branches_9_Fast .equ 13895540 ; vRam + 121 - 251
+Branches_16_Slow .equ 13895671 ; vRam + 252 - 360
+Branches_13_Fast .equ 13895780 ; vRam + 361 - 410
+Leaves1_Fast .equ 13895830 ; vRam + 411 - 691
+DualLeaf1_Fast .equ 13896110 ; vRam + 691 - 802
+DualLeaf2_Fast .equ 13896222 ; vRam + 803 - 915
+DualLeaf2_Fast_O .equ 13896335 ; vRam + 916 - 1085
+DualLeaf1_Fast_O .equ 13896505 ; vRam + 1086 - 1254
+DualLeaf3_Fast .equ 13896674 ; vRam + 1255 - 1375
+AscentBanner_6_Slow_O .equ 13896795 ; vRam + 1376 - 1553
+AscentBanner_9_Fast .equ 13896972 ; vRam + 1553 - 1626
+AscentBanner_10_Fast .equ 13897046 ; vRam + 1627 - 1725
+AscentBanner_1_Fast .equ 13897144 ; vRam + 1725 - 1846
+AscentBanner_2_Fast .equ 13897266 ; vRam + 1847 - 1968
+AscentBanner_3_Fast .equ 13897388 ; vRam + 1969 - 2138
+AscentBanner_0_Fast .equ 13897558 ; vRam + 2139 - 2228
+AscentBanner_4_Fast .equ 13897648 ; vRam + 2229 - 2350
+AscentBanner_5_Fast .equ 13897770 ; vRam + 2351 - 2472
+AscentBanner_10_Fast_F .equ 13897892 ; vRam + 2473 - 2571
+AscentBanner_9_Fast_F .equ 13897990 ; vRam + 2571 - 2644
+AscentBanner_6_Slow_F .equ 13898063 ; vRam + 2644 - 2821
+AscentBanner_7_Fast .equ 13898240 ; vRam + 2821 - 2892
+AscentBanner_8_Slow .equ 13898311 ; vRam + 2892 - 2995
+Branches_6_Slow .equ 13898415 ; vRam + 2996 - 3153
+Branches_10_Fast_F .equ 13898572 ; vRam + 3153 - 3272
+Branches_7_Fast .equ 13898692 ; vRam + 3273 - 3394
+Branches_15_Slow .equ 13898813 ; vRam + 3394 - 3506
+Branches_8_Fast_F .equ 13898926 ; vRam + 3507 - 3601
+Branches_12_Fast .equ 13899020 ; vRam + 3601 - 3692
+Branches_15_Slow_O_F .equ 13899111 ; vRam + 3692 - 3804
+LeavesDark_Fast .equ 13899224 ; vRam + 3805 - 4085
+LeavesDark_Fast_F .equ 13899504 ; vRam + 4085 - 4365
+Leaves2_Fast .equ 13899784 ; vRam + 4365 - 4600
+Leaves2_Fast_F .equ 13900020 ; vRam + 4601 - 4836
+LeavesLight_Fast .equ 13900256 ; vRam + 4837 - 5117
+Branches_8_Fast .equ 13900536 ; vRam + 5117 - 5211
+Branches_11_Fast_F .equ 13900630 ; vRam + 5211 - 5314
+Branches_16_Slow_O_F .equ 13900733 ; vRam + 5314 - 5422
+Branches_13_Fast_F .equ 13900842 ; vRam + 5423 - 5472
+Branches_14_Slow .equ 13900891 ; vRam + 5472 - 5580
+DualLeaf4_Slow .equ 13900999 ; vRam + 5580 - 5756
+Lantern_0_Fast .equ 13901176 ; vRam + 5757 - 5924
+Lantern_1_Fast .equ 13901344 ; vRam + 5925 - 6092
+Lantern_2_Fast .equ 13901512 ; vRam + 6093 - 6260
+Lantern_0_Fast_F .equ 13901680 ; vRam + 6261 - 6428
+Lantern_1_Fast_F .equ 13901848 ; vRam + 6429 - 6596
+Lantern_2_Fast_F .equ 13902016 ; vRam + 6597 - 6764
+Lantern_6_Slow .equ 13902183 ; vRam + 6764 - 6953
+Lantern_6_Slow_O_F .equ 13902373 ; vRam + 6954 - 7143
+Lantern_5_Slow .equ 13902563 ; vRam + 7144 - 7333
+Lantern_5_Slow_O_F .equ 13902753 ; vRam + 7334 - 7523
+Branches_4_Fast_F .equ 13902942 ; vRam + 7523 - 7681
+Branches_7_Fast_F .equ 13903100 ; vRam + 7681 - 7802
+Branches_12_Fast_F .equ 13903222 ; vRam + 7803 - 7894
+Leaves1_Fast_F .equ 13903314 ; vRam + 7895 - 8175
+Vine2_Slow .equ 13903595 ; vRam + 8176 - 8335
+VineVertical_Slow_O .equ 13903755 ; vRam + 8336 - 8507
+VineVertical_Slow .equ 13903927 ; vRam + 8508 - 8681
+Branches_5_Fast .equ 13904100 ; vRam + 8681 - 8841
+Branches_4_Fast .equ 13904260 ; vRam + 8841 - 8999
+Branches_3_Fast .equ 13904418 ; vRam + 8999 - 9166
+Branches_2_Fast .equ 13904586 ; vRam + 9167 - 9336
+Lantern_3_Slow .equ 13904755 ; vRam + 9336 - 9525
+Lantern_3_Slow_O_F .equ 13904945 ; vRam + 9526 - 9715
+Lantern_7_Slow .equ 13905135 ; vRam + 9716 - 9905
+Lantern_7_Slow_O_F .equ 13905325 ; vRam + 9906 - 10095
+Lantern_4_Slow_O .equ 13905515 ; vRam + 10096 - 10376
+Vine2_Slow_F .equ 13905795 ; vRam + 10376 - 10536
+VineVertical_Slow_F .equ 13905955 ; vRam + 10536 - 10710
+GroundNew_2_Fast .equ 13906130 ; vRam + 10711 - 10831
+GroundNew_0_Fast .equ 13906250 ; vRam + 10831 - 11008
+GroundNew_0_Fast_F .equ 13906428 ; vRam + 11009 - 11186
+GroundNew_2_Fast_F .equ 13906606 ; vRam + 11187 - 11307
+FrogNPCs1_2_Slow_O_F .equ 13906727 ; vRam + 11308 - 11644
+FrogNPCs1_5_Slow_O .equ 13907063 ; vRam + 11644 - 11899
+FrogNPCs1_9_Slow .equ 13907319 ; vRam + 11900 - 12024
+FrogNPCs1_7_Slow_F .equ 13907443 ; vRam + 12024 - 12148
+FrogNPCs1_0_Slow .equ 13907567 ; vRam + 12148 - 12403
+Tree_2_Fast .equ 13907822 ; vRam + 12403 - 12654
+Tree_4_Fast .equ 13908074 ; vRam + 12655 - 12912
+Tree_7_Fast .equ 13908332 ; vRam + 12913 - 13170
+Tree_9_Fast .equ 13908590 ; vRam + 13171 - 13428
+Tree_6_Fast_F .equ 13908848 ; vRam + 13429 - 13686
+Tree_3_Fast_F .equ 13909106 ; vRam + 13687 - 13944
+Tree_0_Fast_F .equ 13909364 ; vRam + 13945 - 14196
+Tree_3_Fast .equ 13909616 ; vRam + 14197 - 14454
+Tree_8_Fast .equ 13909874 ; vRam + 14455 - 14712
+Tree_9_Fast_F .equ 13910132 ; vRam + 14713 - 14970
+Tree_8_Fast_F .equ 13910390 ; vRam + 14971 - 15228
+Tree_4_Fast_F .equ 13910648 ; vRam + 15229 - 15486
+Tree_0_Fast .equ 13910906 ; vRam + 15487 - 15738
+Tree_6_Fast .equ 13911158 ; vRam + 15739 - 15996
+Tree_10_Fast .equ 13911416 ; vRam + 15997 - 16254
+Tree_7_Fast_F .equ 13911674 ; vRam + 16255 - 16512
+Tree_1_Fast_F .equ 13911932 ; vRam + 16513 - 16767
+Tree_1_Fast .equ 13912186 ; vRam + 16767 - 17021
+Tree_5_Fast .equ 13912440 ; vRam + 17021 - 17278
+Tree_11_Fast .equ 13912698 ; vRam + 17279 - 17536
+Tree_5_Fast_F .equ 13912956 ; vRam + 17537 - 17794
+Tree_2_Fast_F .equ 13913214 ; vRam + 17795 - 18046
+Tree_11_Fast_F .equ 13913466 ; vRam + 18047 - 18304
+Branches_1_Fast .equ 13913724 ; vRam + 18305 - 18457
+Branches_1_Fast_F .equ 13913876 ; vRam + 18457 - 18609
+Branches_2_Fast_F .equ 13914028 ; vRam + 18609 - 18778
+Branches_5_Fast_F .equ 13914198 ; vRam + 18779 - 18939
+Vine2_Slow_O .equ 13914359 ; vRam + 18940 - 19100
+Branches_0_Fast_F .equ 13914520 ; vRam + 19101 - 19252
+Branches_9_Fast_F .equ 13914672 ; vRam + 19253 - 19383
+Branches_0_Fast .equ 13914802 ; vRam + 19383 - 19534
+Platforms_0_Fast .equ 13914954 ; vRam + 19535 - 19653
+Platforms_1_Fast .equ 13915072 ; vRam + 19653 - 19771
+Platforms_0_Fast_F .equ 13915190 ; vRam + 19771 - 19889
+Platforms_2_Slow_O_F .equ 13915309 ; vRam + 19890 - 20013
+Platforms_2_Slow_O .equ 13915433 ; vRam + 20014 - 20137
+FrogNPCs1_10_Slow .equ 13915557 ; vRam + 20138 - 20262
+FrogNPCs1_8_Slow_F .equ 13915681 ; vRam + 20262 - 20386
+FrogNPCs1_1_Slow .equ 13915805 ; vRam + 20386 - 20722
+FrogNPCs1_6_Slow_O .equ 13916141 ; vRam + 20722 - 20977
+FrogNPCs1_9_Slow_O .equ 13916397 ; vRam + 20978 - 21106
+FrogNPCs1_3_Slow_F .equ 13916525 ; vRam + 21106 - 21447
+SolidPlatform_4_Slow .equ 13916867 ; vRam + 21448 - 21645
+SolidPlatform_1_Slow_O .equ 13917065 ; vRam + 21646 - 21829
+SolidPlatform_1_Slow .equ 13917249 ; vRam + 21830 - 22013
+SolidPlatform_5_Slow_O .equ 13917433 ; vRam + 22014 - 22211
+SolidPlatform_0_Fast .equ 13917630 ; vRam + 22211 - 22362
+SolidPlatform_2_Fast .equ 13917782 ; vRam + 22363 - 22534
+SolidPlatform_3_Fast .equ 13917954 ; vRam + 22535 - 22706
+FrogNPCs1_5_Slow .equ 13918125 ; vRam + 22706 - 22961
+FrogNPCs1_7_Slow .equ 13918381 ; vRam + 22962 - 23086
+FrogNPCs1_11_Slow .equ 13918505 ; vRam + 23086 - 23210
+FrogNPCs1_3_Slow .equ 13918629 ; vRam + 23210 - 23546
+FrogNPCs1_6_Slow .equ 13918965 ; vRam + 23546 - 23801
+FrogNPCs1_8_Slow_O .equ 13919221 ; vRam + 23802 - 23930
+FrogNPCs1_9_Slow_F .equ 13919349 ; vRam + 23930 - 24054
+FrogNPCs1_1_Slow_O .equ 13919473 ; vRam + 24054 - 24395
+GroundNew_1_Fast .equ 13919814 ; vRam + 24395 - 24572
+GroundNew_1_Fast_F .equ 13919992 ; vRam + 24573 - 24750
+GroundNew_3_Fast_F .equ 13920170 ; vRam + 24751 - 24871
+GroundNew_3_Fast .equ 13920290 ; vRam + 24871 - 24991
+Tree_16_Fast .equ 13920410 ; vRam + 24991 - 25076
+Tree_17_Slow .equ 13920495 ; vRam + 25076 - 25177
+Tree_17_Slow_O_F .equ 13920597 ; vRam + 25178 - 25279
+Tree_18_Slow .equ 13920699 ; vRam + 25280 - 25380
+Tree_18_Slow_O_F .equ 13920799 ; vRam + 25380 - 25480
+Tree_16_Fast_F .equ 13920900 ; vRam + 25481 - 25566
+Vine5_Slow .equ 13920985 ; vRam + 25566 - 25755
+Vine6_Slow .equ 13921175 ; vRam + 25756 - 25920
+Vine4_Slow .equ 13921339 ; vRam + 25920 - 26112
+Vine4_Slow_F .equ 13921531 ; vRam + 26112 - 26303
+Vine4_Slow_O_F .equ 13921723 ; vRam + 26304 - 26496
+Vine5_Slow_O_F .equ 13921915 ; vRam + 26496 - 26687
+Vine7_Slow_O .equ 13922107 ; vRam + 26688 - 26816
+Vine5_Slow_O .equ 13922235 ; vRam + 26816 - 27005
+Vine6_Slow_O .equ 13922425 ; vRam + 27006 - 27172
+Vine4_Slow_O .equ 13922591 ; vRam + 27172 - 27362
+CloudsNewer_0_Fast .equ 13922782 ; vRam + 27363 - 27546
+CloudsNewer_2_Fast .equ 13922966 ; vRam + 27547 - 27871
+CloudsNewer_7_Fast .equ 13923290 ; vRam + 27871 - 28138
+CloudsNewer_8_Fast .equ 13923558 ; vRam + 28139 - 28307
+CloudsNewer_1_Fast .equ 13923726 ; vRam + 28307 - 28519
+CloudsNewer_4_Fast .equ 13923938 ; vRam + 28519 - 28821
+CloudsNewer_4_Fast_F .equ 13924240 ; vRam + 28821 - 29123
+CloudsNewer_6_Slow .equ 13924543 ; vRam + 29124 - 29410
+CloudsNewer_5_Fast .equ 13924830 ; vRam + 29411 - 29645
+CloudsNewer_3_Fast .equ 13925064 ; vRam + 29645 - 29941
+CloudsNewer_3_Fast_F .equ 13925360 ; vRam + 29941 - 30237
+CloudsNewer_1_Fast_F .equ 13925656 ; vRam + 30237 - 30449
+CloudsNewer_5_Fast_F .equ 13925868 ; vRam + 30449 - 30683
+CloudsNewer_0_Fast_F .equ 13926102 ; vRam + 30683 - 30866
+CloudsNewer_8_Fast_F .equ 13926286 ; vRam + 30867 - 31035
+CloudsNewer_7_Fast_F .equ 13926454 ; vRam + 31035 - 31302
+CloudsNewer_9_Fast_F .equ 13926722 ; vRam + 31303 - 31565
+CloudsNewer_10_Fast .equ 13926984 ; vRam + 31565 - 31800
+CloudsNewer_9_Fast .equ 13927220 ; vRam + 31801 - 32063
+CloudsNewer_10_Fast_F .equ 13927482 ; vRam + 32063 - 32298
+Truetle_4_Fast .equ 13927718 ; vRam + 32299 - 32491
+Truetle_4_Fast_F .equ 13927910 ; vRam + 32491 - 32683
+Truetle_6_Slow .equ 13928103 ; vRam + 32684 - 32818
+Truetle_11_Slow .equ 13928237 ; vRam + 32818 - 32920
+Truetle_9_Slow .equ 13928339 ; vRam + 32920 - 32985
+Truetle_6_Slow_F .equ 13928405 ; vRam + 32986 - 33120
+Truetle_11_Slow_F .equ 13928539 ; vRam + 33120 - 33222
+Truetle_9_Slow_F .equ 13928641 ; vRam + 33222 - 33287
+Truetle_0_Fast .equ 13928706 ; vRam + 33287 - 33479
+Truetle_0_Fast_F .equ 13928898 ; vRam + 33479 - 33671
+Truetle_2_Slow .equ 13929091 ; vRam + 33672 - 33806
+Truetle_7_Slow .equ 13929225 ; vRam + 33806 - 33908
+Truetle_5_Slow .equ 13929327 ; vRam + 33908 - 33973
+Truetle_2_Slow_F .equ 13929393 ; vRam + 33974 - 34108
+Truetle_7_Slow_F .equ 13929527 ; vRam + 34108 - 34210
+Truetle_5_Slow_F .equ 13929629 ; vRam + 34210 - 34275
+Truetle_1_Fast .equ 13929694 ; vRam + 34275 - 34467
+Truetle_1_Fast_F .equ 13929886 ; vRam + 34467 - 34659
+Truetle_3_Slow .equ 13930079 ; vRam + 34660 - 34794
+Truetle_10_Slow .equ 13930213 ; vRam + 34794 - 34896
+Truetle_8_Slow .equ 13930315 ; vRam + 34896 - 34961
+Truetle_3_Slow_F .equ 13930381 ; vRam + 34962 - 35096
+Truetle_10_Slow_F .equ 13930515 ; vRam + 35096 - 35198
+Truetle_8_Slow_F .equ 13930617 ; vRam + 35198 - 35263
+Vine7_Slow .equ 13930683 ; vRam + 35264 - 35397
+CastleWindow_0_Fast .equ 13930816 ; vRam + 35397 - 35486
+CastleWindow_1_Fast .equ 13930906 ; vRam + 35487 - 35596
+CastleWindow_2_Fast .equ 13931016 ; vRam + 35597 - 35706
+Bricks_2_2_Fast .equ 13931126 ; vRam + 35707 - 35888
+Bricks_2_1_Fast .equ 13931308 ; vRam + 35889 - 36070
+Bricks_2_11_Fast .equ 13931490 ; vRam + 36071 - 36324
+Bricks_2_3_Fast .equ 13931744 ; vRam + 36325 - 36402
+Bricks_2_3_Fast_F .equ 13931822 ; vRam + 36403 - 36480
+Bricks_2_5_Fast_F .equ 13931900 ; vRam + 36481 - 36590
+Bricks_2_5_Fast .equ 13652704 ; pixShadow+ 0 - 109
+Bricks_2_7_Fast .equ 13652814 ; pixShadow+ 110 - 230
+Bricks_2_7_Fast_F .equ 13652934 ; pixShadow+ 230 - 350
+Bricks_2_8_Fast .equ 13653054 ; pixShadow+ 350 - 423
+Bricks_2_0_Fast .equ 13653128 ; pixShadow+ 424 - 533
+CastleVines_9_Slow_O .equ 13653237 ; pixShadow+ 533 - 587
+CastleVines_10_Slow .equ 13653291 ; pixShadow+ 587 - 616
+CastleVines_9_Slow .equ 13653321 ; pixShadow+ 617 - 671
+CastleVines_11_Slow_O .equ 13653375 ; pixShadow+ 671 - 716
+CastleVines_10_Slow_O .equ 13653421 ; pixShadow+ 717 - 748
+purpleVinesifitwasPurple_5_Slow .equ 13653453 ; pixShadow+ 749 - 913
+purpleVinesifitwasPurple_3_Slow .equ 13653617 ; pixShadow+ 913 - 1105
+purpleVinesifitwasPurple_6_Slow_O .equ 13653809 ; pixShadow+ 1105 - 1233
+CastleVines_11_Slow .equ 13653937 ; pixShadow+ 1233 - 1280
+purpleVinesifitwasPurple_4_Slow_F .equ 13653985 ; pixShadow+ 1281 - 1471
+purpleVinesifitwasPurple_4_Slow_O_F .equ 13654175 ; pixShadow+ 1471 - 1662
+purpleVinesifitwasPurple_4_Slow .equ 13654367 ; pixShadow+ 1663 - 1852
+CloudCityWelcomeComitte2_4_Slow .equ 13654557 ; pixShadow+ 1853 - 2497
+CloudCityWelcomeComitte2_1_Slow .equ 13655201 ; pixShadow+ 2497 - 2731
+CloudCityWelcomeComitte2_3_Slow_O .equ 13655435 ; pixShadow+ 2731 - 2863
+CloudCityWelcomeComitte2_2_Slow_O .equ 13655567 ; pixShadow+ 2863 - 2936
+CityBanners_1_Fast .equ 13655640 ; pixShadow+ 2936 - 3017
+CityBanners_2_Fast .equ 13655722 ; pixShadow+ 3018 - 3103
+CityBanners_3_Fast .equ 13655808 ; pixShadow+ 3104 - 3177
+CityBanners_3_Fast_O .equ 13655881 ; pixShadow+ 3177 - 3268
+CityBanners_5_Fast .equ 13655972 ; pixShadow+ 3268 - 3341
+CityBanners_5_Fast_O .equ 13656045 ; pixShadow+ 3341 - 3432
+CityBanners_6_Fast .equ 13656136 ; pixShadow+ 3432 - 3505
+CityBanners_6_Fast_O .equ 13656209 ; pixShadow+ 3505 - 3596
+CityBanners_4_Slow .equ 13656301 ; pixShadow+ 3597 - 3756
+CityBanners_4_Slow_O .equ 13656461 ; pixShadow+ 3757 - 3925
+CityBanners_9_Fast .equ 13656630 ; pixShadow+ 3926 - 3999
+CityBanners_9_Fast_O .equ 13656703 ; pixShadow+ 3999 - 4090
+CityBanners_10_Fast .equ 13656794 ; pixShadow+ 4090 - 4163
+CityBanners_10_Fast_O .equ 13656867 ; pixShadow+ 4163 - 4254
+CityBanners_1_Fast_F .equ 13656958 ; pixShadow+ 4254 - 4335
+CastleVines_6_Slow .equ 13657039 ; pixShadow+ 4335 - 4408
+CastleVines_7_Slow .equ 13657113 ; pixShadow+ 4409 - 4438
+CastleVines_8_Slow .equ 13657143 ; pixShadow+ 4439 - 4493
+purpleVinesifitwasPurple_3_Slow_F .equ 13657197 ; pixShadow+ 4493 - 4684
+purpleVinesifitwasPurple_5_Slow_O .equ 13657389 ; pixShadow+ 4685 - 4851
+purpleVinesifitwasPurple_3_Slow_O_F .equ 13657555 ; pixShadow+ 4851 - 5043
+purpleVinesifitwasPurple_4_Slow_O .equ 13657747 ; pixShadow+ 5043 - 5232
+CityBanners_7_Fast .equ 13657936 ; pixShadow+ 5232 - 5305
+CityBanners_7_Fast_O .equ 13658009 ; pixShadow+ 5305 - 5396
+CityBanners_8_Fast .equ 13658100 ; pixShadow+ 5396 - 5469
+CityBanners_8_Fast_O .equ 13658173 ; pixShadow+ 5469 - 5560
+Spikes_0_Fast .equ 13658264 ; pixShadow+ 5560 - 5688
+FrogNPCs1_4_Slow_O .equ 13658393 ; pixShadow+ 5689 - 5944
+Spikes_3_Fast .equ 13658648 ; pixShadow+ 5944 - 6009
+Spikes_1_Fast .equ 13658714 ; pixShadow+ 6010 - 6179
+Spikes_1_Fast_F .equ 13658884 ; pixShadow+ 6180 - 6349
+FrogNPCs1_4_Slow .equ 13659053 ; pixShadow+ 6349 - 6604
+TongueRing1_Slow .equ 13659309 ; pixShadow+ 6605 - 6736
+TongueRing1_Slow_F .equ 13659441 ; pixShadow+ 6737 - 6868
+CloudSemisolid_0_Fast .equ 13659572 ; pixShadow+ 6868 - 7007
+CloudSemisolid_1_Fast .equ 13659712 ; pixShadow+ 7008 - 7130
+CloudSemisolid_0_Fast_F .equ 13659834 ; pixShadow+ 7130 - 7269
+SpikesPurple_0_Fast .equ 13659974 ; pixShadow+ 7270 - 7398
+CastlePlatforms_9_Fast .equ 13660102 ; pixShadow+ 7398 - 7705
+CloudSemisolid_2_Fast .equ 13660410 ; pixShadow+ 7706 - 7895
+CloudSemisolid_3_Fast .equ 13660600 ; pixShadow+ 7896 - 8074
+CloudSemisolid_4_Fast .equ 13660778 ; pixShadow+ 8074 - 8230
+CloudSemisolid_5_Fast .equ 13660934 ; pixShadow+ 8230 - 8382
+SpikesPurple_3_Fast .equ 13661086 ; pixShadow+ 8382 - 8447
+CastlePlatforms_1_Fast .equ 13661152 ; pixShadow+ 8448 - 8589
+CastlePlatforms_5_Fast .equ 13661294 ; pixShadow+ 8590 - 8711
+CastlePlatforms_4_Fast .equ 13661416 ; pixShadow+ 8712 - 8853
+SpikesPurple_1_Fast_F .equ 13661558 ; pixShadow+ 8854 - 9023
+SpikesPurple_1_Fast .equ 13661728 ; pixShadow+ 9024 - 9193
+CastlePlatforms_7_Fast .equ 13661898 ; pixShadow+ 9194 - 9315
+CastlePlatforms_7_Fast_F .equ 13662020 ; pixShadow+ 9316 - 9437
+SpikesPurple_2_Fast .equ 13662142 ; pixShadow+ 9438 - 9566
+FrogNPCs1_4_Slow_O_F .equ 13662271 ; pixShadow+ 9567 - 9822
+CastlePlatforms_6_Fast .equ 13662526 ; pixShadow+ 9822 - 9931
+SpikesPurple_4_Fast .equ 13662636 ; pixShadow+ 9932 - 9997
+CityBanners_0_Fast .equ 13662702 ; pixShadow+ 9998 - 10093
+CityBanners_0_Fast_F .equ 13662798 ; pixShadow+ 10094 - 10189
+CloudTransitory_0_Fast .equ 13662894 ; pixShadow+ 10190 - 10329
+CloudTransitory_0_Fast_F .equ 13663034 ; pixShadow+ 10330 - 10469
+FrogDefault_Slow_O .equ 13663173 ; pixShadow+ 10469 - 10772
+PurpleClouds_6_Slow .equ 13663477 ; pixShadow+ 10773 - 11333
+PurpleClouds_7_Fast .equ 13664038 ; pixShadow+ 11334 - 11704
+PurpleClouds_5_Fast .equ 13664408 ; pixShadow+ 11704 - 12145
+PurpleClouds_8_Fast .equ 13664850 ; pixShadow+ 12146 - 12439
+PurpleClouds_6_Slow_F .equ 13665143 ; pixShadow+ 12439 - 12999
+StarsNew_14_Slow .equ 13665703 ; pixShadow+ 12999 - 13136
+StarsNew_10_Slow .equ 13665841 ; pixShadow+ 13137 - 13386
+StarsNew_13_Slow .equ 13666091 ; pixShadow+ 13387 - 13524
+StarsNew_6_Slow .equ 13666229 ; pixShadow+ 13525 - 13577
+StarsNew_7_Slow .equ 13666281 ; pixShadow+ 13577 - 13629
+StarsNew_5_Slow .equ 13666333 ; pixShadow+ 13629 - 13681
+StarsNew_12_Slow .equ 13666385 ; pixShadow+ 13681 - 13766
+StarsNew_11_Slow .equ 13666471 ; pixShadow+ 13767 - 13852
+StarsNew_4_Slow .equ 13666557 ; pixShadow+ 13853 - 14066
+StarsNew_3_Slow .equ 13666771 ; pixShadow+ 14067 - 14164
+StarsNew_2_Slow .equ 13666869 ; pixShadow+ 14165 - 14262
+StarsNew_16_Slow .equ 13666967 ; pixShadow+ 14263 - 14337
+StarsNew_15_Slow .equ 13667041 ; pixShadow+ 14337 - 14411
+StarsNew_17_Slow .equ 13667115 ; pixShadow+ 14411 - 14485
+FrogDefault_Slow .equ 13667189 ; pixShadow+ 14485 - 14788
+FrogDefault_Slow_F .equ 13667493 ; pixShadow+ 14789 - 15092
+FrogDefault_Slow_O_F .equ 13667797 ; pixShadow+ 15093 - 15396
+FrogChargeLit_Slow .equ 13668101 ; pixShadow+ 15397 - 15685
+FrogChargeLit_Slow_O .equ 13668389 ; pixShadow+ 15685 - 15978
+FrogChargeLit_Slow_F .equ 13668683 ; pixShadow+ 15979 - 16272
+FrogChargeLit_Slow_O_F .equ 13668977 ; pixShadow+ 16273 - 16561
+FrogCharge_Slow .equ 13669265 ; pixShadow+ 16561 - 16849
+FrogCharge_Slow_O .equ 13669553 ; pixShadow+ 16849 - 17142
+FrogCharge_Slow_F .equ 13669847 ; pixShadow+ 17143 - 17436
+FrogCharge_Slow_O_F .equ 13670141 ; pixShadow+ 17437 - 17725
+FrogJump_Slow .equ 13670429 ; pixShadow+ 17725 - 18101
+FrogJump_Slow_O .equ 13670805 ; pixShadow+ 18101 - 18486
+FrogJump_Slow_F .equ 13671191 ; pixShadow+ 18487 - 18863
+FrogJump_Slow_O_F .equ 13671567 ; pixShadow+ 18863 - 19248
+FrogFall_Slow .equ 13671953 ; pixShadow+ 19249 - 19616
+FrogFall_Slow_O .equ 13672321 ; pixShadow+ 19617 - 19994
+FrogFall_Slow_F .equ 13672699 ; pixShadow+ 19995 - 20362
+FrogFall_Slow_O_F .equ 13673067 ; pixShadow+ 20363 - 20740
+FrogDefaultInv_Slow .equ 13673445 ; pixShadow+ 20741 - 21044
+FrogDefaultInv_Slow_O .equ 13673749 ; pixShadow+ 21045 - 21348
+FrogDefaultInv_Slow_F .equ 13674053 ; pixShadow+ 21349 - 21652
+FrogDefaultInv_Slow_O_F .equ 13674357 ; pixShadow+ 21653 - 21956
+FrogChargeLitInv_Slow .equ 13674661 ; pixShadow+ 21957 - 22245
+FrogChargeLitInv_Slow_O .equ 13674949 ; pixShadow+ 22245 - 22538
+FrogChargeLitInv_Slow_F .equ 13675243 ; pixShadow+ 22539 - 22832
+FrogChargeLitInv_Slow_O_F .equ 13675537 ; pixShadow+ 22833 - 23121
+FrogChargeInv_Slow .equ 13675825 ; pixShadow+ 23121 - 23409
+FrogChargeInv_Slow_O .equ 13676113 ; pixShadow+ 23409 - 23702
+FrogChargeInv_Slow_F .equ 13676407 ; pixShadow+ 23703 - 23996
+FrogChargeInv_Slow_O_F .equ 13676701 ; pixShadow+ 23997 - 24285
+FrogJumpInv_Slow .equ 13676989 ; pixShadow+ 24285 - 24661
+FrogJumpInv_Slow_O .equ 13677365 ; pixShadow+ 24661 - 25046
+FrogJumpInv_Slow_F .equ 13677751 ; pixShadow+ 25047 - 25423
+FrogJumpInv_Slow_O_F .equ 13678127 ; pixShadow+ 25423 - 25808
+FrogTongue_Slow .equ 13678513 ; pixShadow+ 25809 - 25878
+FrogTongue_Slow_O .equ 13678583 ; pixShadow+ 25879 - 25952
+Unlucky_0_Fast .equ 13678656 ; pixShadow+ 25952 - 26305
+Font_0_Fast .equ 13679010 ; pixShadow+ 26306 - 26412
+Font_1_Fast .equ 13679116 ; pixShadow+ 26412 - 26512
+Font_2_Fast .equ 13679216 ; pixShadow+ 26512 - 26592
+Font_3_Fast .equ 13679296 ; pixShadow+ 26592 - 26693
+Font_4_Fast .equ 13679398 ; pixShadow+ 26694 - 26784
+Font_5_Fast .equ 13679488 ; pixShadow+ 26784 - 26865
+Font_6_Fast .equ 13679570 ; pixShadow+ 26866 - 26961
+Font_7_Fast .equ 13679666 ; pixShadow+ 26962 - 27080
+Font_8_Fast .equ 13679784 ; pixShadow+ 27080 - 27170
+Font_9_Fast .equ 13679874 ; pixShadow+ 27170 - 27252
+Font_10_Fast .equ 13679956 ; pixShadow+ 27252 - 27364
+Font_11_Fast .equ 13680068 ; pixShadow+ 27364 - 27439
+Font_12_Fast .equ 13680144 ; pixShadow+ 27440 - 27571
+Font_13_Fast .equ 13680276 ; pixShadow+ 27572 - 27694
+Font_14_Fast .equ 13680398 ; pixShadow+ 27694 - 27804
+Font_15_Fast .equ 13680508 ; pixShadow+ 27804 - 27895
+Font_16_Fast .equ 13680600 ; pixShadow+ 27896 - 28013
+Font_17_Fast .equ 13680718 ; pixShadow+ 28014 - 28118
+Font_18_Fast .equ 13680822 ; pixShadow+ 28118 - 28209
+Font_19_Fast .equ 13680914 ; pixShadow+ 28210 - 28288
+Font_20_Fast .equ 13680992 ; pixShadow+ 28288 - 28402
+Font_21_Fast .equ 13681106 ; pixShadow+ 28402 - 28504
+Font_22_Fast .equ 13681208 ; pixShadow+ 28504 - 28635
+Font_23_Fast .equ 13681340 ; pixShadow+ 28636 - 28734
+Font_24_Fast .equ 13681438 ; pixShadow+ 28734 - 28824
+Font_25_Fast .equ 13681528 ; pixShadow+ 28824 - 28911
+Font_26_Fast .equ 13681616 ; pixShadow+ 28912 - 29039
+Font_27_Fast .equ 13681744 ; pixShadow+ 29040 - 29167
+Font_28_Fast .equ 13681872 ; pixShadow+ 29168 - 29295
+Font_29_Fast .equ 13682000 ; pixShadow+ 29296 - 29362
+Font_30_Slow .equ 13682067 ; pixShadow+ 29363 - 29438
+Font_31_Slow .equ 13682143 ; pixShadow+ 29439 - 29507
+Font_32_Slow .equ 13682211 ; pixShadow+ 29507 - 29570
+Font_33_Slow .equ 13682275 ; pixShadow+ 29571 - 29640
+Font_34_Slow .equ 13682345 ; pixShadow+ 29641 - 29708
+Font_35_Slow .equ 13682413 ; pixShadow+ 29709 - 29773
+Font_36_Slow .equ 13682477 ; pixShadow+ 29773 - 29840
+Font_37_Slow .equ 13682545 ; pixShadow+ 29841 - 29922
+Font_38_Slow .equ 13682627 ; pixShadow+ 29923 - 29992
+Font_39_Slow .equ 13682697 ; pixShadow+ 29993 - 30058
+Font_40_Slow .equ 13682763 ; pixShadow+ 30059 - 30138
+Font_41_Slow .equ 13682843 ; pixShadow+ 30139 - 30200
+Font_42_Slow .equ 13682905 ; pixShadow+ 30201 - 30296
+Font_43_Slow .equ 13683001 ; pixShadow+ 30297 - 30378
+Font_44_Slow .equ 13683083 ; pixShadow+ 30379 - 30448
+Font_45_Slow .equ 13683153 ; pixShadow+ 30449 - 30514
+Font_46_Slow .equ 13683219 ; pixShadow+ 30515 - 30590
+Font_47_Slow .equ 13683295 ; pixShadow+ 30591 - 30665
+Font_48_Slow .equ 13683369 ; pixShadow+ 30665 - 30732
+Font_49_Slow .equ 13683437 ; pixShadow+ 30733 - 30796
+Font_50_Slow .equ 13683501 ; pixShadow+ 30797 - 30872
+Font_51_Slow .equ 13683577 ; pixShadow+ 30873 - 30946
+Font_52_Slow .equ 13683651 ; pixShadow+ 30947 - 31042
+Font_53_Slow .equ 13683747 ; pixShadow+ 31043 - 31120
+Font_54_Slow .equ 13683825 ; pixShadow+ 31121 - 31190
+Font_55_Slow .equ 13683895 ; pixShadow+ 31191 - 31258
+Font_56_Slow .equ 13683963 ; pixShadow+ 31259 - 31316
+Font_57_Slow .equ 13684021 ; pixShadow+ 31317 - 31379
+Font_58_Slow .equ 13684083 ; pixShadow+ 31379 - 31415
+ZigsAndZags_32_Slow_O .equ 13895419 ; vRam + 0 - 662
+ZigsAndZags_33_Slow_O .equ 13896081 ; vRam + 662 - 1298
+ZigsAndZags_32_Slow .equ 13896717 ; vRam + 1298 - 1956
+ZigsAndZags_40_Slow_F .equ 13897375 ; vRam + 1956 - 2746
+ZigsAndZags_41_Slow_F .equ 13898165 ; vRam + 2746 - 3536
+ZigsAndZags_40_Slow_O_F .equ 13898955 ; vRam + 3536 - 4328
+ZigsAndZags_41_Slow_O_F .equ 13899747 ; vRam + 4328 - 5112
+ZigsAndZags_4_Slow_O_F .equ 13900531 ; vRam + 5112 - 5297
+ZigsAndZags_6_Slow_F .equ 13900717 ; vRam + 5298 - 5494
+ZigsAndZags_5_Slow_O .equ 13900913 ; vRam + 5494 - 5710
+ZigsAndZags_7_Slow .equ 13901129 ; vRam + 5710 - 5945
+ZigsAndZags_46_Slow_O .equ 13901365 ; vRam + 5946 - 6606
+ZigsAndZags_47_Slow_O .equ 13902025 ; vRam + 6606 - 7361
+ZigsAndZags_48_Slow_O .equ 13902781 ; vRam + 7362 - 8036
+ZigsAndZags_49_Slow .equ 13903455 ; vRam + 8036 - 8683
+ZigsAndZags_54_Slow_O .equ 13904103 ; vRam + 8684 - 9344
+ZigsAndZags_55_Slow .equ 13904763 ; vRam + 9344 - 10098
+ZigsAndZags_56_Slow_O .equ 13905517 ; vRam + 10098 - 10772
+ZigsAndZags_57_Slow_O .equ 13906191 ; vRam + 10772 - 11416
+ZigsAndZags_12_Slow .equ 13906835 ; vRam + 11416 - 11587
+ZigsAndZags_13_Slow .equ 13907007 ; vRam + 11588 - 11752
+ZigsAndZags_12_Slow_O_F .equ 13907171 ; vRam + 11752 - 11922
+ZigsAndZags_13_Slow_O .equ 13907341 ; vRam + 11922 - 12082
+ZigsAndZags_38_Slow .equ 13907501 ; vRam + 12082 - 12872
+ZigsAndZags_39_Slow_O .equ 13908291 ; vRam + 12872 - 13664
+ZigsAndZags_38_Slow_O .equ 13909083 ; vRam + 13664 - 14448
+ZigsAndZags_39_Slow .equ 13909867 ; vRam + 14448 - 15238
+ZigsAndZags_34_Slow_F .equ 13910657 ; vRam + 15238 - 15865
+ZigsAndZags_35_Slow_O_F .equ 13911285 ; vRam + 15866 - 16523
+ZigsAndZags_34_Slow_O_F .equ 13911943 ; vRam + 16524 - 17160
+ZigsAndZags_42_Slow_O_F .equ 13912579 ; vRam + 17160 - 17944
+ZigsAndZags_43_Slow_F .equ 13913363 ; vRam + 17944 - 18734
+ZigsAndZags_42_Slow_F .equ 13914153 ; vRam + 18734 - 19524
+AntigravZone_0_Fast .equ 13914944 ; vRam + 19525 - 19734
+AntigravZone_0_Fast_F .equ 13915154 ; vRam + 19735 - 19944
+AntigravZone_15_Fast .equ 13915364 ; vRam + 19945 - 20026
+AntigravZone_16_Fast .equ 13915446 ; vRam + 20027 - 20108
+AntigravZone_17_Fast .equ 13915528 ; vRam + 20109 - 20190
+AntigravZone_18_Fast .equ 13915610 ; vRam + 20191 - 20272
+AntigravZone_1_Fast .equ 13915692 ; vRam + 20273 - 20409
+AntigravZone_4_Fast .equ 13915828 ; vRam + 20409 - 20545
+AntigravZone_5_Fast_F .equ 13915964 ; vRam + 20545 - 20681
+AntigravZone_3_Fast_F .equ 13916100 ; vRam + 20681 - 20817
+AntigravZone_1_Fast_F .equ 13916236 ; vRam + 20817 - 20953
+AntigravZone_3_Fast .equ 13916372 ; vRam + 20953 - 21089
+AntigravZone_5_Fast .equ 13916508 ; vRam + 21089 - 21225
+AntigravZone_4_Fast_F .equ 13916644 ; vRam + 21225 - 21361
+AntigravZone_2_Fast .equ 13916780 ; vRam + 21361 - 21497
+AntigravZone_7_Fast .equ 13916916 ; vRam + 21497 - 21633
+AntigravZone_8_Fast_F .equ 13917052 ; vRam + 21633 - 21769
+AntigravZone_6_Fast_F .equ 13917188 ; vRam + 21769 - 21905
+AntigravZone_2_Fast_F .equ 13917324 ; vRam + 21905 - 22041
+AntigravZone_6_Fast .equ 13917460 ; vRam + 22041 - 22177
+AntigravZone_8_Fast .equ 13917596 ; vRam + 22177 - 22313
+AntigravZone_7_Fast_F .equ 13917732 ; vRam + 22313 - 22449
+SpacePlatformsNew_0_Fast .equ 13917868 ; vRam + 22449 - 22527
+SpacePlatformsNew_4_Fast .equ 13917946 ; vRam + 22527 - 22605
+SpacePlatformsNew_8_Fast .equ 13918024 ; vRam + 22605 - 22683
+SpacePlatformsNew_12_Fast .equ 13918102 ; vRam + 22683 - 22761
+SpacePlatformsNew_1_Fast .equ 13918180 ; vRam + 22761 - 22839
+SpacePlatformsNew_5_Fast .equ 13918258 ; vRam + 22839 - 22917
+SpacePlatformsNew_9_Fast .equ 13918336 ; vRam + 22917 - 22995
+SpacePlatformsNew_13_Fast .equ 13918414 ; vRam + 22995 - 23073
+SpacePlatformsNew_2_Fast .equ 13918492 ; vRam + 23073 - 23151
+SpacePlatformsNew_6_Fast .equ 13918570 ; vRam + 23151 - 23229
+SpacePlatformsNew_10_Fast .equ 13918648 ; vRam + 23229 - 23307
+SpacePlatformsNew_14_Fast .equ 13918726 ; vRam + 23307 - 23385
+SpacePlatformsNew_3_Fast .equ 13918804 ; vRam + 23385 - 23463
+SpacePlatformsNew_7_Fast .equ 13918882 ; vRam + 23463 - 23541
+SpacePlatformsNew_11_Fast .equ 13918960 ; vRam + 23541 - 23619
+SpacePlatformsNew_15_Fast .equ 13919038 ; vRam + 23619 - 23697
+WaveySpaceLines_0_Fast .equ 13919116 ; vRam + 23697 - 23745
+WaveySpaceLines_1_Fast .equ 13919164 ; vRam + 23745 - 23793
+WaveySpaceLines_2_Fast .equ 13919212 ; vRam + 23793 - 23841
+WaveySpaceLines_3_Fast .equ 13919260 ; vRam + 23841 - 23889
+WaveySpaceLines_4_Fast .equ 13919308 ; vRam + 23889 - 23937
+WaveySpaceLines_5_Fast .equ 13919356 ; vRam + 23937 - 23985
+WaveySpaceLines_6_Fast .equ 13919404 ; vRam + 23985 - 24033
+WaveySpaceLines_7_Fast .equ 13919452 ; vRam + 24033 - 24081
+WaveySpaceLines_8_Fast .equ 13919500 ; vRam + 24081 - 24131
+WaveySpaceLines_9_Fast .equ 13919550 ; vRam + 24131 - 24181
+WaveySpaceLines_10_Fast .equ 13919600 ; vRam + 24181 - 24231
+WaveySpaceLines_11_Fast .equ 13919650 ; vRam + 24231 - 24281
+WaveySpaceLines_12_Fast .equ 13919700 ; vRam + 24281 - 24331
+WaveySpaceLines_13_Fast .equ 13919750 ; vRam + 24331 - 24381
+WaveySpaceLines_14_Fast .equ 13919800 ; vRam + 24381 - 24431
+WaveySpaceLines_15_Fast .equ 13919850 ; vRam + 24431 - 24481
+WaveySpaceLines_16_Fast .equ 13919900 ; vRam + 24481 - 24529
+WaveySpaceLines_17_Fast .equ 13919948 ; vRam + 24529 - 24577
+WaveySpaceLines_18_Fast .equ 13919996 ; vRam + 24577 - 24625
+WaveySpaceLines_19_Fast .equ 13920044 ; vRam + 24625 - 24673
+WaveySpaceLines_20_Fast .equ 13920092 ; vRam + 24673 - 24721
+WaveySpaceLines_21_Fast .equ 13920140 ; vRam + 24721 - 24769
+WaveySpaceLines_22_Fast .equ 13920188 ; vRam + 24769 - 24817
+WaveySpaceLines_23_Fast .equ 13920236 ; vRam + 24817 - 24865
+WaveySpaceLines_8_Fast_F .equ 13920284 ; vRam + 24865 - 24915
+WaveySpaceLines_9_Fast_F .equ 13920334 ; vRam + 24915 - 24965
+WaveySpaceLines_10_Fast_F .equ 13920384 ; vRam + 24965 - 25015
+WaveySpaceLines_11_Fast_F .equ 13920434 ; vRam + 25015 - 25065
+WaveySpaceLines_12_Fast_F .equ 13920484 ; vRam + 25065 - 25115
+WaveySpaceLines_13_Fast_F .equ 13920534 ; vRam + 25115 - 25165
+WaveySpaceLines_14_Fast_F .equ 13920584 ; vRam + 25165 - 25215
+WaveySpaceLines_15_Fast_F .equ 13920634 ; vRam + 25215 - 25265
+SpaceSpikes_5_Slow .equ 13920685 ; vRam + 25266 - 25465
+SpaceSpikes_6_Slow .equ 13684119 ; pixShadow+ 31415 - 31640
+StarsNew_8_Slow .equ 13684345 ; pixShadow+ 31641 - 32074
+StarsNew_0_Fast .equ 13684778 ; pixShadow+ 32074 - 32359
+StarsNew_9_Slow .equ 13920885 ; vRam + 25466 - 25552
+StarsNew_1_Slow .equ 13685063 ; pixShadow+ 32359 - 32736
+logo_0_Fast .equ 13920972 ; vRam + 25553 - 25812
+logo_1_Slow .equ 13921231 ; vRam + 25812 - 26132
+logo_2_Fast .equ 13921552 ; vRam + 26133 - 26363
+logo_3_Fast .equ 13921782 ; vRam + 26363 - 26605
+logo_4_Slow .equ 13922025 ; vRam + 26606 - 26841
+logo_6_Fast .equ 13922260 ; vRam + 26841 - 27072
+logo_7_Fast .equ 13922492 ; vRam + 27073 - 27262
+logo_8_Fast .equ 13922682 ; vRam + 27263 - 27469
+logo_9_Fast .equ 13922888 ; vRam + 27469 - 27652
+logo_5_Slow .equ 13923071 ; vRam + 27652 - 27691
+logo_10_Fast .equ 13923110 ; vRam + 27691 - 28406
+logo_11_Fast .equ 13923826 ; vRam + 28407 - 29156
+logo_12_Fast .equ 13924576 ; vRam + 29157 - 29413
+logo_13_Fast .equ 13924832 ; vRam + 29413 - 29582
+logo_14_Fast .equ 13925002 ; vRam + 29583 - 29980
+logo_15_Fast .equ 13925400 ; vRam + 29981 - 30237
+logo_16_Fast .equ 13925656 ; vRam + 30237 - 30364
+logo_17_Fast .equ 13925784 ; vRam + 30365 - 30621
+logo_19_Fast .equ 13926040 ; vRam + 30621 - 30848
+logo_18_Fast .equ 13926268 ; vRam + 30849 - 31246
+logo_20_Fast .equ 13926666 ; vRam + 31247 - 31538

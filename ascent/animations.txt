@@ -13,9 +13,15 @@ update_animations:
 
 	;5 bytes per animated value
 ;	ex af, af' ;'
-	ld hl,position_animation_data
-	ld a,(hl) ;replace w shadow bc for >256 vals?
+active_animation_data .equ $ + 1
+	ld hl,0
+	ld a,(hl) 
+	
 	inc hl
+	or a 
+	jp z,update_animation_enable 
+
+	
 update_animation_position_loop:
 	ex af, af' ;'
 	ld de,(hl);load address of property
@@ -39,14 +45,16 @@ update_animation_position_loop:
 	dec a 
 	jp nz,update_animation_position_loop
 	
-	
 
-
-; Enable sprites, 8 bytes per animated property 	
+update_animation_enable:
+; Enable sprites, 6 bytes per animated property 	
 ;	ex af, af' ;'
-	ld hl,disable_animation_data
+	push hl 
 	ld a,(hl)
+	
 	inc hl
+	or a 
+	jp z,update_animation_sprite
 update_animation_enable_loop:
 	ex af, af' ;'
 	ld de,(hl);load address of property
@@ -93,10 +101,11 @@ update_animation_enable_height:
 	jp nz,update_animation_enable_loop
 
 	;call write_a_to_ram
-	
+
 	
 update_animation_sprite:	
 	
+
 	ld a, %11010010 ;jp nc 
 	ld (update_animation_sprite_const_flag),a 
 	ld a,%00000111 ;rlca
@@ -105,22 +114,27 @@ update_animation_sprite:
 	;ex af, af' ;' ;in
 	ld a,15
 	ld (update_animation_sprite_jumpval),a
-	ld hl,sprite_animation_data
 	ld a,(hl)
 	inc hl
-	call update_animation_sprite_loop
+	call update_animation_sprite_loop_pre
+	
+
+	
 	;then 4 frame sprites 
 	ld a,7
 	ld (update_animation_sprite_jumpval),a
 	ld a,(hl)
 	inc hl 
-	call update_animation_sprite_loop
+	call update_animation_sprite_loop_pre
+
+	
 	;2 frame sprites 
 	ld a,3
 	ld (update_animation_sprite_jumpval),a
 	ld a,(hl)
 	inc hl 
-	call update_animation_sprite_loop
+	call update_animation_sprite_loop_pre
+	
 	;also for constant height anims? 
 	
 	ld a,%11011010;jp c
@@ -132,20 +146,28 @@ update_animation_sprite:
 	ld (update_animation_sprite_jumpval),a
 	ld a,(hl)
 	inc hl
-	call update_animation_sprite_loop
+	call update_animation_sprite_loop_pre
+	
+	
+	;call write_hl_to_ram
+	
+	;call prgmpause
 	;then 4 frame sprites 
 	ld a,4
 	ld (update_animation_sprite_jumpval),a
 	ld a,(hl)
 	inc hl 
-	call update_animation_sprite_loop
+	call update_animation_sprite_loop_pre
+	
+	;call prgmpause
 	;2 frame sprites 
 	ld a,2
 	ld (update_animation_sprite_jumpval),a
 	ld a,(hl)
 	inc hl 
-	call update_animation_sprite_loop
+	call update_animation_sprite_loop_pre
 	
+
 	
 ;SPrite animations isnt updating height values in object data
 ;this mainly impacts when sprite is cutoff at top as height is used to calculate how many lines to draw
@@ -160,9 +182,14 @@ update_animation_sprite:
 	
 ; Disable sprites, 8 bytes per animated property 	
 	;ex af, af' ;'
-	ld hl,disable_animation_data
+	pop hl
 	ld a,(hl)
+	
+	
+	
 	inc hl
+	or a 
+	jp z,update_palette_anim
 update_animation_disable_loop:
 	ex af, af' ;'
 	ld de,(hl);load address of property
@@ -252,6 +279,9 @@ palette_anim_skip_invert:
 	ret	
 	
 	
+update_animation_sprite_loop_pre:	
+	or a 
+	ret z
 update_animation_sprite_loop:
 	ex af, af' ;' ;out
 	ld de,0 ;clear upper byte 

@@ -1,0 +1,43 @@
+TI_Data_3:
+	.db 0
+	.db 0
+
+TI_Data_2:
+	.db 0
+	.db 0
+
+TI_Data_1:
+	.db 0
+	.db 0
+
+TI_Data_0:
+	.db 2
+	.db 25
+	.db 205, 44, 55, 86  ;logo_11_Fast
+	.db 203, 42, 103, 87  ;logo_19_Fast
+	.db 176, 15, 83, 88  ;logo_17_Fast
+	.db 176, 15, 69, 88  ;logo_17_Fast
+	.db 190, 14, 83, 89  ;logo_16_Fast
+	.db 190, 14, 69, 89  ;logo_16_Fast
+	.db 205, 15, 112, 90  ;logo_15_Fast
+	.db 205, 44, 97, 91  ;logo_14_Fast
+	.db 205, 15, 83, 92  ;logo_12_Fast
+	.db 205, 15, 69, 92  ;logo_12_Fast
+	.db 205, 44, 106, 93  ;logo_18_Fast
+	.db 190, 29, 115, 94  ;logo_20_Fast
+	.db 205, 44, 38, 95  ;logo_10_Fast
+	.db 190, 14, 88, 96  ;logo_13_Fast
+	.db 215, 18, 121, 97  ;logo_9_Fast
+	.db 215, 18, 111, 98  ;logo_8_Fast
+	.db 215, 18, 101, 99  ;logo_7_Fast
+	.db 221, 24, 95, 100  ;logo_4_Slow
+	.db 221, 24, 85, 101  ;logo_6_Fast
+	.db 221, 24, 79, 100  ;logo_4_Slow
+	.db 221, 24, 69, 102  ;logo_3_Fast
+	.db 215, 24, 59, 103  ;logo_2_Fast
+	.db 215, 18, 45, 104  ;logo_1_Slow
+	.db 220, 23, 35, 105  ;logo_0_Fast
+	.db 219, 5, 96, 106  ;logo_5_Slow
+
+
+

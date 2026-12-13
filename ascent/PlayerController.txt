@@ -395,7 +395,7 @@ pu_physics_count .equ $ + 1
 	
 	ld a,(player_flags)
 	bit 6,a 
-	jp nz, pu_physics_loop
+	jp nz, pu_check_antigrav
 	
 	res 5,a ;reset in semisolid flag 
 	ld (player_flags),a 
@@ -465,6 +465,7 @@ pu_no_semisolid:
 pu_prev_semisolid:
 	ld (player_flags),a 
 	
+pu_check_antigrav:	
 	ld a,(player_flags+1)
 	
 	bit 5,a ;in antigrav flag 
@@ -487,16 +488,19 @@ pu_check_on_ground:
 	ld (player_flags),a 
 	ld hl, (player_y_pos)
 	
-	ld a,(player_flags + 1)
+	ld a, (player_flags + 1)
+	res 5,a ;reset antigrav flag 
+	ld (player_flags + 1),a 
+	
 	;call write_a_to_ram
 	bit 4,a ;check if antigrav on prior update 
 	jp nz, pu_check_on_ground_anti
-	ld de,-256
+	ld de,-128
 	jp pu_check_on_ground_notanti
 pu_check_on_ground_anti:
-	ld de,256
+	ld de,128
 pu_check_on_ground_notanti:
-	add hl,de ;dec by 1 full pixel
+	add hl,de ;dec by 1/2 full pixel
 	ld (player_y_pos),hl 
 	;check for vertical collisions here 
 	ld a,%11011010;jp c
