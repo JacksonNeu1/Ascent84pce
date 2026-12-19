@@ -108,11 +108,7 @@ player_load_pos_skip:
 
 	ld a,%00000010;disable, 32768hz
 	ld ($F20030),a	
-	ld a,0
-	ld ($F20000),a;32768hz
-	ld ($F20001),a;128hz
-	ld ($F20002),a;0.5hz
-	ld ($F20003),a
+	call clear_timers
 	
 
 	;TODO write 'loading' to screen?
@@ -239,12 +235,7 @@ no_scroll_bg_setup:
 	
 main_loop:
 
-	;clear timer
-	ld a,0
-	ld ($F20000),a;32768hz
-	ld ($F20001),a;128hz
-	ld ($F20002),a;0.5hz
-	ld ($F20003),a
+	call clear_timers
 	
 	;Instructions here 
 	
@@ -543,8 +534,6 @@ sprite_load_zone_0_flag .equ $ + 1 ;set to 0 when zone 0 loaded
 	ld (hl),a 
 	
 	
-
-
 	
 
 	;swap draw buffers
@@ -553,28 +542,8 @@ sprite_load_zone_0_flag .equ $ + 1 ;set to 0 when zone 0 loaded
 	ld (mpLcdBase),de
 	ld (draw_buffer),hl
 
-
-	;wait until finished drawing second frame
-	;Need to check clock here, there wont always be decompression to wait for
-	;Max time = 00000011 11000000
-;main_clock_check_loop:
-;	ld a,($F20001);128hz clock
-;	cp %00000011 ;check if reached 4 
-;	jp c,main_clock_check_loop ;msb <= 2, can continue  
-;	ld a,($F20000);32768hz clock
-;	cp %11100000;check if reached value 
-;	jp c,main_clock_check_loop ;msb = 3 and lsb < value, can continue
+	call wait_for_frame
 	
-
-
-      
-    ld hl, mpLcdIcr
-    set 2, (hl)            ; clear interrupt
-    ld hl, mpLcdRis
-wait_int:
-    bit 2, (hl)
-    jr z, wait_int  
-
 
 	ld hl,0
 	
@@ -623,6 +592,34 @@ wait_int:
 	call prgmpause
 	call prgmpause
 	
+wait_for_frame:
+	;wait until finished drawing second frame
+	;Need to check clock here, there wont always be decompression to wait for
+	;Max time = 00000011 11000000
+main_clock_check_loop:
+	ld a,($F20001);128hz clock
+	cp %00000011 ;check if reached 4 
+	jp c,main_clock_check_loop ;msb <= 2, can continue  
+	ld a,($F20000);32768hz clock
+	cp %11100000;check if reached value 
+	jp c,main_clock_check_loop ;msb = 3 and lsb < value, can continue
+      
+    ld hl, mpLcdIcr
+    set 2, (hl)            ; clear interrupt
+    ld hl, mpLcdRis
+wait_int:
+    bit 2, (hl)
+    jr z, wait_int  
+
+	ret
+	
+clear_timers:
+	ld a,0
+	ld ($F20000),a;32768hz
+	ld ($F20001),a;128hz
+	ld ($F20002),a;0.5hz
+	ld ($F20003),a
+	ret 
 	
 exit_prgm:
 

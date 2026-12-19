@@ -906,5 +906,5 @@ MG2_Data_0:
 
 
 player_start_pos_testing:
-	.dl 29952
-	.dl 4521472
+	.dl 41216
+	.dl 141312

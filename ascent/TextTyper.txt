@@ -73,15 +73,13 @@ render_text:
 	ld a,(camera_last_speed)
 	or a 
 	jp nz,clear_active_text ; if camera is moving, clear text 
+	ld a,(player_flags+1)
+	and %11000000 
+	jp nz,clear_active_text ;if up or down is held, clear text
 	;Able to render text 
-	;b holds current char count 
+	
 render_text_test:	
 	
-	
-	
-	
-	
-
 	;exx ;to shadow 
 	ld hl,(text_pos)
 	;call write_hl_to_ram
@@ -90,8 +88,8 @@ render_text_test:
 	push hl 
 	;pop bc ;bc holds draw starting position in vram
 	;exx;out
-	
-	ld hl,(current_segment_chars) ;hl holds pointer to char[] data 
+current_segment_chars .equ $ + 1	
+	ld hl,0 ;hl holds pointer to char[] data 
 	;call write_hl_to_ram
 	ld a,(hl) ;a holds char indx 
 	;call write_a_to_ram 
@@ -122,9 +120,9 @@ render_text_small_setup:
 	ld (render_text_sizemode),a 
 	ld de, 160*9
 	ld (render_text_line_spacing),de 
-	ld de, 6
+	ld de, 4
 	ld (render_text_space_dist),de 
-	ld de,0 
+	ld de, 0 
 	ld (render_text_line_spacing_sum), de
 
 	
@@ -145,10 +143,12 @@ render_text_loop:
 	pop hl ;hl holds draw pos 
 	push hl 
 	ex de,hl ;de holds vram pos, hl holds data 
-	cp 71 ;check if newline char (55)
+	cp 71 ;check if newline char (71)
 	jp z, render_text_newline
-    cp 70 ;check if space char (56)
+    cp 70 ;check if space char (70)
 	jp z, render_text_space
+	cp 72 ;check if null char (72)
+	jp z, render_text_postspace
 	
 	scf
 render_text_sizemode .equ $
@@ -187,7 +187,6 @@ render_text_postspace:
 	;hl now holds pointer in char[] 
 	inc hl 
 	
-	
 render_text_char_counter .equ $ + 1 
 	ld a,0 
 	dec a 
@@ -199,7 +198,8 @@ render_text_char_counter .equ $ + 1
 	ld a,(frameCount)
 	and %00000001
 	ret z 
-	ld a,(character_count)
+character_count .equ $ + 1
+	ld a, 0
 current_text_max_char_count .equ $ + 1
 	cp 32
 	ret nc 
@@ -216,7 +216,8 @@ render_text_line_spacing .equ $ + 1
 	ld de, 0 
 	add hl,de ;increase line spacing (for multiple lines)
 	ld (render_text_line_spacing_sum),hl 
-	ld de, (text_pos) ;origin of text pos 
+text_pos .equ $ + 1 ;offset from start of draw buffer to start of text
+	ld de, 0 ;origin of text pos 
 	add hl,de ;add line spacing 
 	ld de,(draw_buffer)
 	add hl,de
@@ -241,13 +242,6 @@ clear_active_text:
 	ld (character_count),a 
 	ret 
 
-
-character_count:
-.db 0 
-current_segment_chars:
-.dl 0 ;pointer to char[] of current segment 
-text_pos:
-.dl 0 ;offset from start of draw buffer to start of text
 
 char_table:
 .dl Font_0_Fast
@@ -309,6 +303,7 @@ char_table:
 .dl Font_56_Slow
 .dl Font_57_Slow
 .dl Font_58_Slow
+.dl Font_59_Slow
 	;.dl pointer to sprite
 	
 	

@@ -64,6 +64,7 @@ special_sine:
 	ld de,anim_curve_sin_values_start+140
 	ld a, (frameCount)
 	sla a ;mult by 2 
+	sla a ;mult by 2 
 	ld c,a 
 	ld a,10 
 	

@@ -405,6 +405,7 @@ Font_55_Slow .equ 13683895 ; pixShadow+ 31191 - 31258
 Font_56_Slow .equ 13683963 ; pixShadow+ 31259 - 31316
 Font_57_Slow .equ 13684021 ; pixShadow+ 31317 - 31379
 Font_58_Slow .equ 13684083 ; pixShadow+ 31379 - 31415
+Font_59_Slow .equ 13684119 ; pixShadow+ 31415 - 31472
 ZigsAndZags_32_Slow_O .equ 13895419 ; vRam + 0 - 662
 ZigsAndZags_33_Slow_O .equ 13896081 ; vRam + 662 - 1298
 ZigsAndZags_32_Slow .equ 13896717 ; vRam + 1298 - 1956
@@ -509,29 +510,29 @@ WaveySpaceLines_13_Fast_F .equ 13920534 ; vRam + 25115 - 25165
 WaveySpaceLines_14_Fast_F .equ 13920584 ; vRam + 25165 - 25215
 WaveySpaceLines_15_Fast_F .equ 13920634 ; vRam + 25215 - 25265
 SpaceSpikes_5_Slow .equ 13920685 ; vRam + 25266 - 25465
-SpaceSpikes_6_Slow .equ 13684119 ; pixShadow+ 31415 - 31640
-StarsNew_8_Slow .equ 13684345 ; pixShadow+ 31641 - 32074
-StarsNew_0_Fast .equ 13684778 ; pixShadow+ 32074 - 32359
+SpaceSpikes_6_Slow .equ 13684177 ; pixShadow+ 31473 - 31698
+StarsNew_8_Slow .equ 13684403 ; pixShadow+ 31699 - 32132
+StarsNew_0_Fast .equ 13684836 ; pixShadow+ 32132 - 32417
 StarsNew_9_Slow .equ 13920885 ; vRam + 25466 - 25552
-StarsNew_1_Slow .equ 13685063 ; pixShadow+ 32359 - 32736
-logo_0_Fast .equ 13920972 ; vRam + 25553 - 25812
-logo_1_Slow .equ 13921231 ; vRam + 25812 - 26132
-logo_2_Fast .equ 13921552 ; vRam + 26133 - 26363
-logo_3_Fast .equ 13921782 ; vRam + 26363 - 26605
-logo_4_Slow .equ 13922025 ; vRam + 26606 - 26841
-logo_6_Fast .equ 13922260 ; vRam + 26841 - 27072
-logo_7_Fast .equ 13922492 ; vRam + 27073 - 27262
-logo_8_Fast .equ 13922682 ; vRam + 27263 - 27469
-logo_9_Fast .equ 13922888 ; vRam + 27469 - 27652
-logo_5_Slow .equ 13923071 ; vRam + 27652 - 27691
-logo_10_Fast .equ 13923110 ; vRam + 27691 - 28406
-logo_11_Fast .equ 13923826 ; vRam + 28407 - 29156
-logo_12_Fast .equ 13924576 ; vRam + 29157 - 29413
-logo_13_Fast .equ 13924832 ; vRam + 29413 - 29582
-logo_14_Fast .equ 13925002 ; vRam + 29583 - 29980
-logo_15_Fast .equ 13925400 ; vRam + 29981 - 30237
-logo_16_Fast .equ 13925656 ; vRam + 30237 - 30364
-logo_17_Fast .equ 13925784 ; vRam + 30365 - 30621
-logo_19_Fast .equ 13926040 ; vRam + 30621 - 30848
-logo_18_Fast .equ 13926268 ; vRam + 30849 - 31246
-logo_20_Fast .equ 13926666 ; vRam + 31247 - 31538
+StarsNew_1_Slow .equ 13685121 ; pixShadow+ 32417 - 32794
+logo_0_Fast .equ 13920986 ; vRam + 25567 - 25826
+logo_1_Slow .equ 13921245 ; vRam + 25826 - 26146
+logo_2_Fast .equ 13921566 ; vRam + 26147 - 26377
+logo_3_Fast .equ 13921796 ; vRam + 26377 - 26619
+logo_4_Slow .equ 13922039 ; vRam + 26620 - 26855
+logo_6_Fast .equ 13922274 ; vRam + 26855 - 27086
+logo_7_Fast .equ 13922506 ; vRam + 27087 - 27276
+logo_8_Fast .equ 13922696 ; vRam + 27277 - 27483
+logo_9_Fast .equ 13922902 ; vRam + 27483 - 27666
+logo_5_Slow .equ 13923085 ; vRam + 27666 - 27705
+logo_10_Fast .equ 13923124 ; vRam + 27705 - 28420
+logo_11_Fast .equ 13923840 ; vRam + 28421 - 29170
+logo_12_Fast .equ 13924590 ; vRam + 29171 - 29427
+logo_13_Fast .equ 13924846 ; vRam + 29427 - 29596
+logo_14_Fast .equ 13925016 ; vRam + 29597 - 29994
+logo_15_Fast .equ 13925414 ; vRam + 29995 - 30251
+logo_16_Fast .equ 13925670 ; vRam + 30251 - 30378
+logo_17_Fast .equ 13925798 ; vRam + 30379 - 30635
+logo_19_Fast .equ 13926054 ; vRam + 30635 - 30862
+logo_18_Fast .equ 13926282 ; vRam + 30863 - 31260
+logo_20_Fast .equ 13926680 ; vRam + 31261 - 31552

@@ -14,12 +14,18 @@
 title_screen:
 	;at this point sprite data has been loaded for current position and BG buffer has been set up 
 		
-
+	
 	;move palette buffer to lcdpalette
 	ld hl, temp_palette_buffer
 	ld de,mpLcdPalette
 	ld bc,32
 	ldir 
+
+	call player_update
+	call player_update
+	call player_update
+	call update_sine_vals
+	call update_animations
 
 	call draw_bg
 	call meta_draw_mg
@@ -52,11 +58,7 @@ title_screen:
 title_screen_loop:
 	
 		;clear timer
-	ld a,0
-	ld ($F20000),a;32768hz
-	ld ($F20001),a;128hz
-	ld ($F20002),a;0.5hz
-	ld ($F20003),a
+	call clear_timers
 	
 	;draw bg buffer to draw buffer 
 	ld hl, BG_buffer
@@ -75,38 +77,465 @@ title_screen_loop:
 	call update_animations
 	
 	
+	;call prgmpause
+	
+	
+	;replace spaces with null chars to clear selected option
+	call get_selected_text_ptr
+	ld (hl),72
+	inc hl 
+	ld (hl),72 
+	
+	call get_inputs_scan
+	
+	
+	;ld a,$CC 
+	;call write_a_to_ram
+	;call write_a_to_ram
+	ld hl, title_selection
+	
+	ld a,(kbdG7) ; $F5001E
+	bit kbitDown,a 
+	jp nz, title_selection_down
+	bit kbitUp,a 
+	jp nz, title_selection_up
+	
+	ld a,(kbdG5)
+	bit kbit6,a 
+	jp nz, title_selection_down
+	ld a,(kbdG3)
+	bit kbit4,a 
+	jp nz, title_selection_up
+	
+	;no key held 
+	res 7,(hl)
+
+	jp title_check_enter	
+
+title_selection_down:
+	ld a,(hl)
+	bit 7,a ;indicates key held last frame 
+	jp nz, title_check_enter
+	inc a
+	and %00000011 ;Dont mess with upper bits
+	ld c,a
+	ld a,(hl)
+	and %11111100
+	or c  
+	set 7,a ;set key held flag 
+	ld (hl),a 
+	
+	jp title_check_enter
+
+title_selection_up:
+	ld a,(hl)
+	bit 7,a ;indicates key held last frame 
+	jp nz, title_check_enter
+	dec a
+	and %00000011 ;Dont mess with upper bits
+	ld c,a
+	ld a,(hl)
+	and %11111100
+	or c 
+	
+	set 7,a ;set key held flag 
+	ld (hl),a 
+
+
+title_check_enter:
+
+
+	ld a,(kbdG6)
+	bit kbitEnter,a
+	jp nz, title_enter_pressed
+	ld a,(kbdG4)
+	bit kbit5,a
+	jp nz, title_enter_pressed
+	
+	res 6,(hl)
+	jp title_no_enter
+
+title_enter_pressed:
+	
+	ld a,(hl)
+	bit 6,a ;indicates enter held previously
+	jp nz, title_no_enter 
+	set 6,(hl)
+	
+	and %00000011
+	or a 
+	jp z,title_continue
+	dec a 
+	jp z, title_new_game 
+	dec a 
+	jp z, title_difficutly_change
+
+	;quit 
+	jp exit_prgm
+
+title_new_game:
+	bit 4,(hl) ;check if confirm new game flag set 
+	jp nz, start_new_game
+	set 4,(hl)
+	ld a,57 
+	ld (title_text_new+10),a 
+	jp title_no_enter 
+
+title_difficutly_change:
+	ld a,(hl) ;get title select flags
+	add a,4 ;increment difficulty selection 
+	and %00001100 ;dont change other bits 
+	ld c,a
+	ld a,(hl)
+	and %11110011
+	or c   
+	ld (hl), a
+	;Difficulty settings will apply when rendering text of difficutly
+
+title_no_enter:
+	
+	;replace null chars with spaces for selected option
+	call get_selected_text_ptr
+	ld (hl),70
+	inc hl 
+	ld (hl),70 
+	
+	;set text for selected difficulty name 
+	ld a,(title_selection) 
+	and %00001100
+	jp z,set_difficulty_blessed
+	sub 4
+	jp z, set_difficulty_lucky
+	sub 4
+	jp z, set_difficulty_normal
+	;set_difficulty_cursed
+	ld hl, title_text_cursed
+	jp title_post_set_difficulty
+set_difficulty_blessed:
+	ld hl, title_text_blessed
+	jp title_post_set_difficulty
+set_difficulty_lucky:
+	ld hl, title_text_lucky
+	jp title_post_set_difficulty	
+set_difficulty_normal:
+	ld hl, title_text_normal
+	jp title_post_set_difficulty	
+title_post_set_difficulty:
+	
+	ld de,title_text_dname
+	ld bc,7 
+	ldir 
+
+	;RENDER TEXT
+	;set current_text_max_char_count and render_text_char_counter to the total length of text to render 
+	;set text_pos 
+	;call render_text_test
+	ld hl, title_text_cont
+	ld (current_segment_chars),hl
+	
+	;call write_hl_to_ram 
+	;call prgmpause
+	
+	
+	ld hl, 160*96 + 30 
+	ld (text_pos),hl
+
+	ld a,53
+	ld (current_text_max_char_count), a 
+	ld (render_text_char_counter), a 
+	
+	
+	call render_text_test 
+	
 		;swap draw buffers
 	ld hl,(mpLcdBase)
 	ld de,(draw_buffer)
 	ld (mpLcdBase),de
 	ld (draw_buffer),hl
 	
-;title_clock_check_loop:
-;	ld a,($F20001);128hz clock
-;	cp %00000011 ;check if reached 4 
-;	jp c,title_clock_check_loop ;msb <= 2, can continue  
-;	ld a,($F20000);32768hz clock
-;	cp %11100000;check if reached value 
-;	jp c,title_clock_check_loop ;msb = 3 and lsb < value, can continue
-	
-	;Title can just run at 60hz?
-
-     
-    ld hl, mpLcdIcr
-    set 2, (hl)            ; clear interrupt
-    ld hl, mpLcdRis
-wait_int_title:
-    bit 2, (hl)
-    jr z, wait_int_title  
+	call wait_for_frame
 	
 	
 	;Add to frame counter
 	ld hl,(frameCount)
 	inc hl
 	ld (frameCount),hl
-	
-	
+
 	jp title_screen_loop
 	
-
 	;set framecount back to 0? for clean start to animations
+	
+	
+title_continue:
+	;fade out logo and go to game 	
+	
+	ld a,(draw_buffer + 1)
+	cp $2C
+	jp z,title_continue_setupdraw
+	
+	;otherwise need to swap buffers
+	ld hl,(mpLcdBase)
+	ld de,(draw_buffer)
+	ld (mpLcdBase),de
+	ld (draw_buffer),hl
+	call wait_for_frame
+	
+title_continue_setupdraw:	
+	
+	;Redraw screen to clear text
+	;draw bg buffer to draw buffer 
+	ld hl, BG_buffer
+	ld de, (draw_buffer)
+	ld bc, 320*120
+	ldir 
+
+	;draw logo 
+	call draw_fg_setup
+	ld hl,0 ;uses 0 cam pos 
+	call draw_fg_setup_2
+	ld hl,TI_Data_1	
+	call draw_fg_sprites
+	
+	;draw directly to lcd base for dither anim
+	ld hl,(draw_buffer)
+	ld (mpLcdBase),hl
+	
+	call wait_for_frame
+	
+	ld hl, BG_buffer
+	ld de, $D5C200
+	ld bc, 320*120
+	ldir 
+	
+	
+	call clear_timers
+	;begin decompressing zone 1 sprites
+	call load_zone_1_sprites
+	
+	
+	;do dither pattern 
+	ld de, $D52C00 + (160*12)
+	ld hl, bg_buffer + (160*12)
+	call logo_dither
+
+	;do dither pattern 2
+	ld de, $D52C00 + (160*14 + 1)
+	ld hl, bg_buffer + (160*14 + 1)
+	call logo_dither
+	
+	;do dither pattern 3
+	ld de, $D52C00 + (160*12 + 1)
+	ld hl, bg_buffer + (160*12 + 1)
+	call logo_dither
+	
+	;do dither pattern 4
+	ld de, $D52C00 + (160*14 + 0)
+	ld hl, bg_buffer + (160*14 + 0)
+	call logo_dither
+	
+	ld a,%00001111
+	ld (logo_dither_mask1),a 
+	xor %11111111
+	ld (logo_dither_mask2),a 
+
+	;call prgmpause
+
+	;do dither pattern 5
+	ld de, $D52C00 + (160*13)
+	ld hl, bg_buffer + (160*13)
+	call logo_dither
+
+	;do dither pattern 6
+	ld de, $D52C00 + (160*15 + 1)
+	ld hl, bg_buffer + (160*15 + 1)
+	call logo_dither
+	
+	;do dither pattern 7
+	ld de, $D52C00 + (160*13 + 1)
+	ld hl, bg_buffer + (160*13 + 1)
+	call logo_dither
+	
+	;do dither pattern 8
+	ld de, $D52C00 + (160*15 + 0)
+	ld hl, bg_buffer + (160*15 + 0)
+	call logo_dither
+	
+	
+	;call prgmpause
+	
+	;do dither pattern 9
+	ld de, $D52C00 + (160*12)
+	ld hl, bg_buffer + (160*12)
+	call logo_dither
+
+	;do dither pattern 10
+	ld de, $D52C00 + (160*14 + 1)
+	ld hl, bg_buffer + (160*14 + 1)
+	call logo_dither
+	
+	;do dither pattern 11
+	ld de, $D52C00 + (160*12 + 1)
+	ld hl, bg_buffer + (160*12 + 1)
+	call logo_dither
+	
+	;do dither pattern 12
+	ld de, $D52C00 + (160*14 + 0)
+	ld hl, bg_buffer + (160*14 + 0)
+	call logo_dither
+	
+	
+	;call prgmpause
+	
+	ld a,%11110000
+	ld (logo_dither_mask1),a 
+	xor %11111111
+	ld (logo_dither_mask2),a 
+	
+	;do dither pattern 13
+	ld de, $D52C00 + (160*13)
+	ld hl, bg_buffer + (160*13)
+	call logo_dither
+
+	;do dither pattern 14
+	ld de, $D52C00 + (160*15 + 1)
+	ld hl, bg_buffer + (160*15 + 1)
+	call logo_dither
+	
+	;do dither pattern 15
+	ld de, $D52C00 + (160*13 + 1)
+	ld hl, bg_buffer + (160*13 + 1)
+	call logo_dither
+	
+	;do dither pattern 16
+	ld de, $D52C00 + (160*15 + 0)
+	ld hl, bg_buffer + (160*15 + 0)
+	call logo_dither
+	
+	ld hl,vRam + (160*240*2)
+	ld (draw_buffer),hl
+	ld hl,vRam + (160*240*3)
+	ld (mpLcdBase),hl
+	
+	call setup_bg 
+	
+	;Reset palette zone to fix correct animation group value
+	ld a, 0
+	ld (zone_3_entered),a 
+	ld (zone_2_entered),a
+	ld (zone_1_entered),a
+	call check_palette_zone_setup
+	
+	ld hl,0
+	ld (frameCount),hl
+	
+	jp main_loop
+	
+	
+	
+	
+
+logo_dither:
+	ld a,18
+	ld (logo_dither_anim_count2),a 
+	
+logo_dither_anim_loop_outer:
+	ld a,80 ;160px pairs per line = 80 loops
+	ld (logo_dither_anim_count1),a  
+logo_dither_anim_loop:
+	ld a,(hl);load BG pixels
+logo_dither_mask1 .equ $ + 1
+	and %11110000
+	ld c,a 
+	ld a,(de) ;draw buffer pixels
+logo_dither_mask2 .equ $ + 1
+	and %00001111
+	or c 
+	ld (de),a 
+	inc hl 
+	inc hl 
+	inc de 
+	inc de ;jump 4px ahead  
+logo_dither_anim_count1 .equ $ + 1 
+	ld a,0
+	dec a 
+	ld (logo_dither_anim_count1),a 
+	jp nz,logo_dither_anim_loop
+	
+	;add 3 lines to both HL and DE 
+	ld bc, 160*3 
+	add hl,bc 
+	ex de,hl 
+	add hl,bc 
+	ex de,hl 
+	
+logo_dither_anim_count2 .equ $ + 1 
+	ld a,0
+	dec a 
+	ld (logo_dither_anim_count2),a 
+	jp nz,logo_dither_anim_loop_outer
+	
+	;continue 
+	;call prgmpause
+	
+	call sdf_continue_decompressions
+	call wait_for_frame 
+	call clear_timers
+	ret
+	
+	
+start_new_game:
+	;Reset player to start and reset tutorial flags 
+	;jump back to start of prgm
+
+
+
+get_selected_text_ptr:
+
+title_selection .equ $ + 1	
+	ld a,0  ;0 = continue, 1 = new game, 2 = difficulty, 3 = quit .  bits 2,3 for selected difficulty? Bit 4 for confirm new game
+	and %00000011
+	jp z,get_selected_text_cont
+	dec a 
+	jp z, get_selected_text_newgame
+	dec a 
+	jp z, get_selected_text_difficulty
+	ld hl, title_text_quit
+	ret
+	
+get_selected_text_cont:
+	ld hl, title_text_cont
+	ret 
+
+get_selected_text_newgame:
+	ld hl, title_text_new
+	ret 
+	
+get_selected_text_difficulty:
+	ld hl, title_text_difficulty
+	ret
+
+
+title_text_cont:	
+	.db 72,72, 32, 44, 43, 49, 38, 43, 50, 34 ,71 ,71 ;12
+title_text_new:
+	;new game
+	.db 72,72, 43, 34, 52, 70, 36, 30, 42, 34,72 ,71 ,71 ;13
+ 	;difficulty:
+title_text_difficulty:
+	.db 72,72, 33, 38, 35, 35, 38, 32, 50, 41, 49, 54, 59 ;13
+title_text_dname:
+	.db 31, 41, 34, 48, 48, 34, 33 
+	.db 71,71 ;newline
+title_text_quit:
+	.db 72,72, 46, 50, 38, 49  ;total length 53
+	
+	
+	
+title_text_blessed:
+	.db 31, 41, 34, 48, 48, 34, 33 
+title_text_lucky:
+	.db 41, 50, 32, 40, 54 ,72 ,72
+title_text_normal:
+	.db 43, 44, 47, 42, 30, 41 ,72
+title_text_cursed:
+	.db 32, 50, 47, 48, 34, 33 ,72 

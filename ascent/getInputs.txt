@@ -1,7 +1,6 @@
 
 
-
-get_inputs:
+get_inputs_scan:
 	ld	hl,DI_Mode		; register for keypad mode
 	ld	(hl),2			; set single scan mode
 
@@ -10,14 +9,18 @@ scan_wait:
 	cp	a,(hl)			; wait for keypad idle mode
 	jr	nz,scan_wait
 	
+	ret 
 	; https://wikiti.brandonw.net/index.php?title=84PCE:Ports:A000
+	
+get_inputs:
+	
+	call get_inputs_scan
 	
 	ld a,(player_flags)
 	res 7,a ;Reset jump hold flag
 	ld (player_flags),a 
 	ld a,(player_flags+1)
-	res 7,a 
-	res 6,a 
+	and %00111111 ;reset cam move bits
 	ld (player_flags+1),a ;clear cam moove flags
 	
 	ld	a,(kbdG7) ; $F5001E

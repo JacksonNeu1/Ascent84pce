@@ -1243,7 +1243,7 @@ tongue_ring_x_pos:
 tongue_max_length .equ 90
 
 player_flags:
-	.db %00000000 ; (7 = Any jump button held, 6 = on ground,5 = within semisolid, 4 = in semisolid last update, 3= isfalling, 2 = tongueActive, 1 = lastDirection(1=right))
+	.db %01000000 ; (7 = Any jump button held, 6 = on ground,5 = within semisolid, 4 = in semisolid last update, 3= isfalling, 2 = tongueActive, 1 = lastDirection(1=right))
 	.db %00000000 ; 7= cam move up, 6 = cam move down, 5=antigrav, 4= antigrav last update
 spike_hit_height:
 	.dl 0 ;Height where player can land after hitting spike
